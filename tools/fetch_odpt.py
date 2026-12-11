@@ -17,7 +17,7 @@ OUT = ROOT / "data" / "gtfs" / "odpt"
 BY = ("CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/deed.ja")
 CC0 = ("CC0 1.0", "https://creativecommons.org/publicdomain/zero/1.0/deed.ja")
 # GTFS-RUライセンス（ODPT版）：案内用途以外は改変・再配布が自由（ライセンスのコピーを添える）。案内用途は事業者の事前承認が要る。
-# まなびの運賃では「通えるか」の判定と運賃だけに使い、発着時刻は画面にもデータにも出さない（"ru": True）。2026-12-10 ユーザー了承
+# まなびの運賃では「通えるか」の判定と運賃だけに使い、発着時刻は画面にもデータにも出さない（"ru": True）。
 RU = ("GTFS-RUライセンス（ODPT版）", "https://gtfs-jp.org/GTFS-RUL(ODPT).pdf")
 # 北海道オープンデータプラットフォーム（HODaP）：データセットの表示は「クリエイティブ・コモンズ 表示」。版の記載がないので、
 # 利用規約第2条の既定（CC BY 2.1 JP）として扱う。使う前に利用登録フォームの記入が要る（2026-12-06 本人が記入済み）

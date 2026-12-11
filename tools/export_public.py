@@ -18,7 +18,7 @@ EXCLUDE = [
     r'^\.github/workflows/check-support\.yml$',
 ]
 # 写したあとに残っていてはいけない文字（手元のパスなど）
-FORBID = [r'C:[/\\]Users', r'[A-Z]:[/\\]すばら', r'@gmail\.com', r'discord(app)?\.com/api/webhooks/\d', r'acl:consumerKey=[0-9a-f]{16,}']
+FORBID = [r'ユーザー', r'了承', r'C:[/\\]Users', r'[A-Z]:[/\\]すばら', r'@gmail\.com', r'discord(app)?\.com/api/webhooks/\d', r'acl:consumerKey=[0-9a-f]{16,}']
 
 
 def main():
