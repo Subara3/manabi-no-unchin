@@ -1,0 +1,93 @@
+{
+  "operator": "横浜シーサイドライン",
+  "checked": "2026-12-08",
+  "sources": [
+    {
+      "url": "https://www.seasideline.co.jp/fare_ticket/document/commuter_pass_bs.pdf",
+      "title": "通勤・通学定期旅客運賃表（大人、駅間表、2019年10月1日現在）",
+      "sha256": "195a1590591ce40525f3456203606c238149b8081d46585b6a545e1c38e2d37b",
+      "fetched": "2026-12-08"
+    },
+    {
+      "url": "https://www.seasideline.co.jp/fare_ticket/document/commuter_pass_normal10.pdf",
+      "title": "普通旅客運賃表（大人、磁気運賃）・営業キロ程表（2019年10月1日現在）",
+      "sha256": "927c47bfe436ceb2b816f9323049b576644c65192065a670eb68436a334db9c3",
+      "fetched": "2026-12-08"
+    },
+    {
+      "url": "https://www.seasideline.co.jp/fare_ticket/document/commuter_pass_normal1.pdf",
+      "title": "普通旅客運賃表（大人、IC運賃1円単位）・営業キロ程表",
+      "sha256": "431e191e7f37d7dcaba5ddb50feff17b9684b0cc4d0d9d652641aea27f755450",
+      "fetched": "2026-12-08"
+    },
+    {
+      "url": "https://www.seasideline.co.jp/fare_ticket/commuter_pass/index.html",
+      "title": "定期券",
+      "sha256": "8d6777245a07b26cfdf441e66f9c814f5d0b2c824122b3018df5499b63fba02b",
+      "fetched": "2026-12-08"
+    }
+  ],
+  "basis": "km",
+  "lines": [
+    "*"
+  ],
+  "school_hs": {
+    "bands": [
+      [
+        2,
+        4870,
+        13880,
+        26300
+      ],
+      [
+        4,
+        5500,
+        15680,
+        29700
+      ],
+      [
+        7,
+        6150,
+        17530,
+        33210
+      ],
+      [
+        null,
+        6580,
+        18760,
+        35540
+      ]
+    ],
+    "note": "公式の表は駅間表のみ。営業キロ程表（0.1km単位）と全14駅・91組を突き合わせ、普通運賃の額ごとに通学定期の額が1つに決まり、キロでも食い違いなく帯にできた：2.0kmまで／2.1〜4.0km／4.1〜6.8km（実在の組の最大）／7.3km以上（実在の組の最小）。7km境目は6.9〜7.2kmの組がないための推定。通学定期は1種類（高校生・大学生の区別なし）。"
+  },
+  "school_univ": null,
+  "ticket": {
+    "bands": [
+      [
+        2,
+        240
+      ],
+      [
+        4,
+        270
+      ],
+      [
+        7,
+        300
+      ],
+      [
+        null,
+        320
+      ]
+    ],
+    "kind": "きっぷ",
+    "note": "磁気運賃（10円単位）。IC運賃は234/265/295/316円。"
+  },
+  "zones": null,
+  "extra": [],
+  "other_tables": [],
+  "unverified": [
+    "キロ帯の境目（とくに7km）は規則の条文では確認しておらず、駅間表と営業キロ程表からの推定。旅客営業規則は公式サイトで見つけていない。"
+  ],
+  "notes": "金沢シーサイドライン（新杉田〜金沢八景 10.8km）全線。額は2019年10月1日現在の表（2026年12月時点で公式サイトに掲載のもの）。"
+}

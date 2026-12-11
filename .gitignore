@@ -1,0 +1,27 @@
+# 取ってきた元データ（取り直せる・再配布できないものを含む）
+data/gtfs/
+data/ksj/
+data/estat/
+data/isj/
+data/gsi/
+web/data/feeds/
+# 計算して作るもの（tools/ のスクリプトで作り直せる）
+web/data/commute/
+web/data/karte/
+web/data/p04/
+web/data/towns/
+site_manabi/public/
+# 作業用
+.wrangler/
+**/.wrangler/
+node_modules/
+.yomiyasu/
+*.log
+# 秘密の値（念のため。いまはフォルダの外に置いている）
+.env
+*.secret
+odpt_token.txt
+discord_webhook.txt
+# Python のキャッシュ
+__pycache__/
+*.pyc

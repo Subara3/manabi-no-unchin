@@ -1,0 +1,85 @@
+{
+  "operator": "ゆりかもめ",
+  "checked": "2026-12-08",
+  "sources": [
+    {
+      "url": "https://www.yurikamome.co.jp/ticket/about/regular.html",
+      "title": "定期乗車券（営業キロ程ごとの普通運賃・通勤／通学定期 1・3・6ヶ月、2019/10/1改定）",
+      "sha256": "ca9f89746b34720b335eede26b6dcb020ad2f836a9c8919eec77d2453e5bfa92",
+      "fetched": "2026-12-08"
+    },
+    {
+      "url": "https://www.yurikamome.co.jp/fare_ticket.pdf",
+      "title": "定期旅客運賃表（駅間表、令和元年10月1日改定）照合用",
+      "sha256": "efef45352775fba312385a9ff7eefa80c50d28f20ef852c05a7591feee1c61b5",
+      "fetched": "2026-12-08"
+    },
+    {
+      "url": "https://www.yurikamome.co.jp/ticket/about/normal.html",
+      "title": "普通乗車券（きっぷ190/260/330/390円、IC 189/251/325/388円）",
+      "sha256": "4f1980f47f1f1552ff753bfefadd89ef1b089fb270ab510ed6d087c3a5501ace",
+      "fetched": "2026-12-08"
+    }
+  ],
+  "basis": "km",
+  "lines": [
+    "*"
+  ],
+  "school_hs": {
+    "bands": [
+      [
+        2,
+        3360,
+        9580,
+        18150
+      ],
+      [
+        5,
+        4480,
+        12770,
+        24200
+      ],
+      [
+        8,
+        5780,
+        16480,
+        31220
+      ],
+      [
+        null,
+        6910,
+        19700,
+        37320
+      ]
+    ],
+    "note": "公式の表は営業キロ程「～2.0」「2.1～5.0」「5.1～8.0」「8.1～」（0.1km単位）の4段。通学定期は1種類（対象は小学校〜大学など。高校生・大学生の区別なし）。"
+  },
+  "school_univ": null,
+  "ticket": {
+    "bands": [
+      [
+        2,
+        190
+      ],
+      [
+        5,
+        260
+      ],
+      [
+        8,
+        330
+      ],
+      [
+        null,
+        390
+      ]
+    ],
+    "kind": "きっぷ",
+    "note": "ICは189/251/325/388円。"
+  },
+  "zones": null,
+  "extra": [],
+  "other_tables": [],
+  "unverified": [],
+  "notes": "東京臨海新交通臨海線（新橋〜豊洲）全線。キロ帯の境目は0.1km単位（2.0km、5.0km、8.0km）なので、推計の線路距離が境目付近だと帯を取り違えやすい。駅間の定期運賃表（fare_ticket.pdf）は新橋起点の列でキロ帯の額と一致。"
+}

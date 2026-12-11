@@ -1,0 +1,53 @@
+{
+  "operator": "阿佐海岸鉄道",
+  "checked": "2026-12-08",
+  "sources": [
+    {
+      "url": "https://asatetu.com/dmv/wp-content/uploads/2024/03/fee_weekday_20240312.png",
+      "title": "平日ルート 運賃表（DMV、駅間表 大人・小人、画像）",
+      "sha256": "99bce1b74771ba1d748b2fbde6881040a9ceaa6d8bc4d2afbbe0516cdd04a5d9",
+      "fetched": "2026-12-08"
+    },
+    {
+      "url": "https://asatetu.com/dmv/wp-content/uploads/2024/03/fee_weekend_20240312.png",
+      "title": "土日祝日ルート 運賃表（鉄道区間の額は平日と同じ）",
+      "sha256": "c72de36e7d53306e3a662ad4b29b8ae20b57b4efd5a8a9ca94211a1c5c286d4d",
+      "fetched": "2026-12-08"
+    },
+    {
+      "url": "https://asatetu.com/fee/",
+      "title": "運賃表",
+      "sha256": "762eedf3af5a3b8465cdf1c2cff79745bb130423bfa74ad2a347b70dc21e45c0",
+      "fetched": "2026-12-08"
+    },
+    {
+      "url": "https://asatetu.com/ticket/",
+      "title": "乗車券（通勤定期券 6,000円より、通学定期券もあり、宍喰駅で発売）",
+      "sha256": "469df788eaf3d976637d4748ab154ee19546bf1aeb66cdcaca9db5fc82d384fd",
+      "fetched": "2026-12-08"
+    }
+  ],
+  "basis": "pairs",
+  "lines": ["*"],
+  "school_hs": null,
+  "school_univ": null,
+  "ticket": {
+    "bands": null,
+    "kind": "きっぷ",
+    "stations": ["阿波海南", "海部", "宍喰", "甲浦"],
+    "pairs": [
+      ["阿波海南", "海部", 200],
+      ["阿波海南", "宍喰", 400],
+      ["阿波海南", "甲浦", 500],
+      ["海部", "宍喰", 300],
+      ["海部", "甲浦", 400],
+      ["宍喰", "甲浦", 200]
+    ],
+    "note": "DMV の大人運賃のうち、阿佐東線の鉄道区間の駅（阿波海南・海部・宍喰・甲浦）どうしの額。運賃は100円単位。道路区間（阿波海南文化村・海の駅東洋町・道の駅宍喰温泉・室戸方面）は鉄道ではないので入れていない。"
+  },
+  "zones": null,
+  "extra": [],
+  "other_tables": [],
+  "unverified": ["通学定期の額：公式サイトは「通勤定期券 6, 000円より（宍喰駅で発売）」「通学定期券もございます」と書くだけで、通学定期の運賃表は見つからなかった。school_hs は null。", "高校生と大学生で通学定期が違うかは確認できなかった。"],
+  "notes": "阿佐東線（阿波海南〜甲浦）。DMV（線路と道路を走る車両）で運行。通学定期の額がないため、この会社の区間は年額を推計できない（普通運賃の往復×通学日数で代える場合はその旨を明記すること）。"
+}

@@ -1,0 +1,2779 @@
+{
+ "_説明": "補助を推計に使うかどうかと、その条件。calc=false の制度は画面に一覧として出すだけ。income: none=所得の条件なし / most=年収約910万円未満の目安（大半の世帯） / low=年収約590万円未満の目安 / hikazei=住民税非課税の世帯など / hitorioya=ひとり親の世帯（児童扶養手当の受給など）。school: any / same_city=住んでいる市町村の中の高校 / pref=県立だけ。modes: 推計に使う交通（bus, rail, または事業者名） / school に学校名（P29の表記）の配列を書くと、その高校に通う場合だけ当てる。rule を書くと推計ではその決め方を使う（原文が表などのとき、少なめの額で） / exclude_codes=当てない市区町村 / min_km=学校までの直線距離がこれ以上のときだけ / min_cost_year=年額がこれ以上のときだけ / note=推計での扱いのメモ",
+ "fukuoka-pref-ritou-koukousei": {
+  "calc": false,
+  "why": "離島の船賃と下宿費"
+ },
+ "nagasaki-pref-public-commute-hikazei": {
+  "calc": true,
+  "income": "hikazei",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "nagasaki-pref-public-commute-kazei": {
+  "calc": true,
+  "income": "most",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "nagasaki-pref-ritou-koukousei": {
+  "calc": false,
+  "why": "離島の船賃"
+ },
+ "nagasaki-pref-private-commute": {
+  "calc": false,
+  "why": "私立高校の生徒が対象"
+ },
+ "kagoshima-pref-kenritsu-tsugaku-2026": {
+  "calc": true,
+  "income": "most",
+  "school": "pref",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "okinawa-pref-bus-tsugaku-free-2026": {
+  "calc": true,
+  "income": "hikazei",
+  "school": "any",
+  "modes": [
+   "bus",
+   "沖縄都市モノレール"
+  ]
+ },
+ "okinawa-pref-shiritsu-bus-tsugaku-free-2026": {
+  "calc": false,
+  "why": "私立高校の生徒が対象"
+ },
+ "okinawa-pref-enkyori-tsugaku-2026": {
+  "calc": true,
+  "income": "low",
+  "school": "any",
+  "modes": [
+   "bus",
+   "沖縄都市モノレール"
+  ]
+ },
+ "okinawa-pref-shiritsu-enkyori-tsugaku-2026": {
+  "calc": false,
+  "why": "私立高校の生徒が対象"
+ },
+ "fukuoka-ashiya-koukousei-tsugaku": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "matsuura-koukou-kouro": {
+  "calc": false,
+  "why": "松浦高校の航路だけ"
+ },
+ "higashisonogi-tsugakuhi-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "kumamoto-minamiaso-2025": {
+  "calc": false,
+  "why": "補助の決め方が公表されていない"
+ },
+ "oita-saiki-enkyori-tsugaku": {
+  "calc": true,
+  "income": "none",
+  "school": "same_city",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "oita-saiki-ritou-koukousei": {
+  "calc": false,
+  "why": "離島の船賃"
+ },
+ "oita-nakatsu-teiju-tsugaku": {
+  "calc": false,
+  "why": "市の周辺部の決まった地区だけ（地区をメッシュに当てはめられない）"
+ },
+ "oita-nakatsu-yabakei-tsugaku": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "大分県立中津南高等学校耶馬渓校"
+  ],
+  "modes": [
+   "bus"
+  ]
+ },
+ "oita-usa-bus-teiki-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "same_city",
+  "modes": [
+   "bus"
+  ]
+ },
+ "oita-hita-ringyo-zenkoku-tsugaku": {
+  "calc": false,
+  "why": "日田林工林業科の全国募集の生徒だけ"
+ },
+ "miyazaki-kobayashi-bus-tsugaku": {
+  "calc": true,
+  "income": "none",
+  "school": "same_city",
+  "modes": [
+   "bus"
+  ]
+ },
+ "miyazaki-ebino-bus-tsugaku": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "miyazaki-ebino-iino-enkyori": {
+  "calc": false,
+  "why": "飯野高校と決まった中学校区の出身者だけ"
+ },
+ "tottori-pref-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "tottori-iwami-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "tottori-iwami-town-newstudent-2026": {
+  "calc": false,
+  "why": "入学直後3か月分だけ"
+ },
+ "tottori-wakasa-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "tottori-chizu-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "tottori-yazu-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "tottori-misasa-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "rule": {
+   "type": "over_cap",
+   "cap_month": 7000,
+   "rate": 1.0,
+   "max_year": null
+  },
+  "note": "距離に応じた額【A】は入れず、定期代の月7,000円を超える分で計算（少なめ）"
+ },
+ "tottori-kotoura-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "tottori-daisen-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "rule": {
+   "type": "over_cap",
+   "cap_month": 3500,
+   "rate": 1.0,
+   "max_year": null
+  },
+  "note": "月7,000円を超えるときは家庭の負担が月3,500円になる。7,000円以下では少なめになる"
+ },
+ "tottori-nanbu-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "tottori-houki-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "通学に限らない定額の手当。家庭の負担を減らすものとして当てる"
+ },
+ "tottori-nichinan-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "rule": {
+   "type": "over_cap",
+   "cap_month": 7000,
+   "rate": 1.0,
+   "max_year": null
+  },
+  "note": "県の基準（月7,000円を超える分）以上の補助なので、県の基準で計算（少なめ）"
+ },
+ "tottori-hino-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "tottori-kofu-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "matsue-freepass-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "matsue-city-tsugakushien-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "matsue-city-hitorioya-2026": {
+  "calc": true,
+  "income": "hitorioya",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "hamada-city-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "unnan-city-kisukisen-2026": {
+  "calc": false,
+  "why": "特定の路線・区間だけ（区画の経路と照らし合わせられない）"
+ },
+ "niimi-city-2026": {
+  "calc": false,
+  "why": "令和6年度以前の入学者だけ（新入生は対象外）"
+ },
+ "yakage-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "岡山県立矢掛高等学校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "rule": {
+   "type": "rate",
+   "rate": 0.2,
+   "max_year": 80000
+  },
+  "note": "10万円までの部分の2割・超える部分の5割（年8万円まで）のうち、少なめに一律2割で計算"
+ },
+ "bizen-city-ryokuyo-2026": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "岡山県立備前緑陽高等学校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "kasaoka-city-ritou": {
+  "calc": false,
+  "why": "離島の船賃・下宿費"
+ },
+ "maniwa-city-norikae-2026": {
+  "calc": false,
+  "why": "特定の路線・区間だけ（区画の経路と照らし合わせられない）"
+ },
+ "nagi-town-shugaku-shienkin": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "通学に限らない定額の手当。家庭の負担を減らすものとして当てる"
+ },
+ "nishiawakura-vill-shugaku-shienkin": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "通学に限らない定額の手当。家庭の負担を減らすものとして当てる"
+ },
+ "nagaoka-city-hs-bus-commute-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "joetsu-city-hs-commute-pass-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "min_cost_year": 120000,
+  "rule": {
+   "type": "fixed",
+   "amount": 10000,
+   "max_year": 10000
+  },
+  "note": "月1万円を超える定期で年1万円（月2万円を超えると2万円）。少なめに1万円"
+ },
+ "tsunan-town-hs-commute-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "sekikawa-village-commute-pass-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "東日本旅客鉄道"
+  ]
+ },
+ "kashiwazaki-city-hs-bus-coupon-campaign-2026": {
+  "calc": false,
+  "why": "回数券の値引きで、通学定期は安くならない"
+ },
+ "itoigawa-city-commute-pass-2026": {
+  "calc": false,
+  "why": "補助の決め方が公表資料から計算できない"
+ },
+ "itoigawa-city-oito-line-pass": {
+  "calc": false,
+  "why": "補助の決め方が公表資料から計算できない"
+ },
+ "myoko-city-hs-commute-pass": {
+  "calc": false,
+  "why": "補助の決め方が公表資料から計算できない"
+ },
+ "nanto-city-hs-commute-support-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "oyabe-city-hs-bus-pass-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "tateyama-town-hs-chitetsu-pass-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "富山地方鉄道"
+  ]
+ },
+ "tateyama-town-public-housing-commute": {
+  "calc": false,
+  "why": "特定の町営住宅の入居者だけ"
+ },
+ "ishikawa-pref-disaster-affected-students-commute-2026": {
+  "calc": false,
+  "why": "地震・豪雨で通学方法が変わった生徒だけ"
+ },
+ "noto-railway-commute-pass-subsidized-fare": {
+  "calc": false,
+  "why": "運賃に組み込み済み（運賃表が補助後の額）"
+ },
+ "eiheiji-town-echizen-railway-commute-pass-20pct": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "えちぜん鉄道"
+  ]
+ },
+ "eiheiji-town-keifuku-bus-commute-pass-20pct": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "eiheiji-town-single-parent-commute-pass": {
+  "calc": true,
+  "income": "hitorioya",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "minamiechizen-town-hs-commute-pass-2025": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "ハピラインふくい"
+  ]
+ },
+ "minamiechizen-town-single-parent-hs-commute": {
+  "calc": true,
+  "income": "hitorioya",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "echizen-city-single-parent-hs-commute-pass-2026": {
+  "calc": true,
+  "income": "hitorioya",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "ono-city-keifuku-katsuyama-ono-bus-commute": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "福井県立勝山高等学校"
+  ],
+  "modes": [
+   "bus"
+  ]
+ },
+ "tsuruga-city-obama-line-commute-pass-2026": {
+  "calc": false,
+  "why": "特定の路線・区間だけ（区画の経路と照らし合わせられない）"
+ },
+ "takahama-town-hs-commute": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "takahama-town-single-parent-hs-commute": {
+  "calc": true,
+  "income": "hitorioya",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "ohi-town-hs-commute": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "sabae-city-single-parent-hs-commute-pass": {
+  "calc": true,
+  "income": "hitorioya",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "minobu-town-municipal-bus-free-to-hs": {
+  "calc": false,
+  "why": "町営バスだけ（路線バス・鉄道は対象外）"
+ },
+ "nagano-pref-enkyori-tsugakuhi-loan": {
+  "calc": false,
+  "why": "貸与（返す必要がある）"
+ },
+ "nagano-city-kaso-hs-commute-2026": {
+  "calc": false,
+  "why": "市町村の中の決まった地区だけ（地区を区画に当てはめられない）"
+ },
+ "nagano-city-hitorioya-hs-commute-2026": {
+  "calc": true,
+  "income": "hitorioya",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "ueda-city-hs-commute-13km-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "ueda-city-hs-commute-area-2026": {
+  "calc": false,
+  "why": "市町村の中の決まった地区だけ（地区を区画に当てはめられない）"
+ },
+ "iizuna-town-hs-commute-rail": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "rail"
+  ]
+ },
+ "iizuna-town-hs-commute-bus": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "shinano-town-hs-rail-teiki": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "rail"
+  ]
+ },
+ "shinano-town-hitorioya-hs-rail": {
+  "calc": true,
+  "income": "hitorioya",
+  "school": "any",
+  "modes": [
+   "rail"
+  ]
+ },
+ "yamanouchi-town-hs-commute-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "kiso-town-hs-commute": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "ogawa-village-hs-fixed": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "通学に限らない定額の手当。家庭の負担を減らすものとして当てる"
+ },
+ "ogawa-village-hs-commute-over": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "nagawa-town-hs-commute": {
+  "calc": false,
+  "why": "補助の決め方が公表資料から計算できない"
+ },
+ "shiojiri-city-hitorioya-hs-commute": {
+  "calc": true,
+  "income": "hitorioya",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "chikuhoku-village-jr-teiki-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "東日本旅客鉄道"
+  ]
+ },
+ "agematsu-town-hs-commute": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "miyota-town-hs-shugaku-shienkin": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "通学に限らない定額の手当。家庭の負担を減らすものとして当てる"
+ },
+ "takayama-city-hs-commute-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "nakatsugawa-city-hs-bus-commute-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ],
+  "rule": {
+   "type": "pay_cap",
+   "rate": 0.5,
+   "cap_month": 10000,
+   "max_year": null
+  },
+  "note": "家庭の負担は min(定期代の1/2, 月1万円)。明知鉄道の分は入れていない"
+ },
+ "ena-city-akechi-rail-hs-pass-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "明知鉄道"
+  ]
+ },
+ "motosu-city-neo-commute-2026": {
+  "calc": false,
+  "why": "市町村の中の決まった地区だけ（地区を区画に当てはめられない）"
+ },
+ "seki-city-nagara-rail-bus-transfer-free": {
+  "calc": false,
+  "why": "特定の路線・区間だけ（区画の経路と照らし合わせられない）"
+ },
+ "ibigawa-town-yoro-tarumi-rail-hs-pass-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "養老鉄道",
+   "樽見鉄道"
+  ]
+ },
+ "ono-town-gifu-hs-bus-rail-pass-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "mino-city-highway-nagoya-commute-pass-2026": {
+  "calc": false,
+  "why": "特定の路線・区間だけ（区画の経路と照らし合わせられない）"
+ },
+ "wanouchi-town-hs-bus-pass-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "shizuoka-pref-enkyori-tsugaku-hojo": {
+  "calc": true,
+  "income": "hikazei",
+  "school": "pref",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "kawazu-town-hs-izukyu-teiki-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "伊豆急行"
+  ]
+ },
+ "toyota-city-hs-bus-teiki-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "shitara-town-hs-bus-commute": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "toyone-village-hs-shugaku-josei": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "hokkaido-pref-enkyori-boshuteishi": {
+  "calc": false,
+  "why": "募集停止校のある市町村の出身者だけ"
+ },
+ "hokkaido-sapporo-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "hokkaido-kitahiroshima-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "hokkaido-akabira": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "通学に限らない定額の手当。家庭の負担を減らすものとして当てる"
+ },
+ "hokkaido-shibetsu-shoun-bus": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "北海道士別翔雲高等学校"
+  ],
+  "modes": [
+   "bus"
+  ]
+ },
+ "hokkaido-shibetsu-higashi-bus": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "北海道士別東高等学校"
+  ],
+  "modes": [
+   "bus"
+  ],
+  "min_km": 4,
+  "rule": {
+   "type": "over_cap",
+   "cap_month": 16850,
+   "rate": 1.0,
+   "max_year": null
+  },
+  "note": "4月と11〜3月の半額補助は入れず、月16,850円を超える分だけで計算（少なめ）"
+ },
+ "hokkaido-tobetsu-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "hokkaido-nakafurano": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "rail"
+  ],
+  "rule": {
+   "type": "fixed",
+   "amount": 24000,
+   "max_year": 24000
+  },
+  "note": "駅間の距離に応じた定額（年24,000〜56,400円）のうち最も少ない額"
+ },
+ "hokkaido-toyoura": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "hokkaido-yakumo-yakumokoko": {
+  "calc": false,
+  "why": "特定の高校の生徒だけ"
+ },
+ "hokkaido-date-otaki": {
+  "calc": false,
+  "why": "市町村の中の決まった地区だけ（地区を区画に当てはめられない）"
+ },
+ "hokkaido-urahoro-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "hokkaido-ashibetsu-koko-2025": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "北海道芦別高等学校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "min_km": 6
+ },
+ "hokkaido-fukagawa-koko-2026": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "北海道深川西高等学校",
+   "北海道深川東高等学校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "min_km": 6,
+  "rule": {
+   "type": "over_cap",
+   "cap_month": 5000,
+   "rate": 0.3333333333333333,
+   "max_year": 50000
+  },
+  "note": "鉄道・バスのうち少なめの側（一定額 月5,000円、上限 年5万円）で計算"
+ },
+ "hokkaido-shari-bus": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "北海道斜里高等学校"
+  ],
+  "modes": [
+   "bus"
+  ]
+ },
+ "hokkaido-shari-maguchi": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "北海道斜里高等学校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "hokkaido-kikonai-shiteiko": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "北海道知内高等学校",
+   "北海道福島商業高等学校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "rule": {
+   "type": "over_cap",
+   "cap_month": 10000,
+   "rate": 0.5,
+   "max_year": null
+  },
+  "note": "月1万円までの部分の1/4は入れず、超える部分の1/2だけで計算（少なめ）"
+ },
+ "hokkaido-kikonai-isaribi": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "道南いさりび鉄道"
+  ]
+ },
+ "hokkaido-oshamambe-koko": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "北海道長万部高等学校"
+  ],
+  "modes": [
+   "rail"
+  ]
+ },
+ "hokkaido-engaru-koko": {
+  "calc": false,
+  "why": "特定の高校の生徒だけ"
+ },
+ "hokkaido-numata-ganbaru-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "通学に限らない定額の手当。家庭の負担を減らすものとして当てる"
+ },
+ "hokkaido-rankoshi-koko": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "北海道蘭越高等学校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "hokkaido-nakagawa-enkyori": {
+  "calc": false,
+  "why": "補助の決め方が公表資料から計算できない"
+ },
+ "hokkaido-toyokoro-shugaku-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "通学に限らない定額の手当。家庭の負担を減らすものとして当てる"
+ },
+ "hokkaido-nakagawa-shugaku": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "通学に限らない定額の手当。家庭の負担を減らすものとして当てる"
+ },
+ "hokkaido-naie-2025": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "hokkaido-teshikaga-kawayu": {
+  "calc": false,
+  "why": "特定の高校の生徒だけ"
+ },
+ "hokkaido-teshikaga-chogai-2026": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "北海道弟子屈高等学校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "hokkaido-urahoro-shugaku": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "通学に限らない定額の手当。家庭の負担を減らすものとして当てる"
+ },
+ "aomori-ikuei-tsugaku-menjo": {
+  "calc": false,
+  "why": "育英奨学会の奨学生だけ（返還免除）"
+ },
+ "iwate-pref-hisaichi-tsugaku-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "iwate-morioka-igr-tamayama-2026": {
+  "calc": false,
+  "why": "市町村の中の決まった地区だけ（地区を区画に当てはめられない）"
+ },
+ "iwate-iwatetown-igr-2026": {
+  "calc": false,
+  "why": "補助の決め方が公表資料から計算できない"
+ },
+ "iwate-ichinohe-igr-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "アイジーアールいわて銀河鉄道"
+  ]
+ },
+ "iwate-ichinohe-hokuo-2026": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "岩手県立一戸高等学校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "北桜高校総合校舎は学校データ（2023年）では一戸高校として載っている"
+ },
+ "iwate-hachimantai-teiki": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "iwate-hirono-hachinohe-line": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "東日本旅客鉄道"
+  ]
+ },
+ "iwate-hirono-bus-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "iwate-miyako-yamadasen-2025": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "東日本旅客鉄道"
+  ]
+ },
+ "iwate-iwaizumi-iwaizumi-hs": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "岩手県立岩泉高等学校"
+  ],
+  "modes": [
+   "bus"
+  ],
+  "min_km": 6
+ },
+ "iwate-hanamaki-ohasama-hs": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "岩手県立大迫高等学校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "iwate-tono-shinai-koko": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "岩手県立遠野高等学校",
+   "岩手県立遠野緑峰高等学校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "miyagi-kakuda-abukyu-teiki-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "阿武隈急行"
+  ]
+ },
+ "miyagi-marumori-abukyu-teiki-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "阿武隈急行"
+  ]
+ },
+ "miyagi-kawasaki-schoolbus-kawasakikou": {
+  "calc": false,
+  "why": "特定の高校の生徒だけ"
+ },
+ "akita-kitaakita-nairiku-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "秋田内陸縦貫鉄道"
+  ],
+  "rule": {
+   "type": "rate",
+   "rate": 0.4,
+   "max_year": null
+  },
+  "note": "区間別の補助額表でおよそ4〜6割。少なめに4割で計算"
+ },
+ "akita-semboku-nairiku-2026": {
+  "calc": false,
+  "why": "補助の決め方が公表資料から計算できない"
+ },
+ "akita-yurihonjo-community-bus-pass-2026": {
+  "calc": false,
+  "why": "市のコミュニティバスだけ（路線バスは対象外）"
+ },
+ "yamagata-tsuruoka-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "fukushima-date-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "fukushima-shimogo-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "fukushima-aizubange-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "fukushima-mishima-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "fukushima-kitashiobara-bus": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "fukushima-samegawa-tsugaku": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "fukushima-nihonmatsu-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "min_km": 10,
+  "note": "通学に限らない定額の手当。家庭の負担を減らすものとして当てる"
+ },
+ "fukushima-asakawa-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "通学に限らない定額の手当。家庭の負担を減らすものとして当てる"
+ },
+ "fukushima-kawauchi-enkyori": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "fukushima-naraha-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "fukushima-namie-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "pref",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "mugi-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "kamiyama-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "kamiyama-joseiko-2026": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "徳島県立城西高等学校神山校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "exclude_codes": [
+   "36342"
+  ]
+ },
+ "minami-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "sanagochi-village-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "katsuura-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "通学に限らない定額の手当。家庭の負担を減らすものとして当てる"
+ },
+ "higashimiyoshi-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "通学に限らない定額の手当。家庭の負担を減らすものとして当てる"
+ },
+ "mima-city-fureai-bus": {
+  "calc": false,
+  "why": "特定の路線・区間だけ（区画の経路と照らし合わせられない）"
+ },
+ "manno-town-bus-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "marugame-city-ritou-2026": {
+  "calc": false,
+  "why": "離島の船賃・下宿費"
+ },
+ "sakaide-city-ritou-2026": {
+  "calc": false,
+  "why": "市町村の中の決まった地区だけ（地区を区画に当てはめられない）"
+ },
+ "imabari-city-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "same_city",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "uwajima-city-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "uwajima-city-ritou-geshuku": {
+  "calc": false,
+  "why": "離島の船賃・下宿費"
+ },
+ "tobe-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "matsuno-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "kihoku-town-enkyori": {
+  "calc": false,
+  "why": "市町村の中の決まった地区だけ（地区を区画に当てはめられない）"
+ },
+ "kamijima-town-yuge-tsugaku": {
+  "calc": false,
+  "why": "離島の船賃・下宿費"
+ },
+ "kochi-pref-2026": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "高知県立室戸高等学校",
+   "高知県立中芸高等学校",
+   "高知県立城山高等学校",
+   "高知県立嶺北高等学校",
+   "高知県立高知追手前高等学校吾北分校",
+   "高知県立高岡高等学校",
+   "高知県立高知海洋高等学校",
+   "高知県立佐川高等学校",
+   "高知県立窪川高等学校",
+   "高知県立檮原高等学校",
+   "高知県立四万十高等学校",
+   "高知県立大方高等学校",
+   "高知県立中村高等学校西土佐分校",
+   "高知県立宿毛工業高等学校",
+   "高知県立宿毛高等学校",
+   "高知県立清水高等学校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "shimanto-town-kochi-2026": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "高知県立窪川高等学校",
+   "高知県立四万十高等学校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "rule": {
+   "type": "rate",
+   "rate": 0.5,
+   "max_year": null
+  },
+  "note": "月額から3,000円（町外5,000円）を引いた額のほうが大きい場合は入れず、半額で計算（少なめ）"
+ },
+ "otoyo-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "nakatosa-town-2024": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "kitagawa-vill-2022": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "kami-city-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "tsuno-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "muroto-city-2026": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "高知県立室戸高等学校"
+  ],
+  "modes": [
+   "bus"
+  ]
+ },
+ "ochi-town-2025": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "rule": {
+   "type": "fixed",
+   "amount": 24000,
+   "max_year": 24000
+  },
+  "note": "佐川町まで月2,000円、佐川町より先は定期代の1/2（月5,000円まで）。少なめに月2,000円"
+ },
+ "toba-city-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "iga-city-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "toyono-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "chihayaakasaka-vill-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "kaizuka-city-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "tambasasayama-city-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "same_city",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "min_km": 10,
+  "rule": {
+   "type": "fixed",
+   "amount": 8333,
+   "max_year": 8333
+  },
+  "note": "在学中1回の定額（2.5万〜10万円）のうち最も少ない2.5万円を3年で割った額"
+ },
+ "awaji-city-2026": {
+  "calc": false,
+  "why": "補助の決め方が公表資料から計算できない"
+ },
+ "awaji-city-lowincome-2026": {
+  "calc": true,
+  "income": "hikazei",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "kobe-city-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "kobe-city-hitorioya-2026": {
+  "calc": true,
+  "income": "hitorioya",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "kamikawa-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "西日本旅客鉄道"
+  ]
+ },
+ "kami-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "tamba-city-bus-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "tamba-city-jr-kakogawa-2026": {
+  "calc": false,
+  "why": "特定の路線・区間だけ（区画の経路と照らし合わせられない）"
+ },
+ "nishiwaki-city-jr-kakogawa-2026": {
+  "calc": false,
+  "why": "特定の路線・区間だけ（区画の経路と照らし合わせられない）"
+ },
+ "shiso-city-bus-flat-2026": {
+  "calc": false,
+  "why": "高校生専用でない運賃の仕組み"
+ },
+ "toyooka-city-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "yabu-city-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "minamiawaji-city-2026": {
+  "calc": false,
+  "why": "特定の路線・区間だけ（区画の経路と照らし合わせられない）"
+ },
+ "tanabe-city-2026": {
+  "calc": true,
+  "income": "low",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "nachikatsuura-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "susami-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "西日本旅客鉄道"
+  ]
+ },
+ "taiji-town-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "西日本旅客鉄道"
+  ]
+ },
+ "kitayama-village-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "hitachiota-city-hs-bus-teiki-josei": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "hokota-city-enkyori-tsugaku-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "min_km": 6
+ },
+ "tsukuba-city-hs-enkyori-tsugaku": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "min_km": 6
+ },
+ "namegata-city-hs-tsugaku-shienkin-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "通学に限らない定額の手当。家庭の負担を減らすものとして当てる"
+ },
+ "utsunomiya-city-lightline-bus-renraku-teiki-2026": {
+  "calc": false,
+  "why": "特定の路線・区間だけ（区画の経路と照らし合わせられない）"
+ },
+ "nasukarasuyama-city-jr-karasuyama-teiki-2026": {
+  "calc": false,
+  "why": "補助の決め方が公表資料から計算できない"
+ },
+ "takanezawa-town-jr-karasuyama-teiki-2026": {
+  "calc": false,
+  "why": "特定の路線・区間だけ（区画の経路と照らし合わせられない）"
+ },
+ "ichikai-town-hs-tsugaku-shien-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "shimonita-town-hs-tsugaku-teiki-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "上信電鉄"
+  ]
+ },
+ "chichibu-city-hs-commute-local-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "same_city",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "chichibu-city-hs-commute-outside-2026": {
+  "calc": false,
+  "why": "補助の決め方が公表資料から計算できない"
+ },
+ "ogano-town-hs-commute-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "nagatoro-town-hs-tsugaku-ouenkin-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "通学に限らない定額の手当。家庭の負担を減らすものとして当てる"
+ },
+ "katsuura-city-hs-teiki-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "katsuura-city-limited-express-2026": {
+  "calc": false,
+  "why": "特定の路線・区間だけ（区画の経路と照らし合わせられない）"
+ },
+ "minamiboso-city-hs-commute-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "narita-city-community-bus-student-pass-2026": {
+  "calc": false,
+  "why": "市のコミュニティバスだけ"
+ },
+ "aogashima-vill-rito-hs-shugaku-shien": {
+  "calc": false,
+  "why": "離島の船賃・下宿費"
+ },
+ "toshima-vill-rito-hs-shugaku-shien": {
+  "calc": false,
+  "why": "離島の船賃・下宿費"
+ },
+ "yugawara-town-hs-teiki-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "hakone-town-hs-commute-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "aikawa-town-hs-bus-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "kiyokawa-village-hs-commute-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "kiyokawa-village-hs-commute-single-parent-2026": {
+  "calc": true,
+  "income": "hitorioya",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "kawasaki-city-single-parent-hs-commute-2026": {
+  "calc": true,
+  "income": "hitorioya",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "shima-city-bus-teiki-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "shima-city-agowan-ferry-2026": {
+  "calc": false,
+  "why": "あご湾定期船（船）の通学定期だけが対象"
+ },
+ "kameyama-city-hitorioya-tsugaku-2026": {
+  "calc": true,
+  "income": "hitorioya",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "kumano-city-koukou-tsugaku": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "三重県立熊野青藍高等学校",
+   "三重県立木本高等学校",
+   "三重県立紀南高等学校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "minamiise-town-tsugakuhi-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "mie-kihoku-town-owase-bus-2026": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "三重県立尾鷲高等学校"
+  ],
+  "modes": [
+   "bus"
+  ],
+  "note": "補助は「正規額の4割程度」とだけ書かれているため0.4で計算"
+ },
+ "taiki-town-tsugaku-geshuku-2025": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "rule": {
+   "type": "fixed",
+   "amount": 18000,
+   "max_year": 18000
+  },
+  "note": "圏域ごとの定額表（年18,000〜72,000円）のうち最も少ない額を当てる。令和7年度分"
+ },
+ "watarai-town-shugaku-shienkin-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "通学費に限らない年20,000円の修学支援金。家庭の負担を減らすものとして当てる"
+ },
+ "aomori-rokkasho-songai-koko-tsugaku": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "school_not": [
+   "青森県立六ヶ所高等学校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "aomori-rokkasho-rokkasho-hs-bus": {
+  "calc": false,
+  "why": "六ヶ所高校の生徒だけで、支援の額も公表されていない"
+ },
+ "aomori-mutsu-tsugakuhi-2026": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "青森県立田名部高等学校",
+   "青森県立大湊高等学校",
+   "青森県立むつ工業高等学校",
+   "青森県立大間高等学校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "対象は下北地区の4校（大間高校は大間町）"
+ },
+ "aomori-nakadomari-tsugaku-support-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "aomori-yokohama-tsugaku-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "yamagata-asahi-yamako-teiki": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "山形県立谷地高等学校"
+  ],
+  "modes": [
+   "bus"
+  ],
+  "rule": {
+   "type": "rate",
+   "rate": 0.6,
+   "max_year": null
+  },
+  "note": "宮宿～谷地高校前の区間分の3分の2。谷地高校へバスで通う場合だけ当て、宮宿より奥からの区間外の運賃を見込んで少なめに一律6割で計算"
+ },
+ "yamagata-mamurogawa-eki-teiki-gift": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "rail"
+  ],
+  "note": "月1,000円相当の電子ギフト。真室川駅での購入が条件だが、町内のJR通学者に一律に当てる"
+ },
+ "yamagata-mamurogawa-mamurogawako-shien": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "山形県立新庄神室産業高等学校真室川校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "2・3年生の年5万円で計算（1年生の10万円は制服等を含むので使わない）。真室川校に通う場合だけ"
+ },
+ "yamagata-oe-aterazawa-jr-2026": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "山形県立左沢高等学校"
+  ],
+  "modes": [
+   "rail"
+  ]
+ },
+ "yamagata-oe-aterazawa-bus-2026": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "山形県立左沢高等学校"
+  ],
+  "modes": [
+   "bus"
+  ],
+  "note": "月3,000円の上限を年36,000円として計算"
+ },
+ "yamagata-oe-aterazawa-shugakuhi-2026": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "山形県立左沢高等学校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "2・3年生の年1万円で計算（少なめ）。商品券"
+ },
+ "yamagata-oe-kagayaku-koukousei-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "yamagata-kaneyama-kaneyamako-bus-2026": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "山形県立新庄南高等学校金山校"
+  ],
+  "modes": [
+   "bus"
+  ],
+  "exclude_codes": [
+   "06361"
+  ],
+  "note": "P29では旧校名「新庄南高等学校金山校」の表記"
+ },
+ "yamagata-takahata-takahatako-shugaku-2026": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "山形県立高畠高等学校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "2・3年生の年3万円で計算（少なめ）"
+ },
+ "yamagata-takahata-takahatako-jr-2026": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "山形県立高畠高等学校"
+  ],
+  "modes": [
+   "rail"
+  ],
+  "exclude_codes": [
+   "06381"
+  ]
+ },
+ "yamagata-takahata-takahatako-demand-2026": {
+  "calc": false,
+  "why": "町のデマンド交通による送迎で、路線バス・鉄道の定期代の推計に当てはめられない"
+ },
+ "yamagata-shonai-shoso-tsugaku-2026": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "山形県立庄内総合高等学校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "rule": {
+   "type": "fixed",
+   "amount": 6000,
+   "max_year": 6000
+  },
+  "note": "距離別（年6,000〜24,000円）のうち最も少ない6,000円で計算。商品券"
+ },
+ "yamagata-kahoku-yamako-tsugaku-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "yamagata-kahoku-yachiko-ouenken-2026": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "山形県立谷地高等学校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "2・3年生の1万円で計算（少なめ）。商品券"
+ },
+ "yamagata-yuza-yuzako-jr": {
+  "calc": false,
+  "why": "助成額の決め方が公表資料で確認できない（遊佐高校の生徒だけ）"
+ },
+ "yamagata-nishikawa-shugaku-shienkin-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "広報の予算紹介による。要件は未確認"
+ },
+ "yamagata-murayama-koko-nyugaku-ouenkin": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "rule": {
+   "type": "fixed",
+   "amount": 16000,
+   "max_year": 16000
+  },
+  "note": "入学時1回の5万円を3年で割り、少なめに年16,000円として計算"
+ },
+ "yamagata-oguni-boshi-shugakuhi": {
+  "calc": true,
+  "income": "hitorioya",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "toei-town-hs-tsugakuhi-hojo": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "rule": {
+   "type": "fixed",
+   "amount": 57000,
+   "max_year": null
+  },
+  "note": "資料の補助額（学校の所在地により年57千円～90千円）の最小の年57,000円で計算（少なめ）。額が年額かは未確認。通学費が57,000円より安い場合は通学費まで"
+ },
+ "minamichita-ritou-hs-shugaku-shien": {
+  "calc": false,
+  "why": "離島（篠島・日間賀島）の航路の運賃と下宿費だけ"
+ },
+ "minamichita-sea-s-card-bus": {
+  "calc": false,
+  "why": "海っ子バス（南知多・美浜環状線）だけの運賃補助。この区画のバスは運賃のデータがない"
+ },
+ "maebashi-city-hs-bus-teiki-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ],
+  "note": "対象路線は市内を運行する路線バス約30路線（要項に列挙）。推計のバスはすべて対象路線とみなす"
+ },
+ "tamamura-town-rosen-bus-tsugaku-teiki-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ],
+  "note": "対象は町内を走る永井バス前橋玉村線と群馬中央バス2路線（町のQ&Aで町内を運行する路線と説明）。推計で玉村町から使うバスはこれらの路線なので bus に当てる"
+ },
+ "takasaki-city-hs-tsugaku-shien-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "県外に及ぶ定期は対象外だが推計では区別しない"
+ },
+ "yoshioka-town-hs-koukyou-koutsuu-tsugaku-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "min_cost_year": 60000,
+  "rule": {
+   "type": "fixed",
+   "amount_month": 1000,
+   "max_year": 12000
+  },
+  "note": "月5,000円以上で月1,000円、月10,000円以上で月2,000円。少なめに一律月1,000円で計算"
+ },
+ "higashiagatsuma-town-hs-tsugaku-teiki-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "min_cost_year": 60000,
+  "note": "月5,000円以上のとき月1,000円"
+ },
+ "tomioka-city-joshin-tsugaku-teiki-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "上信電鉄"
+  ]
+ },
+ "shinto-village-rosen-bus-tsugaku-teiki-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "minakami-town-hs-tsugaku-teiki-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "rail",
+   "bus"
+  ],
+  "note": "路線バスは鎌田線・猿ヶ京線・水上線に限る。バスは行きの経路の路線名がすべてこの3線のどれかのときだけ当てる",
+  "bus_routes": [
+   "鎌田線",
+   "猿ヶ京線",
+   "水上線"
+  ]
+ },
+ "kusatsu-town-hs-shugakuhi-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "通学に限らない年6万円の定額"
+ },
+ "nanmoku-village-hs-tsugakuhi-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "rule": {
+   "type": "fixed",
+   "amount": 22000,
+   "max_year": 22000
+  },
+  "note": "バス停から駅までの距離で年22,000〜42,000円。少なめに最低額の22,000円で計算"
+ },
+ "katashina-village-hs-tsugakusha-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "年12万円の定額。尾瀬高校の生徒が対象外かは未確認"
+ },
+ "katashina-village-kanetsu-bus-tsugaku-teiki-2026": {
+  "calc": false,
+  "why": "額が村内〜尾瀬高校前の区間運賃で、通学先ごとに決まり推計の区間と対応しない"
+ },
+ "kawaba-village-hs-bus-tsugaku-teiki": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ],
+  "note": "補助の区間は「直近のバス停から沼田駅まで」。川場循環線では沼田高校前など沼田市内の停留所は川場村と沼田駅の間にあり、運賃表（2023年10月1日改定）では沼田駅までより安いので、高校までの定期は補助の区間に収まるとみて1/2を当てる"
+ },
+ "midori-city-higashi-watakei-tsugaku-teiki": {
+  "calc": false,
+  "why": "東町（市の一部の地区）に住む人だけ"
+ },
+ "kiryu-city-kurohone-watakei-tsugaku": {
+  "calc": false,
+  "why": "黒保根町（市の一部の地区）に住む人だけ"
+ },
+ "aomori-nanbu-hs-shugaku-shienkin-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "通学に限らない年5万円の定額"
+ },
+ "aomori-nanbu-naguinougyou-tsugaku-shien-2026": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "青森県立名久井農業高等学校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "exclude_codes": [
+   "02445"
+  ],
+  "note": "南部町の外に住み名久井農業高校に通う生徒に年2万円（額は県の資料から）"
+ },
+ "aomori-sannohe-hs-shugaku-shienkin-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "町外の高校に通う生徒だけが対象。推計では町内の三戸高校へ公共交通で通う行も当たるが、現状その行はない"
+ },
+ "aomori-takko-hs-shugaku-keizoku-2025": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "年5万円の定額（令和7年度の額。町内に高校はない）"
+ },
+ "konan-city-shougakukin-tsugakuhi-2026": {
+  "calc": true,
+  "income": "hikazei",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "rule": {
+   "type": "rate",
+   "rate": 0.3333,
+   "max_year": 24000
+  },
+  "note": "所得基準は生活扶助基準額の1.5倍（4人世帯の例で所得約307万円）で low より厳しいため、少なめに hikazei として当てる"
+ },
+ "konan-city-shougakukin-2026": {
+  "calc": true,
+  "income": "hikazei",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "rule": {
+   "type": "fixed",
+   "amount": 60000,
+   "max_year": 60000
+  },
+  "note": "通学に限らない月5,000円（公立、私立は9,000円）の給付奨学金。少なめに公立の額で、所得基準は hikazei として当てる"
+ },
+ "koka-city-tsugaku-teiki-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "min_cost_year": 60000,
+  "rule": {
+   "type": "fixed",
+   "amount": 15000,
+   "max_year": 15000
+  },
+  "note": "6か月分の定期代3万円以上で15,000ポイント（年1回）。年額6万円以上のときだけ15,000円で計算（6万円未満は当てない、少なめ）"
+ },
+ "ryuoh-town-bus-teiki-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ],
+  "note": "路線バスの通学定期代の半額。上限はページで確認できず"
+ },
+ "soni-vill-bus-tsugaku": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ],
+  "note": "バス代の半額（月1万円まで）。出典が古い（2011年の一覧）"
+ },
+ "satsumasendai-tsugaku-teiki-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "same_city",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "satsumasendai-ritou-koukousei-2026": {
+  "calc": false,
+  "why": "甑島の生徒の島外での居住費・帰省の船賃"
+ },
+ "imari-city-tsugaku-teiki-shinki-2026": {
+  "calc": false,
+  "why": "予算資料だけで、対象校の名前と『新規購入』の範囲が確認できない"
+ },
+ "iwakuni-city-tsugaku-teiki-sokushin": {
+  "calc": false,
+  "why": "特定の路線・事業者だけの割引（錦川清流線はJR運賃相当、防長交通などのバスは月3,900円など）で、JRといわくにバスは対象外"
+ },
+ "hagi-city-tsugakuhi-shien": {
+  "calc": true,
+  "income": "most",
+  "school": "same_city",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "min_cost_year": 120000,
+  "rule": {
+   "type": "rate",
+   "rate": 0.4,
+   "max_year": 100000
+  },
+  "note": "月1万円以上で半額（月1万円まで、年10か月分）。少なめに年額12万円以上のときだけ4割（年10万円まで）で計算。萩高校奈古分校・大津緑洋高校水産キャンパス（市外）は入れていない"
+ },
+ "yamaguchi-pref-saihen-enkyori-tsugaku": {
+  "calc": false,
+  "why": "高校の再編で高校がなくなった旧市町村の地域だけ（地域の一覧が未確認）"
+ },
+ "nemuro-city-u18-transit-free": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "nishihara-vill-hs-teiki-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "higashidori-vill-hs-shugaku-enjo": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "geisei-vill-hs-tsugaku-josei-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "nagomi-town-bus-tsugaku-teiki": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "taragi-town-hs-tsugakuhi-josei": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "yunomae-town-hs-tsugakuhi-hojo-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "kamiamakusa-city-kamiamakusa-hs-bus": {
+  "calc": false,
+  "why": "保護者の団体で買う通学バス定期に限り、自己負担の5,000円がどの期間の定期1枚あたりか確かめられない"
+ },
+ "tonosho-town-hs-bus-2024": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "香川県立小豆島中央高等学校"
+  ],
+  "modes": [
+   "bus"
+  ]
+ },
+ "shodoshima-town-hs-bus": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "香川県立小豆島中央高等学校"
+  ],
+  "modes": [
+   "bus"
+  ]
+ },
+ "kamiita-town-bus-teiki": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "shihoro-town-hs-tsugaku-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "school_not": [
+   "北海道士幌高等学校"
+  ],
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "shakotan-town-hs-tsugakuhi": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus"
+  ]
+ },
+ "mizukami-village-hs-tsugakuhi": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "numata-city-hs-bus-teiki": {
+  "calc": false,
+  "why": "補助額が公開資料で確かめられない"
+ }
+}

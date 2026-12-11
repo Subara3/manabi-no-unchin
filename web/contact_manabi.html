@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>問い合わせ｜まなびの運賃</title>
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="sim.css">
+<style>
+  form { max-width: 40em; display: grid; gap: 14px; }
+  label { display: grid; gap: 4px; font-size: 14px; }
+  select, textarea, input[type=text] { font: inherit; padding: 6px 8px; border: 1px solid #bbb; border-radius: 4px; }
+  textarea { min-height: 10em; }
+  .hp { position: absolute; left: -9999px; }
+  #status { font-size: 14px; }
+  #status.ng { color: #a12a2a; }
+</style>
+</head>
+<body>
+<header class="top">
+  <p class="brand"><a href="./">まなびの運賃</a></p>
+  <h1>問い合わせ</h1>
+  <p class="lead">推計の結果やデータの誤り、使い方についての問い合わせは、このフォームから送ってください。
+    バス会社・鉄道会社や公共交通オープンデータセンターではなく、このサイトの作成者に届きます。</p>
+</header>
+<main>
+  <form id="f">
+    <label>種類
+      <select name="kind">
+        <option>推計の結果がおかしい</option>
+        <option>補助の制度の誤り・追加</option>
+        <option>データ・ライセンス</option>
+        <option>使い方</option>
+        <option>その他</option>
+      </select>
+    </label>
+    <label>内容（どの市区町村・どの区画かも書いてもらえると助かります）
+      <textarea name="message" maxlength="2000" required></textarea>
+    </label>
+    <label>返信先（任意。メールアドレスなど。返信が要らなければ空のままで）
+      <input type="text" name="reply" maxlength="200">
+    </label>
+    <label class="hp" aria-hidden="true">この欄は空のままにしてください<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+    <div><button class="btn main" type="submit">送る</button></div>
+    <p id="status" role="status"></p>
+  </form>
+  <section class="notes">
+    <ul>
+      <li>送った内容は、作成者の Discord に届きます。返信先を書いた場合だけ、返信します。</li>
+      <li>公共交通オープンデータセンター、公共交通オープンデータ協議会、各事業者は、このサイトの推計結果の正確性・完全性について責任を負いません。</li>
+      <li><a href="./">試してみる</a>・<a href="map.html">地図で全国を見る</a>・<a href="credits.html">出典とライセンス</a></li>
+    </ul>
+  </section>
+</main>
+<script>
+document.getElementById('f').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const f = e.target, st = document.getElementById('status'), btn = f.querySelector('button');
+  const body = Object.fromEntries(new FormData(f));
+  body.page = document.referrer || '';
+  btn.disabled = true; st.className = ''; st.textContent = '送っています…';
+  try {
+    const r = await fetch('/api/contact', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
+    const j = await r.json();
+    if (j.ok) { f.reset(); st.textContent = '送りました。ありがとうございます。'; }
+    else { st.className = 'ng'; st.textContent = j.error === 'too_short' ? '内容をもう少し書いてください。' : '送れませんでした。時間をおいて、もう一度試してください。'; }
+  } catch { st.className = 'ng'; st.textContent = '送れませんでした。時間をおいて、もう一度試してください。'; }
+  btn.disabled = false;
+});
+</script>
+</body>
+</html>

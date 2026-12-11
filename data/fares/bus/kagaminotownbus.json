@@ -1,0 +1,18 @@
+{
+ "operator": "鏡野町（町営バス）",
+ "feeds": [
+  "kagaminotown__kagaminotownbus"
+ ],
+ "checked": "2026-12-11",
+ "flat": 200,
+ "sources": [
+  {
+   "url": "https://www.town.kagamino.lg.jp/soshiki/22/1034.html",
+   "title": "鏡野町 バス運賃（町営バス料金 大人200円、2025年3月10日更新）",
+   "sha256": "b8041e06ee1a9e6a01dfbd5c18fe990bd2570996405e390422a5e88c009814ae",
+   "fetched": "2026-12-11"
+  }
+ ],
+ "unverified": [],
+ "notes": "時刻表（GTFS）に運賃が入っていないので、公式の案内にある大人の均一運賃を全線に当てる"
+}

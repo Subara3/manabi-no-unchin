@@ -1,0 +1,685 @@
+{
+ "_説明": "男女別学の国公立高校（全日制）。2026年度時点。tools/commute.mjs が学校の割り当てで使う。sex: male=男子だけ / female=女子だけ。coed_from: 共学になる年度（決まっていれば）",
+ "_確認の範囲": "女子だけの学校は、福岡市教育委員会の資料（令和5年、全国の女子のみの公立高校32校の一覧）を起点に、各県・市の2026年度前後の資料で現状を確かめた。男子だけの学校は、埼玉・群馬・栃木は県の募集定員・別学校一覧、鹿児島は選抜要綱で確認。それ以外の都道府県に公立の男子校を示す資料は見つからなかったが、各都道府県の一次資料で一校ずつ確かめたわけではない。宮城・秋田・福島の県立は令和5年度時点で別学校0（埼玉県 措置報告書 別添5）。",
+ "schools": [
+  {
+   "name_p29": "埼玉県立浦和高等学校",
+   "name": "埼玉県立浦和高等学校",
+   "pref": "埼玉県",
+   "sex": "male",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.saitama.lg.jp/documents/255731/r6saitamakennirtunodannjyobetugakkounikannsuruanke-tositumonn.pdf",
+    "title": "埼玉県教育委員会「埼玉県立の男女別学校に関するアンケート」質問項目（令和6年、別学校12校の一覧つき）",
+    "sha256": "2c8933c5bd832f5c3d1fc180d82e524fe64383d53b19814f9e25f071c320b9eb",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "埼玉県立浦和第一女子高等学校",
+   "name": "埼玉県立浦和第一女子高等学校",
+   "pref": "埼玉県",
+   "sex": "female",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.saitama.lg.jp/documents/255731/r6saitamakennirtunodannjyobetugakkounikannsuruanke-tositumonn.pdf",
+    "title": "埼玉県教育委員会「埼玉県立の男女別学校に関するアンケート」質問項目（令和6年、別学校12校の一覧つき）",
+    "sha256": "2c8933c5bd832f5c3d1fc180d82e524fe64383d53b19814f9e25f071c320b9eb",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "埼玉県立川越高等学校",
+   "name": "埼玉県立川越高等学校",
+   "pref": "埼玉県",
+   "sex": "male",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.saitama.lg.jp/documents/255731/r6saitamakennirtunodannjyobetugakkounikannsuruanke-tositumonn.pdf",
+    "title": "埼玉県教育委員会「埼玉県立の男女別学校に関するアンケート」質問項目（令和6年、別学校12校の一覧つき）",
+    "sha256": "2c8933c5bd832f5c3d1fc180d82e524fe64383d53b19814f9e25f071c320b9eb",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "埼玉県立川越女子高等学校",
+   "name": "埼玉県立川越女子高等学校",
+   "pref": "埼玉県",
+   "sex": "female",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.saitama.lg.jp/documents/255731/r6saitamakennirtunodannjyobetugakkounikannsuruanke-tositumonn.pdf",
+    "title": "埼玉県教育委員会「埼玉県立の男女別学校に関するアンケート」質問項目（令和6年、別学校12校の一覧つき）",
+    "sha256": "2c8933c5bd832f5c3d1fc180d82e524fe64383d53b19814f9e25f071c320b9eb",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "埼玉県立春日部高等学校",
+   "name": "埼玉県立春日部高等学校",
+   "pref": "埼玉県",
+   "sex": "male",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.saitama.lg.jp/documents/255731/r6saitamakennirtunodannjyobetugakkounikannsuruanke-tositumonn.pdf",
+    "title": "埼玉県教育委員会「埼玉県立の男女別学校に関するアンケート」質問項目（令和6年、別学校12校の一覧つき）",
+    "sha256": "2c8933c5bd832f5c3d1fc180d82e524fe64383d53b19814f9e25f071c320b9eb",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "埼玉県立春日部女子高等学校",
+   "name": "埼玉県立春日部女子高等学校",
+   "pref": "埼玉県",
+   "sex": "female",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.saitama.lg.jp/documents/255731/r6saitamakennirtunodannjyobetugakkounikannsuruanke-tositumonn.pdf",
+    "title": "埼玉県教育委員会「埼玉県立の男女別学校に関するアンケート」質問項目（令和6年、別学校12校の一覧つき）",
+    "sha256": "2c8933c5bd832f5c3d1fc180d82e524fe64383d53b19814f9e25f071c320b9eb",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "埼玉県立熊谷高等学校",
+   "name": "埼玉県立熊谷高等学校",
+   "pref": "埼玉県",
+   "sex": "male",
+   "coed_from": 2030,
+   "source": {
+    "url": "https://www.pref.saitama.lg.jp/documents/255731/r6saitamakennirtunodannjyobetugakkounikannsuruanke-tositumonn.pdf",
+    "title": "埼玉県教育委員会「埼玉県立の男女別学校に関するアンケート」質問項目（令和6年、別学校12校の一覧つき）",
+    "sha256": "2c8933c5bd832f5c3d1fc180d82e524fe64383d53b19814f9e25f071c320b9eb",
+    "fetched": "2026-12-09"
+   },
+   "coed_source": {
+    "url": "https://www.pref.saitama.lg.jp/documents/272752/zissihousaku.pdf",
+    "title": "埼玉県教育委員会「魅力ある県立高校づくりの方針 第1期実施方策（案）」令和8年12月",
+    "sha256": "cee4140fe81c5bbc1b26b76cb1e8da1393e0ea8c55764d6965b9c74d788a620e",
+    "fetched": "2026-12-09"
+   },
+   "note": "熊谷高校と熊谷女子高校を再編し、令和12年度（2030）に共学の新校（併設型中高一貫校）を開校。両校は令和11年度入学者選抜まで募集。実施方策は令和8年12月時点で（案）"
+  },
+  {
+   "name_p29": "埼玉県立熊谷女子高等学校",
+   "name": "埼玉県立熊谷女子高等学校",
+   "pref": "埼玉県",
+   "sex": "female",
+   "coed_from": 2030,
+   "source": {
+    "url": "https://www.pref.saitama.lg.jp/documents/255731/r6saitamakennirtunodannjyobetugakkounikannsuruanke-tositumonn.pdf",
+    "title": "埼玉県教育委員会「埼玉県立の男女別学校に関するアンケート」質問項目（令和6年、別学校12校の一覧つき）",
+    "sha256": "2c8933c5bd832f5c3d1fc180d82e524fe64383d53b19814f9e25f071c320b9eb",
+    "fetched": "2026-12-09"
+   },
+   "coed_source": {
+    "url": "https://www.pref.saitama.lg.jp/documents/272752/zissihousaku.pdf",
+    "title": "埼玉県教育委員会「魅力ある県立高校づくりの方針 第1期実施方策（案）」令和8年12月",
+    "sha256": "cee4140fe81c5bbc1b26b76cb1e8da1393e0ea8c55764d6965b9c74d788a620e",
+    "fetched": "2026-12-09"
+   },
+   "note": "熊谷高校と熊谷女子高校を再編し、令和12年度（2030）に共学の新校（併設型中高一貫校）を開校。両校は令和11年度入学者選抜まで募集。実施方策は令和8年12月時点で（案）"
+  },
+  {
+   "name_p29": "埼玉県立松山高等学校",
+   "name": "埼玉県立松山高等学校",
+   "pref": "埼玉県",
+   "sex": "male",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.saitama.lg.jp/documents/255731/r6saitamakennirtunodannjyobetugakkounikannsuruanke-tositumonn.pdf",
+    "title": "埼玉県教育委員会「埼玉県立の男女別学校に関するアンケート」質問項目（令和6年、別学校12校の一覧つき）",
+    "sha256": "2c8933c5bd832f5c3d1fc180d82e524fe64383d53b19814f9e25f071c320b9eb",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "埼玉県立松山女子高等学校",
+   "name": "埼玉県立松山女子高等学校",
+   "pref": "埼玉県",
+   "sex": "female",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.saitama.lg.jp/documents/255731/r6saitamakennirtunodannjyobetugakkounikannsuruanke-tositumonn.pdf",
+    "title": "埼玉県教育委員会「埼玉県立の男女別学校に関するアンケート」質問項目（令和6年、別学校12校の一覧つき）",
+    "sha256": "2c8933c5bd832f5c3d1fc180d82e524fe64383d53b19814f9e25f071c320b9eb",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "埼玉県立鴻巣女子高等学校",
+   "name": "埼玉県立鴻巣女子高等学校",
+   "pref": "埼玉県",
+   "sex": "female",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.saitama.lg.jp/documents/255731/r6saitamakennirtunodannjyobetugakkounikannsuruanke-tositumonn.pdf",
+    "title": "埼玉県教育委員会「埼玉県立の男女別学校に関するアンケート」質問項目（令和6年、別学校12校の一覧つき）",
+    "sha256": "2c8933c5bd832f5c3d1fc180d82e524fe64383d53b19814f9e25f071c320b9eb",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "埼玉県立久喜高等学校",
+   "name": "埼玉県立久喜高等学校",
+   "pref": "埼玉県",
+   "sex": "female",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.saitama.lg.jp/documents/255731/r6saitamakennirtunodannjyobetugakkounikannsuruanke-tositumonn.pdf",
+    "title": "埼玉県教育委員会「埼玉県立の男女別学校に関するアンケート」質問項目（令和6年、別学校12校の一覧つき）",
+    "sha256": "2c8933c5bd832f5c3d1fc180d82e524fe64383d53b19814f9e25f071c320b9eb",
+    "fetched": "2026-12-09"
+   },
+   "note": "校名に「女子」がつかない女子校（定時制は男女共学）"
+  },
+  {
+   "name_p29": "群馬県立前橋高等学校",
+   "name": "群馬県立前橋高等学校",
+   "pref": "群馬県",
+   "sex": "male",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.gunma.jp/site/kyouiku/753465.html",
+    "title": "群馬県教育委員会「令和8年度 群馬県立学校の定員」（性別欄つき）",
+    "sha256": "8f63ba53ed7c3a4df9d618b4db21d5256f78281b7613f5d00b4bc85955d04a9f",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "群馬県立前橋女子高等学校",
+   "name": "群馬県立前橋女子高等学校",
+   "pref": "群馬県",
+   "sex": "female",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.gunma.jp/site/kyouiku/753465.html",
+    "title": "群馬県教育委員会「令和8年度 群馬県立学校の定員」（性別欄つき）",
+    "sha256": "8f63ba53ed7c3a4df9d618b4db21d5256f78281b7613f5d00b4bc85955d04a9f",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "群馬県立高崎高等学校",
+   "name": "群馬県立高崎高等学校",
+   "pref": "群馬県",
+   "sex": "male",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.gunma.jp/site/kyouiku/753465.html",
+    "title": "群馬県教育委員会「令和8年度 群馬県立学校の定員」（性別欄つき）",
+    "sha256": "8f63ba53ed7c3a4df9d618b4db21d5256f78281b7613f5d00b4bc85955d04a9f",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "群馬県立高崎女子高等学校",
+   "name": "群馬県立高崎女子高等学校",
+   "pref": "群馬県",
+   "sex": "female",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.gunma.jp/site/kyouiku/753465.html",
+    "title": "群馬県教育委員会「令和8年度 群馬県立学校の定員」（性別欄つき）",
+    "sha256": "8f63ba53ed7c3a4df9d618b4db21d5256f78281b7613f5d00b4bc85955d04a9f",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "群馬県立太田高等学校",
+   "name": "群馬県立太田高等学校",
+   "pref": "群馬県",
+   "sex": "male",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.gunma.jp/site/kyouiku/753465.html",
+    "title": "群馬県教育委員会「令和8年度 群馬県立学校の定員」（性別欄つき）",
+    "sha256": "8f63ba53ed7c3a4df9d618b4db21d5256f78281b7613f5d00b4bc85955d04a9f",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "群馬県立太田女子高等学校",
+   "name": "群馬県立太田女子高等学校",
+   "pref": "群馬県",
+   "sex": "female",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.gunma.jp/site/kyouiku/753465.html",
+    "title": "群馬県教育委員会「令和8年度 群馬県立学校の定員」（性別欄つき）",
+    "sha256": "8f63ba53ed7c3a4df9d618b4db21d5256f78281b7613f5d00b4bc85955d04a9f",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "群馬県立館林高等学校",
+   "name": "群馬県立館林高等学校",
+   "pref": "群馬県",
+   "sex": "male",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.gunma.jp/site/kyouiku/753465.html",
+    "title": "群馬県教育委員会「令和8年度 群馬県立学校の定員」（性別欄つき）",
+    "sha256": "8f63ba53ed7c3a4df9d618b4db21d5256f78281b7613f5d00b4bc85955d04a9f",
+    "fetched": "2026-12-09"
+   },
+   "note": "定時制は男女"
+  },
+  {
+   "name_p29": "群馬県立館林女子高等学校",
+   "name": "群馬県立館林女子高等学校",
+   "pref": "群馬県",
+   "sex": "female",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.gunma.jp/site/kyouiku/753465.html",
+    "title": "群馬県教育委員会「令和8年度 群馬県立学校の定員」（性別欄つき）",
+    "sha256": "8f63ba53ed7c3a4df9d618b4db21d5256f78281b7613f5d00b4bc85955d04a9f",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "群馬県立渋川高等学校",
+   "name": "群馬県立渋川高等学校",
+   "pref": "群馬県",
+   "sex": "male",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.gunma.jp/site/kyouiku/753465.html",
+    "title": "群馬県教育委員会「令和8年度 群馬県立学校の定員」（性別欄つき）",
+    "sha256": "8f63ba53ed7c3a4df9d618b4db21d5256f78281b7613f5d00b4bc85955d04a9f",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "群馬県立渋川女子高等学校",
+   "name": "群馬県立渋川女子高等学校",
+   "pref": "群馬県",
+   "sex": "female",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.gunma.jp/site/kyouiku/753465.html",
+    "title": "群馬県教育委員会「令和8年度 群馬県立学校の定員」（性別欄つき）",
+    "sha256": "8f63ba53ed7c3a4df9d618b4db21d5256f78281b7613f5d00b4bc85955d04a9f",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "栃木県立宇都宮高等学校",
+   "name": "栃木県立宇都宮高等学校",
+   "pref": "栃木県",
+   "sex": "male",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.tochigi.lg.jp/m04/documents/r8koutougakkoubosyuuteiinn.pdf",
+    "title": "栃木県教育委員会「令和8(2026)年度栃木県立高等学校の生徒募集定員」（男女別欄つき）",
+    "sha256": "841126430d22ef8c5073568725d81d02b1626512ecc2bb321f7a2b0ff5d58283",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "栃木県立宇都宮女子高等学校",
+   "name": "栃木県立宇都宮女子高等学校",
+   "pref": "栃木県",
+   "sex": "female",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.tochigi.lg.jp/m04/documents/r8koutougakkoubosyuuteiinn.pdf",
+    "title": "栃木県教育委員会「令和8(2026)年度栃木県立高等学校の生徒募集定員」（男女別欄つき）",
+    "sha256": "841126430d22ef8c5073568725d81d02b1626512ecc2bb321f7a2b0ff5d58283",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "栃木県立栃木高等学校",
+   "name": "栃木県立栃木高等学校",
+   "pref": "栃木県",
+   "sex": "male",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.tochigi.lg.jp/m04/documents/r8koutougakkoubosyuuteiinn.pdf",
+    "title": "栃木県教育委員会「令和8(2026)年度栃木県立高等学校の生徒募集定員」（男女別欄つき）",
+    "sha256": "841126430d22ef8c5073568725d81d02b1626512ecc2bb321f7a2b0ff5d58283",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "栃木県立栃木女子高等学校",
+   "name": "栃木県立栃木女子高等学校",
+   "pref": "栃木県",
+   "sex": "female",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.tochigi.lg.jp/m04/documents/r8koutougakkoubosyuuteiinn.pdf",
+    "title": "栃木県教育委員会「令和8(2026)年度栃木県立高等学校の生徒募集定員」（男女別欄つき）",
+    "sha256": "841126430d22ef8c5073568725d81d02b1626512ecc2bb321f7a2b0ff5d58283",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "栃木県立真岡高等学校",
+   "name": "栃木県立真岡高等学校",
+   "pref": "栃木県",
+   "sex": "male",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.tochigi.lg.jp/m04/documents/r8koutougakkoubosyuuteiinn.pdf",
+    "title": "栃木県教育委員会「令和8(2026)年度栃木県立高等学校の生徒募集定員」（男女別欄つき）",
+    "sha256": "841126430d22ef8c5073568725d81d02b1626512ecc2bb321f7a2b0ff5d58283",
+    "fetched": "2026-12-09"
+   },
+   "note": "定時制は男女"
+  },
+  {
+   "name_p29": "栃木県立真岡女子高等学校",
+   "name": "栃木県立真岡女子高等学校",
+   "pref": "栃木県",
+   "sex": "female",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.tochigi.lg.jp/m04/documents/r8koutougakkoubosyuuteiinn.pdf",
+    "title": "栃木県教育委員会「令和8(2026)年度栃木県立高等学校の生徒募集定員」（男女別欄つき）",
+    "sha256": "841126430d22ef8c5073568725d81d02b1626512ecc2bb321f7a2b0ff5d58283",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "栃木県立大田原高等学校",
+   "name": "栃木県立大田原高等学校",
+   "pref": "栃木県",
+   "sex": "male",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.tochigi.lg.jp/m04/documents/r8koutougakkoubosyuuteiinn.pdf",
+    "title": "栃木県教育委員会「令和8(2026)年度栃木県立高等学校の生徒募集定員」（男女別欄つき）",
+    "sha256": "841126430d22ef8c5073568725d81d02b1626512ecc2bb321f7a2b0ff5d58283",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "栃木県立大田原女子高等学校",
+   "name": "栃木県立大田原女子高等学校",
+   "pref": "栃木県",
+   "sex": "female",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.tochigi.lg.jp/m04/documents/r8koutougakkoubosyuuteiinn.pdf",
+    "title": "栃木県教育委員会「令和8(2026)年度栃木県立高等学校の生徒募集定員」（男女別欄つき）",
+    "sha256": "841126430d22ef8c5073568725d81d02b1626512ecc2bb321f7a2b0ff5d58283",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "千葉県立千葉女子高等学校",
+   "name": "千葉県立千葉女子高等学校",
+   "pref": "千葉県",
+   "sex": "female",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.chiba.lg.jp/kyouiku/seisaku/miryoku/gakku/",
+    "title": "千葉県教育委員会「県立高校全日制普通科の通学区域の御案内」（女子校は千葉女子・木更津東のみ）",
+    "sha256": "fdf85641e50a092466e3bd9bd4e7030100b0befe891495745567cb359fc5fcb3",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "千葉県立木更津東高等学校",
+   "name": "千葉県立木更津東高等学校",
+   "pref": "千葉県",
+   "sex": "female",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.pref.chiba.lg.jp/kyouiku/seisaku/miryoku/gakku/",
+    "title": "千葉県教育委員会「県立高校全日制普通科の通学区域の御案内」（女子校は千葉女子・木更津東のみ）",
+    "sha256": "fdf85641e50a092466e3bd9bd4e7030100b0befe891495745567cb359fc5fcb3",
+    "fetched": "2026-12-09"
+   },
+   "note": "校名に「女子」がつかない女子校（定時制は男女共学）"
+  },
+  {
+   "name_p29": "石巻市立桜坂高等学校",
+   "name": "石巻市立桜坂高等学校",
+   "pref": "宮城県",
+   "sex": "female",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.city.ishinomaki.lg.jp/cont/20101000/8082/2_koukou-keikaku_1.pdf",
+    "title": "石巻市「石巻市立高等学校統合事業基本計画」（市立2校を統合し女子校として新設）",
+    "sha256": "7ba3fce3addf1b2b73ae831b62d8f51c2bf8b6ab338c2e87c58d5db864b4be08",
+    "fetched": "2026-12-09"
+   },
+   "note": "市立。県立は全校共学。2023年の全国一覧（福岡市資料）にも女子のみの公立高校として掲載。2026年度の募集要項での再確認はしていない"
+  },
+  {
+   "name_p29": "松江市立皆美が丘女子高等学校",
+   "name": "松江市立皆美が丘女子高等学校",
+   "pref": "島根県",
+   "sex": "female",
+   "coed_from": null,
+   "source": {
+    "url": "https://www1.pref.shimane.lg.jp/gakkokikaku/school/index.data/P88_minamigaoka.pdf",
+    "title": "島根県教育委員会 学校案内「松江市立皆美が丘女子高等学校」（中・四国唯一の公立女子高等学校、R5.5.1現在）",
+    "sha256": "b373a96efe03faa0685e52165e691fe0c6faa48f329ad28c3d42c4211e3ca8d4",
+    "fetched": "2026-12-09"
+   },
+   "note": "市立"
+  },
+  {
+   "name_p29": "福岡市立福岡女子高等学校",
+   "name": "福岡市立福岡女子高等学校",
+   "pref": "福岡県",
+   "sex": "female",
+   "coed_from": 2027,
+   "source": {
+    "url": "https://www.city.fukuoka.lg.jp/kyoiku-iinkai/highschool/ed/documents/dai2kaikaigisiryou.pdf",
+    "title": "福岡市教育委員会「専門学科を有する市立高校のあり方に関する有識者会議 第2回」資料4 全国の女子校、共学化の状況（令和5年、表4 女子のみの公立高校）",
+    "sha256": "97d9c2178f52e75f344d7dfb4239307c0efcb5333dc269d458ad6bc06ed1c392",
+    "fetched": "2026-12-09"
+   },
+   "coed_source": {
+    "url": "https://www.city.fukuoka.lg.jp/kyoiku-iinkai/kikaku/ed/documents/20260423.pdf",
+    "title": "福岡市「令和8年第6回教育委員会会議録」（令和8年4月23日、福岡女子高校の共学化）",
+    "sha256": "d9f87e18830a4ce8e1f288a59c47ebd9aa636b8eb7a1d8db42830725f48b5505",
+    "fetched": "2026-12-09"
+   },
+   "coed_source2": {
+    "url": "https://www.city.fukuoka.lg.jp/kyoiku-iinkai/highschool/ed/h25goudousyoukai.html",
+    "title": "福岡市「福岡市立高等学校合同学校紹介」（福岡女子高等学校 令和9年度～福岡共創高等学校）",
+    "sha256": "1876fa0cc87b5614db4187b76cd0a89db6ea1a02c6e01bc4a560272e7cd99576",
+    "fetched": "2026-12-09"
+   },
+   "note": "市立。令和9年度（2027）から共学の福岡共創高等学校（総合学科）へ。令和8年度入学者までは女子のみ"
+  },
+  {
+   "name_p29": "鹿児島県立楠隼高等学校",
+   "name": "鹿児島県立楠隼高等学校",
+   "pref": "鹿児島県",
+   "sex": "male",
+   "coed_from": 2029,
+   "source": {
+    "url": "https://www.pref.kagoshima.jp/ba05/kyoiku-bunka/school/koukou/nyushi/r7/documents/123883_20251205110513-1.pdf",
+    "title": "鹿児島県教育委員会「令和8年度鹿児島県公立高等学校入学者選抜実施要綱」（楠隼高校の出願資格は男子）",
+    "sha256": "679bbc982a72bb2d82947d5f53d3cbf209323994fd5fa92bb8405a68fe7253fb",
+    "fetched": "2026-12-09"
+   },
+   "coed_source": {
+    "url": "https://www.pref.kagoshima.jp/kyoiku-bunka/school/koukou/saihen/nansyun/r8nansyunkyougaku.html",
+    "title": "鹿児島県教育委員会「鹿児島県立楠隼中学校・高等学校の共学化等について」",
+    "sha256": "08f7cef45ab3e53ffcad6c1a5ded2e189daa784239c405125196a916ac919819",
+    "fetched": "2026-12-09"
+   },
+   "note": "全寮制の併設型中高一貫校。中学校は令和8年度から女子・通学生を受け入れ、高校は令和11年度（2029）入学生から中学校からの進学者のみ（＝共学）。令和10年度までは男子が高校から入学可。通学圏の推計に使うかは要判断"
+  },
+  {
+   "name_p29": "鹿児島県立野田女子高等学校",
+   "name": "鹿児島県立野田女子高等学校",
+   "pref": "鹿児島県",
+   "sex": "female",
+   "coed_from": null,
+   "source": {
+    "url": "http://www.edu.pref.kagoshima.jp/sh/noda/",
+    "title": "鹿児島県立野田女子高等学校 公式サイト（県立高等学校の中で唯一の女子高等学校）",
+    "sha256": "6d198a7c0e78d5be0eefe574794580a7c097e648eb067834660376b56ba6d8a2",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "鹿児島市立鹿児島女子高等学校",
+   "name": "鹿児島市立鹿児島女子高等学校",
+   "pref": "鹿児島県",
+   "sex": "female",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.city.fukuoka.lg.jp/kyoiku-iinkai/highschool/ed/documents/dai2kaikaigisiryou.pdf",
+    "title": "福岡市教育委員会「専門学科を有する市立高校のあり方に関する有識者会議 第2回」資料4 全国の女子校、共学化の状況（令和5年、表4 女子のみの公立高校）",
+    "sha256": "97d9c2178f52e75f344d7dfb4239307c0efcb5333dc269d458ad6bc06ed1c392",
+    "fetched": "2026-12-09"
+   },
+   "note": "市立。文部科学省のインタビュー概要（平成23年）にも「女子だけの学校」とある。令和8年度の選抜要綱に男女別の記載はなく、2026年度時点は2023年の全国一覧から判断"
+  },
+  {
+   "name_p29": "鹿屋市立鹿屋女子高等学校",
+   "name": "鹿屋市立鹿屋女子高等学校",
+   "pref": "鹿児島県",
+   "sex": "female",
+   "coed_from": null,
+   "source": {
+    "url": "https://www.city.fukuoka.lg.jp/kyoiku-iinkai/highschool/ed/documents/dai2kaikaigisiryou.pdf",
+    "title": "福岡市教育委員会「専門学科を有する市立高校のあり方に関する有識者会議 第2回」資料4 全国の女子校、共学化の状況（令和5年、表4 女子のみの公立高校）",
+    "sha256": "97d9c2178f52e75f344d7dfb4239307c0efcb5333dc269d458ad6bc06ed1c392",
+    "fetched": "2026-12-09"
+   },
+   "note": "市立。鹿屋市教育委員会の活性化基本方針（平成28年）でも「市立女子校」。2026年度時点は2023年の全国一覧から判断"
+  },
+  {
+   "name_p29": "お茶の水女子大学附属高等学校",
+   "name": "お茶の水女子大学附属高等学校",
+   "pref": "東京都",
+   "sex": "female",
+   "coed_from": null,
+   "note": "国立。2027年度募集要項に「女子のみの全日制課程普通科の高等学校」",
+   "source": {
+    "url": "https://www.fz.ocha.ac.jp/fk/menu/guidance/d015324_d/fil/2026_SeitoBosyuYoko.pdf",
+    "title": "お茶の水女子大学附属高等学校 2027（令和9）年度 第1学年生徒募集要項",
+    "sha256": "8a76b52add454752139fd12f14b6978a0785a04ba732452df5d6399c60a19807",
+    "fetched": "2026-12-10"
+   }
+  },
+  {
+   "name_p29": "筑波大学附属駒場高等学校",
+   "name": "筑波大学附属駒場高等学校",
+   "pref": "東京都",
+   "sex": "male",
+   "coed_from": null,
+   "note": "国立。募集人員「第1学年 全日制普通科 男子」",
+   "source": {
+    "url": "https://www.komaba-s.tsukuba.ac.jp/wp/wp-content/uploads/2025/10/2026%E9%AB%98%EF%BC%BF%E4%B8%80%E8%88%AC%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%EF%BC%88%E9%A7%92%E5%A0%B4%E9%AB%98%EF%BC%89.pdf",
+    "title": "筑波大学附属駒場高等学校 令和8年度 一般生徒募集要項",
+    "sha256": "8946ae00583d5673862c05110d74ea42df5f09d6e5a4bca904ce3c19bc040c3d",
+    "fetched": "2026-12-10"
+   }
+  }
+ ],
+ "reference_de_facto_female": [
+  {
+   "name_p29": "岩手県立盛岡第二高等学校",
+   "name": "岩手県立盛岡第二高等学校",
+   "pref": "岩手県",
+   "note": "制度上は男女共学（募集は男女）だが、2023年の全国一覧では在籍生徒が全員女子。schools には入れていない",
+   "source": {
+    "url": "https://www.city.fukuoka.lg.jp/kyoiku-iinkai/highschool/ed/documents/dai2kaikaigisiryou.pdf",
+    "title": "福岡市教育委員会「専門学科を有する市立高校のあり方に関する有識者会議 第2回」資料4 全国の女子校、共学化の状況（令和5年、表4 女子のみの公立高校）",
+    "sha256": "97d9c2178f52e75f344d7dfb4239307c0efcb5333dc269d458ad6bc06ed1c392",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "山形県立山形西高等学校",
+   "name": "山形県立山形西高等学校",
+   "pref": "山形県",
+   "note": "制度上は男女共学（募集は男女）だが、2023年の全国一覧では在籍生徒が全員女子。schools には入れていない",
+   "source": {
+    "url": "https://www.city.fukuoka.lg.jp/kyoiku-iinkai/highschool/ed/documents/dai2kaikaigisiryou.pdf",
+    "title": "福岡市教育委員会「専門学科を有する市立高校のあり方に関する有識者会議 第2回」資料4 全国の女子校、共学化の状況（令和5年、表4 女子のみの公立高校）",
+    "sha256": "97d9c2178f52e75f344d7dfb4239307c0efcb5333dc269d458ad6bc06ed1c392",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "茨城県立水戸第二高等学校",
+   "name": "茨城県立水戸第二高等学校",
+   "pref": "茨城県",
+   "note": "制度上は男女共学（募集は男女）だが、2023年の全国一覧では在籍生徒が全員女子。schools には入れていない",
+   "source": {
+    "url": "https://www.city.fukuoka.lg.jp/kyoiku-iinkai/highschool/ed/documents/dai2kaikaigisiryou.pdf",
+    "title": "福岡市教育委員会「専門学科を有する市立高校のあり方に関する有識者会議 第2回」資料4 全国の女子校、共学化の状況（令和5年、表4 女子のみの公立高校）",
+    "sha256": "97d9c2178f52e75f344d7dfb4239307c0efcb5333dc269d458ad6bc06ed1c392",
+    "fetched": "2026-12-09"
+   },
+   "source_coed": {
+    "url": "https://www.mito2-h.ibk.ed.jp/",
+    "title": "茨城県立水戸第二高等学校 公式サイト（「本校は男女共学です」）",
+    "sha256": "3c6108355ca1cdf08025fa375ada57c94a70303aa3b9418e67d09670b6cd7b9c",
+    "fetched": "2026-12-09"
+   }
+  },
+  {
+   "name_p29": "茨城県立日立第二高等学校",
+   "name": "茨城県立日立第二高等学校",
+   "pref": "茨城県",
+   "note": "制度上は男女共学（募集は男女）だが、2023年の全国一覧では在籍生徒が全員女子。schools には入れていない",
+   "source": {
+    "url": "https://www.city.fukuoka.lg.jp/kyoiku-iinkai/highschool/ed/documents/dai2kaikaigisiryou.pdf",
+    "title": "福岡市教育委員会「専門学科を有する市立高校のあり方に関する有識者会議 第2回」資料4 全国の女子校、共学化の状況（令和5年、表4 女子のみの公立高校）",
+    "sha256": "97d9c2178f52e75f344d7dfb4239307c0efcb5333dc269d458ad6bc06ed1c392",
+    "fetched": "2026-12-09"
+   }
+  }
+ ],
+ "checked_no_single_sex": [
+  "北海道",
+  "青森県",
+  "岩手県",
+  "秋田県",
+  "山形県",
+  "福島県",
+  "茨城県",
+  "東京都",
+  "神奈川県",
+  "新潟県",
+  "富山県",
+  "石川県",
+  "福井県",
+  "山梨県",
+  "長野県",
+  "岐阜県",
+  "静岡県",
+  "愛知県",
+  "三重県",
+  "滋賀県",
+  "京都府",
+  "大阪府",
+  "兵庫県",
+  "奈良県",
+  "和歌山県",
+  "鳥取県",
+  "岡山県",
+  "広島県",
+  "山口県",
+  "徳島県",
+  "香川県",
+  "愛媛県",
+  "高知県",
+  "佐賀県",
+  "長崎県",
+  "熊本県",
+  "大分県",
+  "宮崎県",
+  "沖縄県"
+ ],
+ "unchecked": [],
+ "notes_p29_old_names": [
+  "栃木県立宇都宮中央女子高等学校：2022年に共学の宇都宮中央高校に（学校データは2023年版で旧名のまま。共学として扱う）",
+  "群馬県立沼田女子高等学校：2025年4月に沼田高校と統合し共学（同上）"
+ ]
+}

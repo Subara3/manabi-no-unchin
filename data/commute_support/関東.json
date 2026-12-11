@@ -1,0 +1,1316 @@
+[
+ {
+  "id": "hitachiota-city-hs-bus-teiki-josei",
+  "level": "city",
+  "pref": "茨城県",
+  "codes": [
+   "08212"
+  ],
+  "name": "常陸太田市路線バス利用学生定期券購入助成金（通学用路線バスの定期券代助成）",
+  "fiscal_year": "継続事業（年度の記載なし）",
+  "targets": "常陸太田市に住所を有し、高等学校（市内・市外）に通学する生徒（市外の中学校へ通う中学生も対象）",
+  "modes": [
+   "bus"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "over_cap",
+   "cap_month": 10000,
+   "rate": 1.0,
+   "max_year": null,
+   "detail": "高校生は往復定期券で1か月あたり10,000円（片道定期券は5,000円）を超える額を助成。助成額＝定期券代－（基準額×月数）、10円未満切捨て。購入窓口で申請書を出せば差引額で購入できる"
+  },
+  "conditions": "市内の停留所または東河内（日立）停留所を発地または着地とする3か月以上の通学用路線バス定期券。自宅最寄りのバス停から市外の駅まで路線バスを使う場合も対象。乗降停留所が特定できない全線フリー定期券は対象外",
+  "source": {
+   "url": "https://www.city.hitachiota.ibaraki.jp/kurashi/sumai-traffic/traffic/page003123.html",
+   "title": "通学用路線バスの定期券代助成（常陸太田市）",
+   "sha256": "650311bc3a4b6b06ae44f4b3c51ef54608f5237ff4ffba162b7b45d70ad40808",
+   "fetched": "2026-12-08"
+  },
+  "unverified": [
+   "鉄道（JR水郡線）の定期券は対象外と読めるが明記はない",
+   "年度ごとの予算・継続の有無はページに記載なし"
+  ]
+ },
+ {
+  "id": "hokota-city-enkyori-tsugaku-2026",
+  "level": "city",
+  "pref": "茨城県",
+  "codes": [
+   "08234"
+  ],
+  "name": "令和8年度鉾田市遠距離通学費支援事業",
+  "fiscal_year": "令和8年度",
+  "targets": "小・中・高校生の保護者（私立の学校も対象）",
+  "modes": [
+   "bus",
+   "rail",
+   "car",
+   "other"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "fixed",
+   "amount": 40000,
+   "max_year": 40000,
+   "detail": "通学者1人当たり年額4万円。通学手段の制限なし（自家用車送迎も対象）。国の物価高騰対応重点支援地方創生臨時交付金を活用"
+  },
+  "conditions": "令和8年5月1日時点と申請日時点で鉾田市に住民登録。中学校・高等学校は自宅から正門までの通学距離が片道6km以上。生活保護の教育扶助、特別支援教育就学奨励費、その他通学費の公的援助を受けている者は対象外。申請期間2026年9月18日〜12月25日（電子申請）",
+  "source": {
+   "url": "https://www.city.hokota.lg.jp/page/page008188.html",
+   "title": "【申請開始】令和8年度鉾田市遠距離通学費支援事業について",
+   "sha256": "7cb4aed02ec1e92331bba6eb40c6edfa4c83445ac23de7e8dc15c9ed7dae7a7e",
+   "fetched": "2026-12-08"
+  },
+  "unverified": [
+   "臨時交付金による単年度事業の可能性があり、令和9年度以降の継続は不明"
+  ]
+ },
+ {
+  "id": "tsukuba-city-hs-enkyori-tsugaku",
+  "level": "city",
+  "pref": "茨城県",
+  "codes": [
+   "08220"
+  ],
+  "name": "つくば市高校生遠距離通学支援交付金",
+  "fiscal_year": "令和7年度〜（規則は令和7年3月26日制定）",
+  "targets": "つくば市に住民登録がある高等学校・中等教育学校後期課程・特別支援学校高等部・高専1〜3年の生徒（全日制は18歳到達年度末まで、定時制・通信制は19歳到達年度末まで。通信制はおおむね週1日以上通学）",
+  "modes": [
+   "bus",
+   "rail",
+   "other"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "fixed",
+   "amount": 30000,
+   "max_year": 30000,
+   "detail": "1会計年度につき対象者1人当たり3万円（予算の範囲内）"
+  },
+  "conditions": "通学距離が片道6km以上。通学交通費の生業扶助を受けている者、特別支援教育就学奨励費で通学費の支弁を受ける者は対象外。申請は当該年度の7月1日〜1月31日",
+  "source": {
+   "url": "https://www1.g-reiki.net/tsukuba/reiki_honbun/e019RG00001425.html",
+   "title": "つくば市高校生遠距離通学支援交付金交付規則",
+   "sha256": "7cca72ad5b69f1c0b5cb4ae3efcc76fddbf2479ccf1d60b5b7f460cd6a586839",
+   "fetched": "2026-12-08"
+  },
+  "unverified": [
+   "規則に通学手段の限定はないが、自転車や送迎も対象かは案内ページで未確認"
+  ]
+ },
+ {
+  "id": "namegata-city-hs-tsugaku-shienkin-2026",
+  "level": "city",
+  "pref": "茨城県",
+  "codes": [
+   "08233"
+  ],
+  "name": "行方市高校生通学支援金",
+  "fiscal_year": "令和8年度〜（令和8年4月1日施行）",
+  "targets": "市に住民登録があり現に居住する、高等学校等（中等教育学校後期課程・高専・専修学校高等課程・特別支援学校高等部を含む）に在学し現に通学する16歳・17歳・18歳になる年度の生徒の監護者",
+  "modes": [
+   "bus",
+   "rail",
+   "car",
+   "other"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "fixed",
+   "amount": 30000,
+   "max_year": 30000,
+   "detail": "16歳、17歳、18歳になる年度ごとに30,000円（通学距離や交通手段の要件なし）"
+  },
+  "conditions": "当該年度5月1日現在で市の住民基本台帳に記録。申請は当該年度の7月31日まで。距離・交通手段の条件なし",
+  "source": {
+   "url": "https://www.city.namegata.ibaraki.jp/gyousei/reiki/reiki_int/reiki_honbun/r228RG00001658.html",
+   "title": "行方市入学時等支援金・高校生通学支援金支給事業実施要綱",
+   "sha256": "da2f83eb744195abe90041a57cba21930e9a2d1a7e634ef8520d7ae19986a53d",
+   "fetched": "2026-12-08"
+  },
+  "unverified": []
+ },
+ {
+  "id": "utsunomiya-city-lightline-bus-renraku-teiki-2026",
+  "level": "city",
+  "pref": "栃木県",
+  "codes": [
+   "09201"
+  ],
+  "name": "宇都宮市ライトライン・バス連絡定期券購入支援制度",
+  "fiscal_year": "令和8年度",
+  "targets": "市内在住の小学生・中学生・高校生・大学生等で、交通事業者が「学生」と認め通学定期券を購入している者（年齢制限なし。18歳未満は保護者が申請）",
+  "modes": [
+   "lrt",
+   "bus"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "rate",
+   "rate": 0.3,
+   "max_year": null,
+   "detail": "ライトラインとバスを乗り継ぐ通学定期券の購入額の3割（補助上限なし、百円未満切捨）。ライトラインとバスを別々に購入した場合は有効期間が重なる期間のみ対象。学校等から補助を受けた場合は、購入額から学校等の補助額を差し引いた額の3割"
+  },
+  "conditions": "ライトライン（宇都宮ライトレール）とバスを乗り継ぐ通学定期券に限る。どちらか一方だけの定期券は対象外。通学者本人が市内在住であること。定期券の満了日が令和8年4月1日〜令和9年3月31日のもの。有効期間満了前に解約したものは対象外。電子申請",
+  "source": {
+   "url": "https://www.city.utsunomiya.lg.jp/kurashi/kotsu/1040685/1035716.html",
+   "title": "ライトライン・バス連絡定期券購入支援制度｜宇都宮市公式Webサイト",
+   "sha256": "2d19051b7fce936d06ed1ae3d0a5e6475de65ce78a54746ac556e574af3d022e",
+   "fetched": "2026-12-08"
+  },
+  "unverified": [
+   "ライトライン単独・バス単独・JRの通学定期を補助する宇都宮市の制度の有無は確認できていない",
+   "学校等の補助との調整はQ&A（https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/035/716/qa.pdf、sha256 59cd40948a5ca3ca212afca221acd89a48919abb48029c347bf13bc256a69542）による"
+  ]
+ },
+ {
+  "id": "nasukarasuyama-city-jr-karasuyama-teiki-2026",
+  "level": "city",
+  "pref": "栃木県",
+  "codes": [
+   "09215"
+  ],
+  "name": "那須烏山市JR烏山線通学定期券購入費補助金交付制度",
+  "fiscal_year": "令和8年度",
+  "targets": "那須烏山市内在住でJR烏山線を利用して市内外の学校へ通学する者（小・中・高校、中等教育、特別支援、大学、高専、専修学校。高校生等までは保護者が申請）、および市外在住でJR烏山線を利用して市内の学校へ通学する者",
+  "modes": [
+   "rail"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "other",
+   "max_year": null,
+   "detail": "通学定期券購入費のうち、JR烏山線区間（烏山駅〜宝積寺駅間）に係る額の4分の1を補助（100円未満切捨）。上限の記載なし"
+  },
+  "conditions": "JR東日本烏山線の通学定期券。補助対象期間は令和8年4月分〜令和9年3月分。年2回の受付（10月、2〜3月）",
+  "source": {
+   "url": "https://www.city.nasukarasuyama.lg.jp/kurashi/public-transport-road/jr-karasuyama-line/news/page004210.html",
+   "title": "JR烏山線通学定期券購入費補助金交付制度／那須烏山市公式ホームページ",
+   "sha256": "5369c1f249003a788791ce4c9b261c85d53a88de5bb7fbbcb51ac21619b652d7",
+   "fetched": "2026-12-08"
+  },
+  "unverified": [
+   "定期券全体ではなく烏山線区間に係る額の1/4で、宝積寺から先（宇都宮方面）の区間は対象外。烏山線区間の額の按分方法はページに書かれていない"
+  ]
+ },
+ {
+  "id": "takanezawa-town-jr-karasuyama-teiki-2026",
+  "level": "city",
+  "pref": "栃木県",
+  "codes": [
+   "09386"
+  ],
+  "name": "高根沢町JR烏山線通学定期券購入費補助金",
+  "fiscal_year": "令和8年度",
+  "targets": "JR烏山線を利用して通学する学生（小・中・高校、中等教育、特別支援、大学、高専、専修学校）またはその保護者で、町内に住所を有する者、または町内の学校等に通学する者",
+  "modes": [
+   "rail"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "other",
+   "max_year": 10000,
+   "detail": "通学定期券の購入費のうちJR烏山線の宝積寺駅から烏山駅までの運行区間に係る費用の4分の1（100円未満切捨）、10,000円を限度"
+  },
+  "conditions": "JR東日本烏山線の通学定期券。他の国・県・地方公共団体または町の補助を受けた経費は対象外。要綱は令和8年4月1日施行",
+  "source": {
+   "url": "https://www.town.takanezawa.tochigi.jp/life/demand/karasuyama/documents/youkou.pdf",
+   "title": "高根沢町JR烏山線通学定期券購入費補助金交付要綱",
+   "sha256": "f76e161dc43e10990a6fb3b867baeb8ae127ca5746c52619931f642462b1ad72",
+   "fetched": "2026-12-08"
+  },
+  "unverified": [
+   "10,000円の限度が1回の申請ごとか年度ごとかは要綱の文言からは明確でない"
+  ]
+ },
+ {
+  "id": "ichikai-town-hs-tsugaku-shien-2026",
+  "level": "city",
+  "pref": "栃木県",
+  "codes": [
+   "09344"
+  ],
+  "name": "市貝町高等学校等通学支援給付金",
+  "fiscal_year": "令和8年度",
+  "targets": "市貝町内に在住し、町外の中学校・高等学校等（高校、高専、特別支援学校中等部・高等部、専修学校高等課程、中等教育学校）に通学定期券等で通学している生徒の保護者",
+  "modes": [
+   "rail",
+   "bus",
+   "lrt",
+   "school_bus"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "rate",
+   "rate": 0.5,
+   "max_year": 80000,
+   "detail": "通学定期購入費用の1/2（上限80,000円/年、100円未満切捨）。私立学校のスクールバス利用料も対象"
+  },
+  "conditions": "自宅から学校までの経路の通学定期券等（JR、真岡鐵道、路線バス（関東バス等）、LRT）または私立学校のスクールバス。切符・回数券・ICチャージは対象外。町外の学校に限る。町税等の滞納がある者、他の国・県等の通学費支援を受けている者は対象外。令和8年4月購入分から",
+  "source": {
+   "url": "https://www.town.ichikai.tochigi.jp/info/2026",
+   "title": "高等学校等通学支援給付金制度について｜栃木県市貝町",
+   "sha256": "e6a491613952aace1dd8f0e6bc6bd09cf8d295b6e2b891bfa47973d6b7cc2a34",
+   "fetched": "2026-12-08"
+  },
+  "unverified": []
+ },
+ {
+  "id": "shimonita-town-hs-tsugaku-teiki-2026",
+  "level": "city",
+  "pref": "群馬県",
+  "codes": [
+   "10382"
+  ],
+  "name": "下仁田町高等学校等通学定期券購入補助事業",
+  "fiscal_year": "令和8年度",
+  "targets": "高校生を扶養する保護者で、(1)下仁田町に住所を有し町税の滞納がない者、または(2)群馬県立下仁田高校に在籍する高校生を扶養し市町村税の滞納がない者（町外在住も可）",
+  "modes": [
+   "rail"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "rate",
+   "rate": 1.0,
+   "max_year": 30000,
+   "detail": "鉄道の通学定期券購入費を、同一年度内で上限30,000円まで補助（予算の範囲内、100円未満切捨）"
+  },
+  "conditions": "公共交通である鉄道の通学定期券に限る（バスは対象外と読める）。申請期間は令和8年4月10日〜12月10日、年4回以内。購入から3か月以上経過した書類は対象外。物価高騰対応支援として令和8年度から開始",
+  "source": {
+   "url": "https://www.town.shimonita.lg.jp/kikaku-zaisei/m02/m02/m02/0711.html",
+   "title": "下仁田町ホームページ ： 高等学校等通学定期券購入補助を開始します！",
+   "sha256": "4ad484d8cb5b623ebd4933b882d55b4d502738d655c10ca7b60166fc895bb3bb",
+   "fetched": "2026-12-08"
+  },
+  "unverified": [
+   "要綱（下仁田町高等学校等通学定期券購入補助金交付要綱、http://www.town.shimonita.lg.jp/html/reiki_int/reiki_honbun/e238RG00001126.html）はフレームのみ取得でき本文未確認。検索結果の要約では補助期間は正規の修業期間で上限3年（定時制4年）",
+   "令和9年度以降も続くかは不明（物価高騰対応を目的に含む）"
+  ]
+ },
+ {
+  "id": "chichibu-city-hs-commute-local-2026",
+  "level": "city",
+  "pref": "埼玉県",
+  "codes": [
+   "11207"
+  ],
+  "name": "秩父市高校生等通学定期券購入費補助（秩父地域内の学校に通学する場合）",
+  "fiscal_year": "令和8年度",
+  "targets": "市内に住所がある高校生等（高校1年生〜3年生）で、秩父地域内の高等学校等に通学する者",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "rate",
+   "rate": 0.5,
+   "max_year": null,
+   "detail": "通学定期券購入費の半額（千円未満切捨て）を補助。バス（西武観光バス秩父営業所）は定期券購入時に補助額を差し引いて販売。鉄道（秩父鉄道・西武鉄道）は購入ごとに市へ申請"
+  },
+  "conditions": "対象路線は西武観光バス秩父営業所、秩父鉄道、西武鉄道（西武鉄道は西武秩父〜東飯能など市域側の区間のみ。例：西武秩父〜川越なら西武秩父〜東飯能が対象）。秩父地域内に所在する学校に通学する場合",
+  "source": {
+   "url": "https://www.city.chichibu.lg.jp/7770.html",
+   "title": "高校生等の皆さんに通学定期券の購入費を助成します！/秩父市",
+   "sha256": "773c26161a1251d6ee7a465e422866e672cce4a585fa3f49d66a589661579bf4",
+   "fetched": "2026-12-08"
+  },
+  "unverified": [
+   "「秩父地域」の範囲（秩父市・横瀬町・皆野町・長瀞町・小鹿野町と思われる）はページに書かれていない"
+  ]
+ },
+ {
+  "id": "chichibu-city-hs-commute-outside-2026",
+  "level": "city",
+  "pref": "埼玉県",
+  "codes": [
+   "11207"
+  ],
+  "name": "秩父市高校生等通学定期券購入費補助（秩父地域外の学校に通学する場合）",
+  "fiscal_year": "令和8年度",
+  "targets": "市内に住所がある高校2年生・3年生で、秩父地域外の高等学校等に通学する者（令和8年4月1日から新1年生は対象外）",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "other",
+   "max_year": null,
+   "detail": "バス（西武観光バス秩父営業所）：1か月定期券の額が6,000円を超えた額に対して上限2,000円、3か月定期券の額が18,000円を超えた額に対して上限6,000円を補助。鉄道（秩父鉄道・西武鉄道）：通学定期券の購入費が年間20,000円を超えた額に対して上限5,000円を補助（申請は年度1回）"
+  },
+  "conditions": "秩父地域外に所在する学校に通学する場合。西武鉄道は市域側の区間のみ対象（例：西武秩父〜川越なら西武秩父〜東飯能）。通学定期券の購入費は4月1日〜翌3月31日の1年間で計算",
+  "source": {
+   "url": "https://www.city.chichibu.lg.jp/7770.html",
+   "title": "高校生等の皆さんに通学定期券の購入費を助成します！/秩父市",
+   "sha256": "773c26161a1251d6ee7a465e422866e672cce4a585fa3f49d66a589661579bf4",
+   "fetched": "2026-12-08"
+  },
+  "unverified": [
+   "令和9年度以降は新1年生を対象外とする経過措置のため、地域外通学の補助は段階的に終わる可能性がある（終了時期の記載はない）"
+  ]
+ },
+ {
+  "id": "ogano-town-hs-commute-2026",
+  "level": "city",
+  "pref": "埼玉県",
+  "codes": [
+   "11365"
+  ],
+  "name": "小鹿野町高校生等通学定期券購入費補助",
+  "fiscal_year": "令和8年度",
+  "targets": "町内に住所がある高校生等（中学生、高等学校生、中学校卒の専門学校生、高等専門学校生で学年が3年生までの者）。埼玉県立小鹿野高校に通う生徒で住所地に同種の補助制度のない者も対象",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "rate",
+   "rate": 0.5,
+   "max_year": 60000,
+   "detail": "月額定期購入費の半額（100円未満切捨て）、月額上限5,000円を補助（max_year は月額上限×12 として記載）"
+  },
+  "conditions": "対象交通機関は小鹿野町営バス、西武観光バス(株)秩父営業所、秩父鉄道(株)、西武鉄道(株)等が運行する各路線。年度内に申請",
+  "source": {
+   "url": "https://www.town.ogano.lg.jp/kosodate-kyouiku/kosodate-teate/koukouseitoutuugakuteikiken/",
+   "title": "高校生等通学定期券購入費補助 | 小鹿野町",
+   "sha256": "e276d5c100a2ac4e18c548b3b9ebdd57a2fc930f2a11f5a8c283472c9e07f8d6",
+   "fetched": "2026-12-08"
+  },
+  "unverified": [
+   "交付要綱（小鹿野町高校生等鉄道通学定期券購入補助金交付要綱）本文は未確認"
+  ]
+ },
+ {
+  "id": "nagatoro-town-hs-tsugaku-ouenkin-2026",
+  "level": "city",
+  "pref": "埼玉県",
+  "codes": [
+   "11363"
+  ],
+  "name": "長瀞町はつらつ！就学・通学応援金",
+  "fiscal_year": "令和8年度",
+  "targets": "高等学校・中等教育学校後期課程・特別支援学校高等部・高等専門学校（1〜3年）・専修学校高等課程・通信高校に通学し、令和8年4月2日に町内に住所がある生徒の保護者",
+  "modes": [
+   "any"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "fixed",
+   "amount": 10000,
+   "max_year": 10000,
+   "detail": "生徒1人につき1万円を支給（物価高騰対策。自転車・スクールバス通学の生徒も対象）"
+  },
+  "conditions": "通学手段を問わない。申請締切は令和8年6月30日",
+  "source": {
+   "url": "https://www.town.nagatoro.saitama.jp/life/%e4%bb%a4%e5%92%8c8%e5%b9%b4%e5%ba%a6%e3%80%8c%e3%81%af%e3%81%a4%e3%82%89%e3%81%a4%ef%bc%81%e5%b0%b1%e5%ad%a6%e3%83%bb%e9%80%9a%e5%ad%a6%e5%bf%9c%e6%8f%b4%e9%87%91%e3%80%8d%e3%81%ab%e3%81%a4%e3%81%84/",
+   "title": "令和8年度「はつらつ！就学・通学応援金」について | 長瀞町役場",
+   "sha256": "f67f9757caa625e3e72c74bdaf1ef28eb839386ae720700216c3a091054961cd",
+   "fetched": "2026-12-08"
+  },
+  "unverified": [
+   "令和8年度限りの物価高騰対策か、継続事業かは書かれていない",
+   "町は以前（広報ながとろ2021年3月号）、秩父鉄道の通学定期券代の補助（6か月定期を基準とした1か月分の10%×購入月数、入学後3年間）を行っていた。現在の町サイトのくらし一覧には中学生通学費補助制度しかなく、高校生向けの定期券補助が続いているかは確認できなかった（出典：https://www.town.nagatoro.saitama.jp/wp-content/uploads/2022/03/202103-06.pdf sha256 3cf220093d75e3c8157065adf87fc911a9106068a199bfde7d97d1e8d3362ac7）"
+  ]
+ },
+ {
+  "id": "katsuura-city-hs-teiki-2026",
+  "level": "city",
+  "pref": "千葉県",
+  "codes": [
+   "12218"
+  ],
+  "name": "勝浦市高校生等通学定期券購入費補助金",
+  "fiscal_year": "令和8年度",
+  "targets": "高等学校・特別支援学校高等部・高等専門学校（1〜3年）・専修学校高等課程に通学する生徒（未成年は保護者）。市内在住で市外の学校に通う生徒、または市外在住で市内の学校に通う生徒",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "rate",
+   "rate": 0.3,
+   "max_year": null,
+   "detail": "自宅から通学先までの区間の通学定期券（鉄道・路線バス）購入金額の30%を補助。特急券・新幹線定期券は対象外。有効期間が在学期間を超える分は日割り"
+  },
+  "conditions": "市内在住者は市外の高等学校等への通学が対象（市内の学校への通学は市外在住者のみ対象）。定期券購入に他の助成を受ける場合は対象外。購入日から7か月以内または年度末までに申請",
+  "source": {
+   "url": "https://www.city.katsuura.lg.jp/page/1666.html",
+   "title": "高校生等通学定期券購入費補助金について - 勝浦市公式ホームページ（企画課）",
+   "sha256": "2035ec3e9f54b5357bcc89d1fac29a90b6a04728737fa033d21ef0da0d559af6",
+   "fetched": "2026-12-08"
+  },
+  "unverified": [
+   "年間の上限額の記載はない（予算の範囲内かは未確認）"
+  ]
+ },
+ {
+  "id": "katsuura-city-limited-express-2026",
+  "level": "city",
+  "pref": "千葉県",
+  "codes": [
+   "12218"
+  ],
+  "name": "勝浦市通勤通学者特急券購入費補助金",
+  "fiscal_year": "令和8年度",
+  "targets": "通勤・通学者（高等学校・特別支援学校高等部・高等専門学校・大学・専修学校の通学を含む。未成年は保護者が申請）",
+  "modes": [
+   "rail"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "other",
+   "max_year": null,
+   "detail": "JR「特急わかしお」「特急新宿わかしお」の特急券購入金額の50%を補助。1か月の補助上限2万円、1か月の特急券購入額が1万円未満は対象外。通学定期券の運賃部分は対象外（特急料金のみ）"
+  },
+  "conditions": "勝浦市内在住で市外の学校等へ、または市外在住で市内の学校等へ通う人。自宅・学校等から最も近い駅での乗降に限る。他の助成を受ける場合は対象外",
+  "source": {
+   "url": "https://www.city.katsuura.lg.jp/page/1668.html",
+   "title": "通勤通学者特急券購入費補助金について - 勝浦市公式ホームページ（企画課）",
+   "sha256": "079787a148386ffc489a42bff76633746589a36b120df449e12415c4d476a0d5",
+   "fetched": "2026-12-08"
+  },
+  "unverified": []
+ },
+ {
+  "id": "minamiboso-city-hs-commute-2026",
+  "level": "city",
+  "pref": "千葉県",
+  "codes": [
+   "12234"
+  ],
+  "name": "南房総市高校生等通学費助成金",
+  "fiscal_year": "令和8年度",
+  "targets": "市内に居住し、千葉県内の高等学校・特別支援学校高等部・高等専門学校（1〜3年）・専修学校高等課程に通学定期券で通う生徒の通学費負担者",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "over_cap",
+   "cap_month": 5000,
+   "rate": 1.0,
+   "max_year": null,
+   "detail": "対象期間（4月〜翌3月）の通学定期代のうち年60,000円を超える部分を助成（月換算5,000円はこの換算）。ただし鉄道利用分は上限60,000円。バスと鉄道を乗り継ぐ場合は、バス代の60,000円超過分と鉄道分（上限60,000円）の合計。特急料金・高速バスは対象外"
+  },
+  "conditions": "千葉県内の高等学校等に限る。公共交通機関は鉄道（JR内房線など）、市内を走る路線バス（日東交通・JRバス関東）、市営路線バス。生活保護の通学交通費・特別支援教育就学奨励費で全額支給される者は除く。事前届出（令和8年6月30日まで、以後随時）と翌年1〜3月の申請が必要",
+  "source": {
+   "url": "https://www.city.minamiboso.chiba.jp/0000018826.html",
+   "title": "南房総市高校生等通学費助成制度のお知らせ",
+   "sha256": "6cd80329e34a0653c593705fded0c107c79116af0eaed7fb3d83fcc4c3ba3beb",
+   "fetched": "2026-12-08"
+  },
+  "unverified": [
+   "卒業学年は原則2月末までが対象",
+   "要綱（令和5年告示第154号、sha256 67f1a3a4aee8ede8c5ac8beacea0b5d3f82973968e41d1f2fdd00752982a4dec）は制定時の版で、鉄道分の上限60,000円の改正履歴は未確認"
+  ]
+ },
+ {
+  "id": "narita-city-community-bus-student-pass-2026",
+  "level": "city",
+  "pref": "千葉県",
+  "codes": [
+   "12211"
+  ],
+  "name": "成田市コミュニティバス通学定期券",
+  "fiscal_year": "令和8年度",
+  "targets": "成田市コミュニティバスで通学する小学生・中学生・高校生",
+  "modes": [
+   "bus"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "flat_pass",
+   "pay_month": 3000,
+   "max_year": null,
+   "detail": "コミュニティバスの通学定期券は1か月：小学生1,000円・中学生2,000円・高校生3,000円（区間指定、通学目的に限る）"
+  },
+  "conditions": "成田市コミュニティバスの区間のみ（民間路線バス・鉄道は対象外）。月単位（各月1日から月末）の販売。市へ交付申請",
+  "source": {
+   "url": "https://www.city.narita.chiba.jp/content/000006950.pdf",
+   "title": "コミュニティバス通学定期券交付申請書（成田市）",
+   "sha256": "c40bad159419eb0643dd6d79e4c8aed0f986a300e171c8d522baf771006ce818",
+   "fetched": "2026-12-08"
+  },
+  "unverified": [
+   "案内ページ（HTML）は見つけられず、出典は申請書様式のみ。区間ごとの通常運賃との差（実際の割引幅）と居住地要件は未確認"
+  ]
+ },
+ {
+  "id": "aogashima-vill-rito-hs-shugaku-shien",
+  "level": "city",
+  "pref": "東京都",
+  "codes": [
+   "13402"
+  ],
+  "name": "青ヶ島村離島高校生修学支援助成金",
+  "fiscal_year": "令和元年6月6日改正の条例（年度の定めなし）",
+  "targets": "青ヶ島中学校を卒業し高等学校等に在学する生徒の保護者等で、村に住所を有し前年度に村税等の滞納がない者（島内に高校がないため島外の高校に進学する生徒）",
+  "modes": [
+   "boarding"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "other",
+   "max_year": 300000,
+   "detail": "高等学校等に通学するための居住費（食費・光熱水費等を除く）を助成。生徒1人につき月額25,000円が上限（max_year は上限×12）。食費等を分けられない寄宿舎等は月額25,000円、保護者等の3親等以内の親族所有の住宅に住む場合などは月額10,000円として算定。在学中3年間が上限。9月と3月に6か月分ずつ支給"
+  },
+  "conditions": "島外の高校に通うための下宿・寄宿の居住費が対象（通学定期代ではない）。毎年度5月末までに申請",
+  "source": {
+   "url": "https://www1.g-reiki.net/vill.aogashima.tokyo/reiki_honbun/g163RG00000302.html",
+   "title": "青ヶ島村離島高校生修学支援助成金交付条例（平成25年条例第6号）",
+   "sha256": "6251e659fb9d8f0da6fa279d4b76ab53a21bf99be535e562e6a7e3563658267e",
+   "fetched": "2026-12-08"
+  },
+  "unverified": [
+   "帰省旅費などの交通費の補助があるかは確認できなかった",
+   "例規集に「青ヶ島村離島留学補助金交付要綱」もあるが、島外から来る留学生向けと思われ未確認"
+  ]
+ },
+ {
+  "id": "toshima-vill-rito-hs-shugaku-shien",
+  "level": "city",
+  "pref": "東京都",
+  "codes": [
+   "13362"
+  ],
+  "name": "利島村離島高校生修学支援費補助金",
+  "fiscal_year": "不明（村の資料「利島村の子育て・教育費負担軽減の取組」、日付なし）",
+  "targets": "島外の高校に進学する利島村の高校生（島内に高校がない）",
+  "modes": [
+   "boarding"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "other",
+   "max_year": 480000,
+   "detail": "離島高校生修学支援費補助金 48万円／年（資料の記載はこの一行のみ。定額か上限か、居住費・交通費のどちらに当てるかは書かれていない）"
+  },
+  "conditions": "島外の高校への進学に伴う修学支援（詳しい条件は資料に書かれていない）",
+  "source": {
+   "url": "https://www.toshimamura.org/fs/2/0/3/0/0/0/_/__________________.pdf",
+   "title": "利島村における子育て・教育費負担軽減の取組",
+   "sha256": "3357eb9038c1ef2f9cf02cef2e3596c74012942fde57120fd9188e85017db28e",
+   "fetched": "2026-12-08"
+  },
+  "unverified": [
+   "交付要綱・例規は見つからず、対象者・対象経費・定額か上限かは未確認",
+   "資料の作成年度が書かれていない"
+  ]
+ },
+ {
+  "id": "yugawara-town-hs-teiki-2026",
+  "level": "city",
+  "pref": "神奈川県",
+  "codes": [
+   "14384"
+  ],
+  "name": "湯河原町高校生通学定期券購入費補助事業",
+  "fiscal_year": "令和8年度",
+  "targets": "町に住民登録があり、高等学校・特別支援学校高等部・高等専門学校（1〜3年）・専修学校高等課程に通学する生徒を養育する保護者",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "fixed",
+   "amount": 20000,
+   "max_year": 20000,
+   "detail": "支給対象の高校生1人につき年間2万円"
+  },
+  "conditions": "令和8年4月1日以降に学生割引で購入した通学定期券の写しが必要。生活保護の通学交通費受給者、湯河原町育英奨学金など交通費を含む奨学金等の受給者は対象外。物価高騰対応重点支援地方創生臨時交付金を活用した事業",
+  "source": {
+   "url": "https://www.town.yugawara.kanagawa.jp/soshiki/22/20523.html",
+   "title": "湯河原町高校生通学定期券購入費補助事業 - 四季彩のまち湯河原公式ホームページ",
+   "sha256": "63807831416a1eebeb322269e05261231d74b7fe4eb851a6bc9059c289fde70d",
+   "fetched": "2026-12-08"
+  },
+  "unverified": [
+   "定期券代が2万円未満の場合の扱い（実費までか）は未確認",
+   "臨時交付金を使う事業で、翌年度以降の継続は未確認"
+  ]
+ },
+ {
+  "id": "hakone-town-hs-commute-2026",
+  "level": "city",
+  "pref": "神奈川県",
+  "codes": [
+   "14382"
+  ],
+  "name": "箱根町高等学校等通学費補助金",
+  "fiscal_year": "令和8年度",
+  "targets": "町内に住所があり、高等学校等（高等課程の専修・各種学校等を含む）に通学する生徒の保護者",
+  "modes": [
+   "bus",
+   "rail",
+   "car"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "over_cap",
+   "cap_month": 3333,
+   "rate": 1.0,
+   "max_year": null,
+   "detail": "3か月ごとに通学定期券代が10,000円（年間40,000円）を超えた差額を補助（月3,333円は換算）。3か月の定期代が10,000円以下は対象外。バス・電車共通定期券（ケース②）は10,000円に加えて鉄道定期代の約1/6を保護者が負担。公共交通を使わず保護者が小田原駅等まで送迎する場合は、最寄りバス停から小田原駅等までの通学支援金（一定額）を補助"
+  },
+  "conditions": "対象区間は住所地に一番近いバス停または駅からJR小田原駅・JR三島駅・JR御殿場駅・強羅駅のいずれかまで（三島・御殿場は小田原駅を経由しない場合）。最も経済的な経路の通学定期券代が対象。定期券を窓口で保護者負担額と引き換えに交付する方式と、全額負担後に口座振込する方式がある",
+  "source": {
+   "url": "https://www.town.hakone.kanagawa.jp/www/contents/1733112639004/simple/annnai.pdf",
+   "title": "高等学校等通学費補助制度のお知らせ（令和8年度）箱根町",
+   "sha256": "d89c78e1fdc4615558d6f2182bb19d752f60e37bb69b2f988e4bac27d109b807",
+   "fetched": "2026-12-08"
+  },
+  "unverified": [
+   "送迎の通学支援金の金額は未転記",
+   "対象区間より先（小田原駅以遠など）の定期代は補助対象外と読めるが、区間外部分の扱いの詳細は未確認"
+  ]
+ },
+ {
+  "id": "aikawa-town-hs-bus-2026",
+  "level": "city",
+  "pref": "神奈川県",
+  "codes": [
+   "14401"
+  ],
+  "name": "愛川町高等学校等通学助成金（バス通学助成金）",
+  "fiscal_year": "令和8年度",
+  "targets": "町内に住所があり、町内から高等学校・中等教育学校後期課程・高等専門学校・専修学校高等課程にバスで通学する生徒の保護者",
+  "modes": [
+   "bus"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "rate",
+   "rate": 0.25,
+   "max_year": null,
+   "detail": "バス乗車区間（特定路線）の3か月定期代相当額÷3×25%（100円未満切り捨て）×通学した月数。例：町内バス停〜本厚木駅 3か月定期47,170円→月3,900円、年46,800円"
+  },
+  "conditions": "特定路線＝町内のバス停および田名バスターミナルからその路線の終点までの区間（鉄道は対象外）。自転車通学助成金（購入額の1/2、上限2万円・電動アシスト6万円、在学中1回）とはどちらか一方のみ。生活保護受給者・町税未納者は対象外",
+  "source": {
+   "url": "https://www.town.aikawa.kanagawa.jp/kosodate_kyoiku/kyouiku/koukou/6698.html",
+   "title": "令和8年度 愛川町高等学校等通学助成金の申請について",
+   "sha256": "a17a15e22b821923dc3c525d7f0b21d3d3ee3dc6eee7fd36c70b883a564da912",
+   "fetched": "2026-12-08"
+  },
+  "unverified": []
+ },
+ {
+  "id": "kiyokawa-village-hs-commute-2026",
+  "level": "city",
+  "pref": "神奈川県",
+  "codes": [
+   "14402"
+  ],
+  "name": "清川村高等学校等通学費補助金",
+  "fiscal_year": "令和8年度",
+  "targets": "清川村に住所があり、高等学校・高等課程の専修・各種学校等へ交通機関を利用して通学する生徒",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "rate",
+   "rate": 0.5,
+   "max_year": null,
+   "detail": "特定区間の通学定期券（または期間調整定期券）購入代の50%（100円未満切り捨て）。ひとり親家庭等は全額（別項目 kiyokawa-village-hs-commute-single-parent-2026）"
+  },
+  "conditions": "特定区間＝住所地から合理的な経路で小田急線本厚木駅またはJR橋本駅までの区間。四半期・学期ごとなどに申請",
+  "source": {
+   "url": "https://www.town.kiyokawa.kanagawa.jp/soshiki/kyoikuinkai/gakkoukyouikuka/371.html",
+   "title": "通学費、通学用自転車購入費の助成／清川村",
+   "sha256": "28b7d4a555287d140d40a70ad8bc447ea31b464fcb57d0758a2ae8ca79784e6c",
+   "fetched": "2026-12-08"
+  },
+  "unverified": [
+   "ページの更新日は2023年4月4日で、令和8年度の内容と同じかは未確認"
+  ]
+ },
+ {
+  "id": "kiyokawa-village-hs-commute-single-parent-2026",
+  "level": "city",
+  "pref": "神奈川県",
+  "codes": [
+   "14402"
+  ],
+  "name": "清川村高等学校等通学費補助金（ひとり親家庭等）",
+  "fiscal_year": "令和8年度",
+  "targets": "清川村に住所があり、高等学校等へ交通機関を利用して通学する、ひとり親家庭等の生徒",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "income_limit": "ひとり親家庭等",
+  "rule": {
+   "type": "free",
+   "max_year": null,
+   "detail": "特定区間の通学定期券（または期間調整定期券）購入代の全額を補助"
+  },
+  "conditions": "特定区間＝住所地から小田急線本厚木駅またはJR橋本駅まで。それより先の区間は対象外",
+  "source": {
+   "url": "https://www.town.kiyokawa.kanagawa.jp/soshiki/kyoikuinkai/gakkoukyouikuka/371.html",
+   "title": "通学費、通学用自転車購入費の助成／清川村",
+   "sha256": "28b7d4a555287d140d40a70ad8bc447ea31b464fcb57d0758a2ae8ca79784e6c",
+   "fetched": "2026-12-08"
+  },
+  "unverified": [
+   "「ひとり親家庭等」の認定要件（児童扶養手当受給等）は未確認",
+   "ページの更新日は2023年4月4日"
+  ]
+ },
+ {
+  "id": "kawasaki-city-single-parent-hs-commute-2026",
+  "level": "city",
+  "pref": "神奈川県",
+  "codes": [
+   "14130",
+   "14131",
+   "14132",
+   "14133",
+   "14134",
+   "14135",
+   "14136",
+   "14137"
+  ],
+  "name": "川崎市ひとり親家庭等高校生等通学交通費助成金",
+  "fiscal_year": "令和8年度",
+  "targets": "高等学校（全日制・定時制・通信制）・中等教育学校後期課程・特別支援学校高等部・高等専門学校（1〜3年）・専修学校・各種学校などに通う児童（県内外を問わない）",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "income_limit": "4月1日時点で川崎市の児童扶養手当を受給、または3月31日時点で川崎市ひとり親家庭等医療費助成の資格がある世帯（生活保護世帯は対象外）",
+  "rule": {
+   "type": "free",
+   "max_year": null,
+   "detail": "6か月通学定期券代を基準に、必要最小限度の通学交通費（最も経済的な経路）を助成"
+  },
+  "conditions": "自宅から学校まで片道2km以上、バス利用区間は片道1km以上。通学定期券の購入が前提（通信制で定期が買えない場合は都度払いも可）。主たる学習場所1か所まで。特別支援教育奨励費で交通費が出る場合は原則対象外",
+  "source": {
+   "url": "https://www.city.kawasaki.jp/450/page/0000104938.html",
+   "title": "川崎市 : ひとり親家庭等高校生等通学交通費助成金",
+   "sha256": "79882719ea4f4c2634de8db1e0b22a791118996892530bab4102527be561a8e1",
+   "fetched": "2026-12-08"
+  },
+  "unverified": [
+   "6か月定期より短い定期を買った場合の減額の扱いは個別判断"
+  ]
+ },
+ {
+  "id": "maebashi-city-hs-bus-teiki-2026",
+  "level": "city",
+  "pref": "群馬県",
+  "codes": [
+   "10201"
+  ],
+  "name": "前橋市内高校生世代バス交通利用促進奨励金（高校生世代バス通学定期の半額支援）",
+  "fiscal_year": "令和7年度（令和7年8月15日開始）。令和8年度も継続実施予定と市の交通ポータルに記載",
+  "targets": "前橋市内に住む高校生世代（要項では令和8年4月1日時点で満16〜18歳となる市内在住者）で、路線バスの通学定期券の購入対象となる学校に通う人。高校等の過年度生も対象",
+  "modes": [
+   "bus"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "rate",
+   "rate": 0.5,
+   "max_year": null,
+   "detail": "対象路線のバス通学定期券の購入額の2分の1（1円未満切り捨て）。払い戻しをした場合は払い戻し額を差し引く。上限の記載なし"
+  },
+  "conditions": "対象路線は前橋市内を運行する路線バス（要項に前橋渋川線・前橋玉村線・前橋高崎線・前橋箕郷線・前橋吉岡線など約30路線を列挙。前橋市内共通定期券（通学）も対象）。高速バスとWebサービスで買った定期券は対象外。市外の高校等に通う場合も対象。他の補助を受けた定期券は対象外。予算上限に達し次第終了の場合あり。定期券の期限後に払い戻しの有無を確認して翌月末ごろ入金。前橋交通ポータルは前橋市都市計画部交通政策課の運営",
+  "source": {
+   "url": "https://maebashimobility.jp/4359",
+   "title": "高校生世代バス通学定期の半額支援が始まります | 前橋交通ポータル（運営：前橋市都市計画部交通政策課）",
+   "sha256": "bcb1b1076c8604297b0c876fed5356750672f67da0b16f543fac402e4009de69",
+   "fetched": "2026-12-09"
+  },
+  "unverified": [
+   "市ホームページの案内ページ（https://www.city.maebashi.gunma.jp/soshiki/seisaku/kotsuseisaku/oshirase/35248.html）は2026-12-09時点で404。内容は Internet Archive の写し（2025-08-22）と広報まえばし2025年8月号で確認した",
+   "交付要項（令和7年度版、https://maebashimobility.jp/wp2/wp-content/uploads/2025/07/ed9e2371920c476a2bfaf78938eac772.pdf 、sha256 8411dc79ded818ab7d466b3cab57bcef6927553a3b7484f18034e89361094c05）は確認したが、令和8年度版の要項は未確認（ポータルには令和8年4月以降は電子申請に変わると記載）",
+   "令和8年度の対象年齢（令和9年4月1日時点の年齢か）と予算の上限額は未確認"
+  ]
+ },
+ {
+  "id": "tamamura-town-rosen-bus-tsugaku-teiki-2026",
+  "level": "city",
+  "pref": "群馬県",
+  "codes": [
+   "10464"
+  ],
+  "name": "玉村町路線バス通学定期券購入補助金",
+  "fiscal_year": "令和8年度（令和8年4月1日から対象を小学生〜大学生・専門学校生に拡大）",
+  "targets": "玉村町に住所があり現に住む小学生・中学生・高校生等・専門学校生・大学生の保護者（学生が独立して生計を営む場合は本人）",
+  "modes": [
+   "bus"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "rate",
+   "rate": 0.5,
+   "max_year": null,
+   "detail": "対象路線の通学定期券の購入金額の2分の1（1,000円未満切り捨て）。申請回数の制限なし"
+  },
+  "conditions": "対象路線は永井バス（前橋玉村線）と群馬中央バス（伊勢崎玉村線・高崎玉村線）に限る。乗降バス停の両方または片方が町内の定期券に限る。有効期間の終期が申請年度内のもの。途中で解約・払い戻しした定期券は対象外。他の事業で補助を受けた定期券は対象外。JR・スクールバスは対象外",
+  "source": {
+   "url": "https://www.town.tamamura.lg.jp/docs/2025031800021/",
+   "title": "路線バス通学定期補助 | 玉村町",
+   "sha256": "232c87a63e8bc37fe799c78b03b4a0534020c1ec8cb6b45c387c6a201f34838f",
+   "fetched": "2026-12-09"
+  },
+  "unverified": [
+   "要綱（玉村町路線バス通学定期券購入補助金交付要綱、令和7年要綱第24号、https://www.town.tamamura.lg.jp/docs/2025031800021/file_contents/file_2026330116244_1.pdf 、sha256 75b13a8a588c47ab4e584da34e882e7c523b78f88b53c43d0471f69591324a02）は令和7年6月4日付の版で、令和8年度の対象拡大を反映した改正後の条文は未確認",
+   "予算の上限の有無"
+  ]
+ },
+ {
+  "id": "takasaki-city-hs-tsugaku-shien-2026",
+  "level": "city",
+  "pref": "群馬県",
+  "codes": [
+   "10202"
+  ],
+  "name": "高崎市 高校生等通学支援事業",
+  "fiscal_year": "令和8年度（ページ更新 2026年2月27日）",
+  "targets": "高崎市に住所がある高校生等（高校、中等教育学校後期課程、高専1〜3年など）の保護者",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "over_cap",
+   "cap_month": 15000,
+   "rate": 1.0,
+   "max_year": null,
+   "detail": "1か月当たりの定期券の額から15,000円を控除した額を補助（定期券が月15,000円を超えるものに限る）。複数の定期券はその合計額"
+  },
+  "conditions": "公共交通機関の定期券に限る（回数券・プリペイドカードは対象外）。定期券の区間が県内のものに限り、県外に及ぶ場合は対象外。交付対象期間は1人3年間。定期券の使用期間ごとに申請",
+  "source": {
+   "url": "https://www.city.takasaki.gunma.jp/page/3031.html",
+   "title": "高校生等通学支援事業について - 高崎市公式ホームページ（教育総務課）",
+   "sha256": "092f1dee8e0d3a4e5e20202192059192e0224ea29ca27bbfbfe302cbd121b8db",
+   "fetched": "2026-12-09"
+  },
+  "unverified": [
+   "要綱の条文",
+   "予算の上限の有無"
+  ]
+ },
+ {
+  "id": "yoshioka-town-hs-koukyou-koutsuu-tsugaku-2026",
+  "level": "city",
+  "pref": "群馬県",
+  "codes": [
+   "10345"
+  ],
+  "name": "吉岡町 高校生等公共交通通学支援補助金",
+  "fiscal_year": "令和8年度（ページ更新 2026年10月7日）",
+  "targets": "吉岡町に住み、バスや鉄道の通学定期券を購入して高等学校等に通学する生徒等の保護者（町税の滞納がない人）。小学生・中学生・大学生は対象外",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "other",
+   "max_year": null,
+   "detail": "同一名義の定期券購入費が1か月あたり5,000円以上なら1か月あたり1,000円、10,000円以上なら1か月あたり2,000円を補助（バスと鉄道の合計で判定）"
+  },
+  "conditions": "バスカード・回数券・現金・スクールバスは対象外。申請期限は定期券購入日から有効期限終了後2か月以内。申請ごとに交付",
+  "source": {
+   "url": "https://www.town.yoshioka.lg.jp/kurashi/kotsu/kotsu/tsugaku_shien.html",
+   "title": "高校生等公共交通通学支援補助金|吉岡町ホームページ",
+   "sha256": "0ea3478c16695900805786d139a245f74809fbf61bd71644cc5750cdaeed7785",
+   "fetched": "2026-12-09"
+  },
+  "unverified": [
+   "要綱の条文",
+   "年度の明記はページにない（更新日のみ）"
+  ]
+ },
+ {
+  "id": "higashiagatsuma-town-hs-tsugaku-teiki-2026",
+  "level": "city",
+  "pref": "群馬県",
+  "codes": [
+   "10429"
+  ],
+  "name": "東吾妻町高校生等通学定期代補助金",
+  "fiscal_year": "令和8年度（群馬県の支援施策一覧2026年度版にも掲載）",
+  "targets": "高等学校、町外の小学校・中学校・中等教育学校などに通う高校生等の保護者。高校生等と保護者がともに町に住み、世帯全員に町税の滞納がない人",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "fixed",
+   "amount_month": 1000,
+   "max_year": null,
+   "detail": "定期券の購入金額を合算して1か月あたり5,000円以上の場合、超えた額にかかわらず1か月あたり1,000円を補助。5,000円未満は対象外"
+  },
+  "conditions": "鉄道や路線バスなど公共交通機関の通学定期乗車券。定期券購入に他の補助を受けていない人。卒業日以降の期間は対象外。申請は定期券有効期間終了後2か月以内",
+  "source": {
+   "url": "https://www.town.higashiagatsuma.gunma.jp/www/contents/1523241217179/index.html",
+   "title": "高校生等通学定期代補助金について | 東吾妻町",
+   "sha256": "252d092e9bb2bfffe7741b665343653337522672e1f366e467632f8f645ba0b0",
+   "fetched": "2026-12-09"
+  },
+  "unverified": [
+   "ページに年度・更新日の表示がない",
+   "要綱の条文"
+  ]
+ },
+ {
+  "id": "tomioka-city-joshin-tsugaku-teiki-2026",
+  "level": "city",
+  "pref": "群馬県",
+  "codes": [
+   "10210"
+  ],
+  "name": "富岡市 上信電鉄通学定期券購入費補助",
+  "fiscal_year": "令和8年度",
+  "targets": "上信電鉄の通学定期券で中学・高校・大学・専門学校・予備校などに通う、市内に住所がある学生の保護者（保護者も市内に住所が必要）。市税等の滞納がない人。学生が18歳以上なら本人も申請可",
+  "modes": [
+   "上信電鉄"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "rate",
+   "rate": 0.2,
+   "max_year": 24000,
+   "detail": "補助対象経費（通学区間の定期券購入額。他からの補助額を除く）の20％で、1か月につき上限2,000円（100円未満切り捨て）。max_year は月2,000円×12か月"
+  },
+  "conditions": "上信電鉄の通学定期券に限る（回数券などは対象外）。対象期間は令和8年4月1日〜令和9年3月31日（利用開始日の月で数える）。申請期間は令和8年5月1日〜令和9年3月26日。払い戻し・区間変更があれば返還の場合あり",
+  "source": {
+   "url": "https://www.city.tomioka.lg.jp/www/contents/1649146161048/index.html",
+   "title": "【令和8年度】上信電鉄通学定期券購入費補助 | 富岡市",
+   "sha256": "3dca8eb97248048efacfc16c4246c8370921f577c9ec9399e10acb2d1cc69550",
+   "fetched": "2026-12-09"
+  },
+  "unverified": [
+   "要綱の条文",
+   "予算の上限の有無"
+  ]
+ },
+ {
+  "id": "shinto-village-rosen-bus-tsugaku-teiki-2026",
+  "level": "city",
+  "pref": "群馬県",
+  "codes": [
+   "10344"
+  ],
+  "name": "榛東村路線バス通学定期券補助金",
+  "fiscal_year": "令和8年度（ページ更新 令和8年5月18日）",
+  "targets": "村内に住所があり、小学校・中学校・高等学校等へ路線バスで通学する学生の保護者（群馬県の一覧では村税等を滞納していない世帯に限る）",
+  "modes": [
+   "bus"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "rate",
+   "rate": 0.5,
+   "max_year": null,
+   "detail": "路線バス定期券の購入金額の2分の1（1,000円未満切り捨て）"
+  },
+  "conditions": "路線バスの定期券に限る（対象路線の限定はページに書かれていない）。申請期限は定期券の有効期間または有効期間開始日の属する年度の末日のいずれか早い日まで",
+  "source": {
+   "url": "https://www.vill.shinto.gunma.jp/life/000045/p000926.html",
+   "title": "路線バス通学定期券補助金の申請 | 榛東村公式ホームページ",
+   "sha256": "7026c97328811a9e8c783d758debb16f059ef229b0c377b9662ca205ae3e4f93",
+   "fetched": "2026-12-09"
+  },
+  "unverified": [
+   "要綱の条文",
+   "村税滞納の条件はページ本文になく、群馬県の支援施策一覧（2026年度版）の記載による"
+  ]
+ },
+ {
+  "id": "minakami-town-hs-tsugaku-teiki-2026",
+  "level": "city",
+  "pref": "群馬県",
+  "codes": [
+   "10449"
+  ],
+  "name": "みなかみ町 高等学校等通学定期券購入補助事業",
+  "fiscal_year": "令和8年度（群馬県の支援施策一覧 令和8年4月時点）",
+  "targets": "町内に住所があり、高等学校等に通学するために定期券を購入した生徒の保護者",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "rate",
+   "rate": 0.5,
+   "max_year": null,
+   "detail": "高等学校等への通学のために購入した定期券の購入費用の2分の1。上限の記載なし"
+  },
+  "conditions": "対象の定期券は①路線バス（鎌田線・猿ヶ京線・水上線に限る）②電車③新幹線",
+  "source": {
+   "url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026-1.pdf",
+   "title": "２０２6年度 群馬県内市町村 移住･定住 支援施策一覧（群馬県、ぐんま暮らし）",
+   "sha256": "d43ab4ac46addf8cf3d4df81e62fea7574f402c045f0eb0df48ed49d43fad914",
+   "fetched": "2026-12-09"
+  },
+  "unverified": [
+   "町の公式ページ・要綱は未確認（県の一覧のみで確認）。端数処理・申請期限・税の滞納の条件など",
+   "新聞報道（上毛新聞・日本経済新聞、2025年3月）では金額に上限なし・新幹線も対象とされるが、公式資料では上限の有無の明記を確認していない"
+  ]
+ },
+ {
+  "id": "kusatsu-town-hs-shugakuhi-2026",
+  "level": "city",
+  "pref": "群馬県",
+  "codes": [
+   "10426"
+  ],
+  "name": "草津町 高校生等就学費補助",
+  "fiscal_year": "令和8年度（群馬県の支援施策一覧 令和8年4月時点）",
+  "targets": "学校教育法に規定する高等学校（高等専門学校）、専修学校、特別支援学校高等部に就学する生徒",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "fixed",
+   "amount": 60000,
+   "max_year": 60000,
+   "detail": "高校生等に対し就学費の一部を年額60,000円補助（通学費に限らない）"
+  },
+  "conditions": "通学の手段や距離の条件の記載なし。住所の条件は一覧に明記なし（町の事業）",
+  "source": {
+   "url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026-1.pdf",
+   "title": "２０２6年度 群馬県内市町村 移住･定住 支援施策一覧（群馬県、ぐんま暮らし）",
+   "sha256": "d43ab4ac46addf8cf3d4df81e62fea7574f402c045f0eb0df48ed49d43fad914",
+   "fetched": "2026-12-09"
+  },
+  "unverified": [
+   "町の公式ページ・要綱は未確認（県の一覧のみで確認）。住所・所得・滞納などの条件、支給時期、支給年数"
+  ]
+ },
+ {
+  "id": "nanmoku-village-hs-tsugakuhi-2026",
+  "level": "city",
+  "pref": "群馬県",
+  "codes": [
+   "10383"
+  ],
+  "name": "南牧村 高等学校通学費等補助金",
+  "fiscal_year": "令和8年度（群馬県の支援施策一覧 2026年度版）",
+  "targets": "保護者等が村に住所を有し現に居住し、高等学校等に通学する者を養育している人。同一世帯で公租公課の義務を完全に履行していること",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "other",
+   "max_year": 42000,
+   "detail": "子育て支援として高等学校等への通学に対する補助金を交付。バス停から駅までの距離により年額22,000円〜42,000円"
+  },
+  "conditions": "距離区分ごとの額の表は未確認",
+  "source": {
+   "url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026-1.pdf",
+   "title": "２０２6年度 群馬県内市町村 移住･定住 支援施策一覧（群馬県、ぐんま暮らし）",
+   "sha256": "d43ab4ac46addf8cf3d4df81e62fea7574f402c045f0eb0df48ed49d43fad914",
+   "fetched": "2026-12-09"
+  },
+  "unverified": [
+   "村の公式ページ・要綱は未確認（県の一覧のみで確認）。距離区分ごとの額、対象の交通手段、支給時期"
+  ]
+ },
+ {
+  "id": "katashina-village-hs-tsugakusha-2026",
+  "level": "city",
+  "pref": "群馬県",
+  "codes": [
+   "10443"
+  ],
+  "name": "片品村高等学校等通学者補助",
+  "fiscal_year": "令和8年度（群馬県の支援施策一覧 令和8年4月時点）",
+  "targets": "高等学校、中等教育学校後期課程、高等専門学校（3年次以下）、特別支援学校高等部、専修学校高等課程に通学する者をもつ保護者で片品村に住所を有している人",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "fixed",
+   "amount": 120000,
+   "max_year": 120000,
+   "detail": "1人あたり年額12万円（補助対象期間は入学から3年間が上限）"
+  },
+  "conditions": "通学の手段・距離・学校の場所の条件は一覧に記載なし",
+  "source": {
+   "url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026-1.pdf",
+   "title": "２０２6年度 群馬県内市町村 移住･定住 支援施策一覧（群馬県、ぐんま暮らし）",
+   "sha256": "d43ab4ac46addf8cf3d4df81e62fea7574f402c045f0eb0df48ed49d43fad914",
+   "fetched": "2026-12-09"
+  },
+  "unverified": [
+   "村の公式ページ・要綱は未確認（県の一覧のみで確認）",
+   "検索結果の要約では、村の資料に「尾瀬高等学校以外の高等学校へ通学する学生を支援するため令和4年度から新設」とあるとされたが、村の広報・議会だよりのPDFは文字を取り出せず確認できなかった。尾瀬高校の生徒が対象外かどうかは未確認"
+  ]
+ },
+ {
+  "id": "katashina-village-kanetsu-bus-tsugaku-teiki-2026",
+  "level": "city",
+  "pref": "群馬県",
+  "codes": [
+   "10443"
+  ],
+  "name": "片品村 路線バス利用補助制度（高等学校等通学定期券購入補助）",
+  "fiscal_year": "令和8年度（令和8年3月2日受付開始）",
+  "targets": "片品村に住所があり、村税等に滞納がない人（通学定期は学生）",
+  "modes": [
+   "bus"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "other",
+   "max_year": null,
+   "detail": "関越交通の路線バスの、片品村内の停留所〜尾瀬高校前停留所の区間の運賃額（通学定期の場合はその区間の定期運賃）を補助"
+  },
+  "conditions": "補助対象区間は片品村内の停留所〜尾瀬高校前停留所。村内路線バス運賃補助・通勤定期補助もあり",
+  "source": {
+   "url": "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/kanko/2021-0301-1110-38.html",
+   "title": "運賃補助 申請について｜役場の概要｜片品村役場ホームページ",
+   "sha256": "1c7b7cd9a2fb76ed4abd7b5e31a4627dcc94f8ecb5234b99b64bc5c3ce5c335d",
+   "fetched": "2026-12-09"
+  },
+  "unverified": [
+   "尾瀬高校前より先（沼田方面など）へ通う定期の扱い（区間分だけ補助か）の詳細",
+   "要綱の条文"
+  ]
+ },
+ {
+  "id": "kawaba-village-hs-bus-tsugaku-teiki",
+  "level": "city",
+  "pref": "群馬県",
+  "codes": [
+   "10444"
+  ],
+  "name": "川場村 高校生等通学定期券の購入費補助",
+  "fiscal_year": "令和8年度（群馬県の支援施策一覧 令和8年4月時点に掲載。村のページの更新は2024年4月12日）",
+  "targets": "村内に住所があり、川場循環バスの定期券を購入して高等学校等に通学する学生（村税等に滞納がない世帯）",
+  "modes": [
+   "bus"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "rate",
+   "rate": 0.5,
+   "max_year": null,
+   "detail": "住所地の直近のバス停から沼田駅までの区間の定期券を半額で購入できる（役場で「通学定期運賃補助対象者証」の交付を受けて購入）"
+  },
+  "conditions": "川場循環バスで、直近のバス停〜沼田駅の区間に限る。対象者証は当年度末まで有効で毎年度申請",
+  "source": {
+   "url": "https://www.vill.kawaba.gunma.jp/kurashi/fukushi/kosodate/tsugakuteiki.html",
+   "title": "高校生等通学定期券の購入費補助｜川場村",
+   "sha256": "112b05ae0bee43952a9efdc1933dbbb844115df7e36fc17b04ef99e79d995f97",
+   "fetched": "2026-12-09"
+  },
+  "unverified": [
+   "村のページは2024年4月12日更新。令和8年度の実施は群馬県の支援施策一覧（2026年度版）の掲載で確認",
+   "要綱の条文"
+  ]
+ },
+ {
+  "id": "midori-city-higashi-watakei-tsugaku-teiki",
+  "level": "city",
+  "pref": "群馬県",
+  "codes": [
+   "10212"
+  ],
+  "name": "みどり市 東地区高校生わたらせ渓谷鐵道定期代補助（わたらせ渓谷鐵道高校生等通学費補助金）",
+  "fiscal_year": "令和8年度（ページ更新 2026年10月29日）",
+  "targets": "みどり市東町に住み、わたらせ渓谷鐵道を利用して高等学校等へ通学する生徒の通学費を負担している保護者",
+  "modes": [
+   "わたらせ渓谷鐵道"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "other",
+   "max_year": null,
+   "detail": "東町各駅からの通学定期代が、上神梅駅〜桐生駅間の通学定期代を超える金額を補助"
+  },
+  "conditions": "東町（旧勢多郡東村）に住む人に限る。わたらせ渓谷鐵道の通学定期券に限る",
+  "source": {
+   "url": "https://www.city.midori.gunma.jp/kurashi/1001618/1005077/1005078/1005095.html",
+   "title": "東地区高校生わたらせ渓谷鐵道定期代補助 ｜群馬県みどり市",
+   "sha256": "addefda90510ea817738c0fe9ed26ed8f479cdf3179d0c02674e02a40d52eeb6",
+   "fetched": "2026-12-09"
+  },
+  "unverified": [
+   "要綱（PDF）の条文は未確認"
+  ]
+ },
+ {
+  "id": "kiryu-city-kurohone-watakei-tsugaku",
+  "level": "city",
+  "pref": "群馬県",
+  "codes": [
+   "10203"
+  ],
+  "name": "桐生市 わたらせ渓谷鐵道 高校生等通学費補助金（黒保根町）",
+  "fiscal_year": "令和8年度（群馬県の支援施策一覧 2026年度版）",
+  "targets": "黒保根町に住み、わたらせ渓谷鐵道を利用して高等学校などへ通学する生徒の保護者",
+  "modes": [
+   "わたらせ渓谷鐵道"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "rate",
+   "rate": 0.35,
+   "max_year": null,
+   "detail": "通学費（定期券代）の35％を助成"
+  },
+  "conditions": "黒保根町（旧勢多郡黒保根村）に住む人に限る。わたらせ渓谷鐵道を利用する場合",
+  "source": {
+   "url": "https://gunmagurashi.pref.gunma.jp/wp/wp-content/uploads/2026/07/ijyusien2026-1.pdf",
+   "title": "２０２6年度 群馬県内市町村 移住･定住 支援施策一覧（群馬県、ぐんま暮らし）",
+   "sha256": "d43ab4ac46addf8cf3d4df81e62fea7574f402c045f0eb0df48ed49d43fad914",
+   "fetched": "2026-12-09"
+  },
+  "unverified": [
+   "市の公式ページ・要綱は未確認（県の一覧のみで確認）。定期券のうちわたらせ渓谷鐵道の区間だけが対象か、上限の有無"
+  ]
+ },
+ {
+  "id": "numata-city-hs-bus-teiki",
+  "level": "city",
+  "pref": "群馬県",
+  "codes": [
+   "10206"
+  ],
+  "name": "沼田市路線バス通学定期券購入補助金",
+  "fiscal_year": "不明",
+  "targets": "高等学校等へ通学するために通学定期券を利用する、沼田市に住所を有し現に居住する者（その他条件有）",
+  "modes": [
+   "bus"
+  ],
+  "income_limit": null,
+  "rule": {
+   "type": "other",
+   "max_year": null,
+   "detail": "補助額は公開資料で確かめられていない（「定期券購入金額の半額（月1万円を限度）」とする記事の抜粋はあるが、出典を開けない）"
+  },
+  "conditions": "事前に沼田市企画政策課で対象者証の交付を受ける。対象路線は沼田市内を運行する路線バス（高速バス除く）。「バスもり！」スマホ定期券は対象外。取り扱いは関越交通沼田営業所のみ",
+  "source": {
+   "url": "https://kan-etsu.net/pages/28/",
+   "title": "定期券のご案内｜関越交通",
+   "sha256": "393d7fddbb09bbaa07b86c27f3d66734bf70818c950aec55d3c5eff64e9c638a",
+   "fetched": "2026-12-11"
+  },
+  "unverified": [
+   "補助額",
+   "市の公式ページ・要綱（群馬県の移住サイトの沼田市の支援一覧 2026年7月版には載っていない）"
+  ]
+ }
+]

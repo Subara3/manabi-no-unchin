@@ -1,0 +1,202 @@
+[
+ {
+  "id": "odptb__nishitokyo-bus",
+  "org": "西東京バス",
+  "name": "西東京バス",
+  "pref": 13,
+  "path": "https://api.odpt.org/api/v4/files/odpt/NishiTokyoBus/NTBus.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/nishi_tokyo_bus_nt_bus"
+ },
+ {
+  "id": "odptb__takushoku-bus",
+  "org": "北海道拓殖バス株式会社",
+  "name": "拓殖バス　一般路線",
+  "pref": 1,
+  "path": "https://api.odpt.org/api/v4/files/odpt/HokkaidoTakushokuBus/Takusyoku_regular_line.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/hokkaido_takushoku_bus_takusyoku_regular_line"
+ },
+ {
+  "id": "odptb__izuhakone-bus",
+  "org": "伊豆箱根バス株式会社",
+  "name": "伊豆箱根バス株式会社",
+  "pref": 22,
+  "path": "https://api.odpt.org/api/v4/files/odpt/IzuhakoneBus/IZHB.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/izuhakone_bus_izhb"
+ },
+ {
+  "id": "odptb__kyoto-city-bus",
+  "org": "京都市交通局",
+  "name": "京都市営バス",
+  "pref": 26,
+  "path": "https://api.odpt.org/api/v4/files/odpt/KyotoMunicipalTransportation/Kyoto_City_Bus_GTFS.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/kyoto_municipal_transportation_kyoto_city_bus_gtfs"
+ },
+ {
+  "id": "odptb__kyoto-bus",
+  "org": "京都バス株式会社",
+  "name": "京都バス",
+  "pref": 26,
+  "path": "https://api.odpt.org/api/v4/files/odpt/KyotoBus/AllLines.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/kyoto_bus_all_lines"
+ },
+ {
+  "id": "odptb__keio-bus",
+  "org": "京王電鉄バス株式会社",
+  "name": "京王バス",
+  "pref": 13,
+  "path": "https://api.odpt.org/api/v4/files/odpt/KeioBus/AllLines.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/keio_bus_all_lines"
+ },
+ {
+  "id": "odptb__akiha-bus",
+  "org": "秋葉バスサービス株式会社",
+  "name": "秋葉バス",
+  "pref": 22,
+  "path": "https://api.odpt.org/api/v4/files/odpt/AkihaBusService/AllLines.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/akiha_bus_service_all_lines"
+ },
+ {
+  "id": "odptb__iyotetsu-bus",
+  "org": "伊予鉄バス株式会社",
+  "name": "伊予鉄バス",
+  "pref": 38,
+  "path": "https://api.odpt.org/api/v4/files/odpt/IyotetsuBus/AllLines.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/iyotetsu_bus_all_lines"
+ },
+ {
+  "id": "odptb__kanto-bus",
+  "org": "関東バス株式会社",
+  "name": "関東バス株式会社",
+  "pref": 13,
+  "path": "https://api.odpt.org/api/v4/files/odpt/KantoBus/AllLines.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/kanto_bus_all_lines"
+ },
+ {
+  "id": "odptb__asahi-bus",
+  "org": "朝日自動車株式会社",
+  "name": "朝日自動車株式会社",
+  "pref": 11,
+  "path": "https://api.odpt.org/api/v4/files/odpt/AsahiBus/20261001.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/asahi_bus_20261001"
+ },
+ {
+  "id": "odptb__kawasaki-city-bus",
+  "org": "川崎市交通局",
+  "name": "川崎市バス",
+  "pref": 14,
+  "path": "https://api.odpt.org/api/v4/files/odpt/TransportationBureau_CityOfKawasaki/AllLines.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/transportation_bureau_city_of_kawasaki_all_lines"
+ },
+ {
+  "id": "odptb__matsue-city-bus",
+  "org": "松江市交通局",
+  "name": "松江市交通局",
+  "pref": 32,
+  "path": "https://api.odpt.org/api/v4/files/odpt/MatsueCityTrafficOffice/AllLines.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/matsue_city_traffic_office_all_lines"
+ },
+ {
+  "id": "odptb__funaki-bus",
+  "org": "船木鉄道株式会社",
+  "name": "船木鉄道株式会社",
+  "pref": 35,
+  "path": "https://api.odpt.org/api/v4/files/odpt/SentetsuBus/AllLines.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/sentetsu_bus_all_lines"
+ },
+ {
+  "id": "odptb__rinko-bus",
+  "org": "川崎鶴見臨港バス株式会社",
+  "name": "川崎鶴見臨港バス株式会社",
+  "pref": 14,
+  "path": "https://api.odpt.org/api/v4/files/odpt/KawasakiTsurumiRinkoBus/allrinko.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/kawasaki_tsurumi_rinko_bus_allrinko"
+ },
+ {
+  "id": "odptb__akita-city-bus",
+  "org": "秋田市",
+  "name": "秋田市　マイタウン・バス、中心市街地循環バスぐるる",
+  "pref": 5,
+  "path": "https://api.odpt.org/api/v4/files/odpt/AkitaCity/AkitaCityBus.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/akita_city_akita_city_bus"
+ },
+ {
+  "id": "odptb__yokohama-city-bus",
+  "org": "横浜市交通局",
+  "name": "横浜市営バス",
+  "pref": 14,
+  "path": "https://api.odpt.org/api/v4/files/odpt/YokohamaMunicipal/Bus.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/yokohama_municipal_bus"
+ },
+ {
+  "id": "odptb__juo-bus",
+  "org": "十王自動車株式会社",
+  "name": "十王自動車",
+  "pref": 10,
+  "path": "https://api.odpt.org/api/v4/files/odpt/JuoBus/Isesaki_Honjo_Line.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/juo_bus_isesaki_honjo_line"
+ },
+ {
+  "id": "odptb__meguro-community",
+  "org": "東急バス株式会社",
+  "name": "目黒区コミュニティバス",
+  "pref": 13,
+  "path": "https://api.odpt.org/api/v4/files/odpt/TokyuBus/tokyubus_community_MeguroCity.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/tokyu_bus_tokyubus_community_meguro_city"
+ },
+ {
+  "id": "odptb__ota-community",
+  "org": "東急バス株式会社",
+  "name": "大田区コミュニティバス",
+  "pref": 13,
+  "path": "https://api.odpt.org/api/v4/files/odpt/TokyuBus/tokyubus_community_OtaCity.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/tokyu_bus_tokyubus_community_ota_city"
+ },
+ {
+  "id": "odptb__shinagawa-community",
+  "org": "東急バス株式会社",
+  "name": "品川区コミュニティバス",
+  "pref": 13,
+  "path": "https://api.odpt.org/api/v4/files/odpt/TokyuBus/tokyubus_community_ShinagawaCity.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/tokyu_bus_tokyubus_community_shinagawa_city"
+ },
+ {
+  "id": "odptb__odakyu-bus",
+  "org": "小田急バス",
+  "name": "小田急バス",
+  "pref": 13,
+  "path": "https://api.odpt.org/api/v4/files/odpt/OdakyuBus/AIILines.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/odakyu_bus_aii_lines"
+ },
+ {
+  "id": "odptb__oshima-bus",
+  "org": "大島旅客自動車株式会社",
+  "name": "大島バス",
+  "pref": 13,
+  "path": "https://api.odpt.org/api/v4/files/odpt/OshimaBus/AllLines.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/oshima_bus_all_lines"
+ },
+ {
+  "id": "odptb__chuo-edobus",
+  "org": "中央区役所",
+  "name": "コミュニティバス（江戸バス）",
+  "pref": 13,
+  "path": "https://api.odpt.org/api/v4/files/odpt/TokyoChuoCity/Alldata.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/tokyo_chuo_city_alldata"
+ },
+ {
+  "id": "odptb__koganei-cocobus-nogawa",
+  "org": "つくば観光交通株式会社",
+  "name": "小金井市CoCoバス（野川・七軒家循環）",
+  "pref": 13,
+  "path": "https://api.odpt.org/api/v4/files/odpt/TsukubaKankouKotsu/CoCoBusNogawa.zip?date=current",
+  "page": "https://ckan.odpt.org/dataset/tsukuba_kankou_kotsu_co_co_bus_nogawa"
+ },
+ {
+  "id": "odptb__seibu-bus",
+  "org": "西武バス",
+  "name": "西武バス バス関連情報",
+  "pref": 13,
+  "path": "https://api.odpt.org/api/v4/files/SeibuBus/data/SeibuBus-GTFS.zip",
+  "page": "https://ckan.odpt.org/dataset/seibu_bus__b-bus_gtfs"
+ }
+]

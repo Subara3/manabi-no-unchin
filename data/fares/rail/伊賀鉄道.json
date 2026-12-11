@@ -1,0 +1,144 @@
+{
+ "operator": "伊賀鉄道",
+ "checked": "2026-12-08",
+ "sources": [
+  {
+   "url": "https://www.igatetsu.co.jp/?page_id=15",
+   "title": "運賃表（運賃・定期運賃PDFへのリンク）",
+   "sha256": "a50b300a0b7178fc55fed42212cf101f350ccc517c9afb3f67e3132b97059326",
+   "fetched": "2026-12-08"
+  },
+  {
+   "url": "https://www.igatetsu.co.jp/datawp/unchin/pdf/20250201_unchin.pdf",
+   "title": "運賃表（2025年2月1日改定、駅間表とキロ数別の運賃）",
+   "sha256": "96c319abbbb53aeeb19d3dae2c2f0cfc7c73b81a9f716f8a17d9667e33a01559",
+   "fetched": "2026-12-08"
+  },
+  {
+   "url": "https://www.igatetsu.co.jp/datawp/unchin/pdf/20250201_teiki01.pdf",
+   "title": "1か月定期運賃表（通学・通勤、駅間表）",
+   "sha256": "74408c980240c1a6f66fdc1472b0ccfbcb0728ad59cf3f8bbbb505d5938ee343",
+   "fetched": "2026-12-08"
+  },
+  {
+   "url": "https://www.igatetsu.co.jp/datawp/unchin/pdf/20250201_teiki03.pdf",
+   "title": "3か月定期運賃表（通学・通勤、駅間表）",
+   "sha256": "55f162b227fb59ecd0e156c3df712f72c77280bc11ad80470f120857cce57088",
+   "fetched": "2026-12-08"
+  },
+  {
+   "url": "https://www.igatetsu.co.jp/datawp/unchin/pdf/20250201_teiki06.pdf",
+   "title": "6か月定期運賃表（通学・通勤、駅間表）",
+   "sha256": "a83136af064f100e256e6359a16528ab509220dd40dc112bda37da4b60026bf9",
+   "fetched": "2026-12-08"
+  },
+  {
+   "url": "https://www.igatetsu.co.jp/datawp/unchin/pdf/20250201_teiki12.pdf",
+   "title": "通学12か月定期運賃表（駅間表）",
+   "sha256": "90513b6f61f577061cafb0d506d3e209b3e88ede1e131a79e66963df29864d6a",
+   "fetched": "2026-12-08"
+  },
+  {
+   "url": "https://www.igatetsu.co.jp/igatetsu/wp-content/uploads/2025/01/20250201goannai.pdf",
+   "title": "ご利用案内（乗車券・ICカード）",
+   "sha256": "473c479af1ac209f031a99083ab3edb21031aea78c0695aadd395e6e125df500",
+   "fetched": "2026-12-08"
+  }
+ ],
+ "basis": "km",
+ "lines": [
+  "伊賀線"
+ ],
+ "school_hs": {
+  "bands": [
+   [
+    3,
+    4030,
+    11490,
+    21770
+   ],
+   [
+    6,
+    5050,
+    14400,
+    27270
+   ],
+   [
+    10,
+    6050,
+    17250,
+    32670
+   ],
+   [
+    14,
+    7070,
+    20150,
+    38180
+   ],
+   [
+    null,
+    8080,
+    23030,
+    43640
+   ]
+  ],
+  "annual_bands": [
+   [
+    3,
+    40630
+   ],
+   [
+    6,
+    50910
+   ],
+   [
+    10,
+    60990
+   ],
+   [
+    14,
+    71270
+   ],
+   [
+    null,
+    81450
+   ]
+  ],
+  "note": "通学定期（大人）。公式の定期の表は駅間表だが、普通運賃はキロ数で決まり（1〜3キロ220円／4〜6キロ280円／7〜10キロ330円／11〜14キロ400円／15キロ以上450円）、全105組で普通運賃の額ごとに定期運賃が1つに決まる（食い違い0件）ので、キロ帯にした。中学・高校・大学の区別は見当たらず、通学定期は1種類。annual_bands は「通学12か月定期」の [キロまで, 12か月] で、6か月×2より安い。"
+ },
+ "school_univ": null,
+ "ticket": {
+  "bands": [
+   [
+    3,
+    220
+   ],
+   [
+    6,
+    280
+   ],
+   [
+    10,
+    330
+   ],
+   [
+    14,
+    400
+   ],
+   [
+    null,
+    450
+   ]
+  ],
+  "kind": "きっぷ",
+  "note": "普通運賃（大人、片道）。運賃表のキロ数別の表のとおり。ICOCAなど10種類の交通系ICカードが使えるが、IC用の別の運賃は見当たらない。"
+ },
+ "zones": null,
+ "extra": [],
+ "other_tables": [],
+ "unverified": [
+  "キロ数の端数の扱い（1キロ未満の切り上げなど）は運賃表に書かれていない。",
+  "IC運賃がきっぷと同じ額かどうかは、はっきり書かれたものを見つけていない。"
+ ],
+ "notes": "2025年2月1日改定の運賃。伊賀神戸で近鉄大阪線に接続（2023年5月16日から近鉄線の定期券は近鉄の駅で買う）。ここは伊賀鉄道の区間だけ。年額の推計では、通学12か月定期（annual_bands）があるので6か月×2より安くなる。"
+}

@@ -1,0 +1,18 @@
+{
+ "operator": "燕市（循環バス スワロー号・コミュニティバス）",
+ "feeds": [
+  "tsubamecity__tsubame_bus"
+ ],
+ "checked": "2026-12-11",
+ "flat": 100,
+ "sources": [
+  {
+   "url": "https://www.city.tsubame.niigata.jp/soshiki/toshi_seibi/3/6/720.html",
+   "title": "燕市循環バス「スワロー号」（1回100円、どこまで乗っても同じ）",
+   "sha256": "29593f893ec2244d4fe81e9d5fca3b52e2d05b7662bd8fe9dccdeb32da8cf372",
+   "fetched": "2026-12-11"
+  }
+ ],
+ "unverified": [],
+ "notes": "時刻表（GTFS）に運賃が入っていないので、公式の案内にある大人の均一運賃を全線に当てる"
+}

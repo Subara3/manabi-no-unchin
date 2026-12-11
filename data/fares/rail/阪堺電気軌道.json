@@ -1,0 +1,41 @@
+{
+ "operator": "阪堺電気軌道",
+ "checked": "2026-12-08",
+ "sources": [
+  {
+   "url": "https://www.hankai.co.jp/fare/ticket-pass/",
+   "title": "運賃のご案内（普通運賃 全区間240円、定期運賃（全線均一制））",
+   "sha256": "30f4ca61df54d06e3be2b9163057374d3d053d2fd0298e5bb882d44ced1b8e2f",
+   "fetched": "2026-12-08"
+  },
+  {
+   "url": "https://www.hankai.co.jp/faq/",
+   "title": "よくあるご質問（ICカード、PiTaPa学生登録）",
+   "sha256": "ff0dfa0dd45859c0c931b03d291eb11f7a34e06fb3608e455830f678425b8ff4",
+   "fetched": "2026-12-08"
+  }
+ ],
+ "basis": "flat",
+ "lines": ["*"],
+ "school_hs": {
+  "bands": [
+   [null, 5500, 15680, 29700]
+  ],
+  "note": "定期運賃（全線均一制）の通学・大人。km の欄 null は全区間同額の意味。通学定期は1種類で、高校生と大学生で額は同じ（区分は通勤／通学と大人／小児だけ）。"
+ },
+ "school_univ": null,
+ "ticket": {
+  "bands": [
+   [null, 240]
+  ],
+  "kind": "きっぷ",
+  "note": "普通運賃 全区間 大人240円（1回乗車。乗り換え指定駅（住吉・我孫子道）で1回まで乗り換え可）。交通系ICも使えるが、IC運賃の別設定の記載はない。"
+ },
+ "zones": null,
+ "extra": [],
+ "other_tables": [],
+ "unverified": [
+  "ICカード利用時の普通運賃が現金と同じ240円かの明記は見つからなかった（運賃のページは「全区間 1回乗車 240円」の1行のみ）。"
+ ],
+ "notes": "阪堺線・上町線とも全線均一。12か月定期はない。PiTaPa登録型割引（学生）もあるが、推計には定期運賃を使う。"
+}

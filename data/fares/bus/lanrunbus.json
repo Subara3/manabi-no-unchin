@@ -1,0 +1,20 @@
+{
+ "operator": "南あわじ市（らん・らんバス）",
+ "feeds": [
+  "minamiawajicity__lanrunbus"
+ ],
+ "checked": "2026-12-11",
+ "flat": 300,
+ "sources": [
+  {
+   "url": "https://www.city.minamiawaji.hyogo.jp/soshiki/koutsuu/ranranbus.html",
+   "title": "市コミュニティバス「らん・らんバス」運賃一覧表（2026年9月30日更新）",
+   "sha256": "295e67a1a424fb3fa4433baaf9c0b534bfcce738bae5804b93d84fa70537e3b3",
+   "fetched": "2026-12-11"
+  }
+ ],
+ "unverified": [
+  "1路線片道の基本料金（一般300円、学生200円）。乗り継ぎは路線ごとに払う"
+ ],
+ "notes": "時刻表（GTFS）に運賃が入っていないので、公式の案内にある大人の均一運賃を全線に当てる"
+}

@@ -1,0 +1,66 @@
+{
+  "operator": "名古屋臨海高速鉄道",
+  "checked": "2026-12-08",
+  "sources": [
+    {"url": "https://www.aonamiline.co.jp/ticket/pass", "title": "定期券（通勤・通学の2種類、1・3・6か月。定期運賃は各駅の運賃ページを見るよう案内）", "sha256": "321d911481661f96bd2321283b22c45cfcfc6e1682bc534223db9a7cad4d823c", "fetched": "2026-12-08"},
+    {"url": "https://www.aonamiline.co.jp/train/an01-nagoya/an01-fare", "title": "AN01 名古屋駅 運賃（距離・区数・普通運賃・通勤／通学（大学生・中高生・小学生）定期）", "sha256": "36e2423a068591b34d39ecc5f4ac364cff45d63fcb705ca1fa7157d2466ce92e", "fetched": "2026-12-08"},
+    {"url": "https://www.aonamiline.co.jp/train/an02-sasashima-raibu/an02-fare", "title": "AN02 ささしまライブ駅 運賃", "sha256": "f86910afe3d4fed82f1f8a4bbd8433b40393a9a6c9658fa9927a424871ed3a28", "fetched": "2026-12-08"},
+    {"url": "https://www.aonamiline.co.jp/train/an03-komoto/an03-fare", "title": "AN03 小本駅 運賃", "sha256": "2bdfc19708171d92ab6ec8fd3fa17844c6a4b93a0f0fe09ee7162073bd71a6cc", "fetched": "2026-12-08"},
+    {"url": "https://www.aonamiline.co.jp/train/an04-arako/an04-fare", "title": "AN04 荒子駅 運賃", "sha256": "a56bda39cd8a0f65b7b6d72f8a8e4ddeca65d3b84e0729a89dd7a641307d6498", "fetched": "2026-12-08"},
+    {"url": "https://www.aonamiline.co.jp/train/an05-minami-arako/an05-fare", "title": "AN05 南荒子駅 運賃", "sha256": "783aa5236f882cc67e9f54a6fa29377009ebace47f7e9e76994511d4b4636e55", "fetched": "2026-12-08"},
+    {"url": "https://www.aonamiline.co.jp/train/an06-nakajima/an06-fare", "title": "AN06 中島駅 運賃", "sha256": "8095ce9f9476d21696c901cec03b4b24ffbef65475d5aa8c36954c57f3ddd3ad", "fetched": "2026-12-08"},
+    {"url": "https://www.aonamiline.co.jp/train/an07-kohoku/an07-fare", "title": "AN07 港北駅 運賃", "sha256": "0a0b24cbf778f91ead06bb9d84859dcd720ebc578aad9fd6b43d610698d394ae", "fetched": "2026-12-08"},
+    {"url": "https://www.aonamiline.co.jp/train/an08-arakogawa-koen/an08-fare", "title": "AN08 荒子川公園駅 運賃", "sha256": "c1f56d5e07c89ab9507eabb25ba6cedd1586011d0c4c79ad2be69f0cde51df7d", "fetched": "2026-12-08"},
+    {"url": "https://www.aonamiline.co.jp/train/an09-inaei/an09-fare", "title": "AN09 稲永駅 運賃", "sha256": "892fbf569960cc8374d5afe58c9195135671fbcc5d9e3e4a31c9d960da434b71", "fetched": "2026-12-08"},
+    {"url": "https://www.aonamiline.co.jp/train/an10-noseki/an10-fare", "title": "AN10 野跡駅 運賃", "sha256": "9c0eda211d45e13bc92946b000551661491d0004cc1c319224712553caa34a93", "fetched": "2026-12-08"},
+    {"url": "https://www.aonamiline.co.jp/train/an11-kinjo-futo/an11-fare", "title": "AN11 金城ふ頭駅 運賃", "sha256": "3ff18d88023826ae2a01601a97c1ccf7dfdf6eb87ef345b0ce253018b5e1671c", "fetched": "2026-12-08"}
+  ],
+  "basis": "km",
+  "lines": ["西名古屋港線"],
+  "school_hs": {
+    "bands": [
+      [3, 4440, 12660, 23980],
+      [7, 4830, 13770, 26090],
+      [11, 5140, 14650, 27760],
+      [13, 5370, 15310, 29000],
+      [15, 5530, 15770, 29870],
+      [null, 6050, 17250, 32670]
+    ],
+    "note": "「通学定期運賃（中高生）」。公式の運賃は区数制（1〜6区）だが、各駅ページに駅間の距離（km）と区数が並んで載っているので、全110行（55組×両方向）で距離（1km未満切り上げ）と区数を突き合わせた。食い違い0件：1区=3km以下(0.7〜3.0)、2区=3.1〜7.0、3区=7.1〜10.9、4区=11.3〜12.1、5区=14.4、6区=15.2。13〜14kmの組はなく、そこは4区の帯に含めた。"
+  },
+  "school_univ": {
+    "bands": [
+      [3, 5030, 14340, 27170],
+      [7, 5500, 15680, 29700],
+      [11, 5880, 16760, 31760],
+      [13, 6200, 17670, 33480],
+      [15, 6440, 18360, 34780],
+      [null, 7030, 20040, 37970]
+    ],
+    "note": "参考：「通学定期運賃（大学生）」。高校生には使わない。"
+  },
+  "ticket": {
+    "bands": [
+      [3, 210],
+      [7, 240],
+      [11, 270],
+      [13, 310],
+      [15, 340],
+      [null, 360]
+    ],
+    "kind": "きっぷ",
+    "note": "普通運賃（おとな、片道）。1区210・2区240・3区270・4区310・5区340・6区360円。manacaなど交通系IC可。"
+  },
+  "zones": {
+    "kind": "区数",
+    "note": "公式は区数制。区の境目の決め方（どの駅間で区が変わるか）の規定は見ていない。上の km 帯は駅間の距離と区数の対応から作ったもの。",
+    "table": [[1, 210], [2, 240], [3, 270], [4, 310], [5, 340], [6, 360]]
+  },
+  "extra": [],
+  "other_tables": [],
+  "unverified": [
+    "区の境目の規定（旅客営業規則など）は確認していない。13〜14kmの組は路線上になく、帯の境目はそこでは確かめられない。",
+    "ICカード利用時の普通運賃がきっぷと同額か（IC運賃の別設定がないか）は確認していない。"
+  ],
+  "notes": "名古屋〜金城ふ頭 15.2km の1路線（あおなみ線）。通学定期は大学生と中高生で額が違い、中高生のほうが安い（例：1区の1か月 大学生5,030円・中高生4,440円）。school_hs は中高生、school_univ は参考の大学生。地下鉄・市バスとの割引連絡定期は別の表（teiki_renraku_subway.pdf など）。"
+}

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>まなびの運賃 ― 住む場所で、通学費はこんなに違う</title>
+<meta name="description" content="全国の15〜19歳から、住んでいる人数に応じて1人を選び、その人が公共交通で高校に通うと1年でいくらかかるかを、時刻表と運賃のデータで推計します。">
+<meta property="og:title" content="まなびの運賃 ― 住む場所で、通学費はこんなに違う">
+<meta property="og:description" content="全国の15〜19歳から1人を選んで、その人の1年の通学費を推計します。">
+<meta property="og:image" content="https://manabi-no-unchin.subara3.workers.dev/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://manabi-no-unchin.subara3.workers.dev/">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="sim.css">
+</head>
+<body>
+<section id="landing" class="landing" hidden>
+  <div class="landing-inner">
+    <p class="brand">まなびの運賃</p>
+    <p class="landing-title">住む場所で、<br>通学費は<br>こんなに違う。</p>
+    <p class="landing-lead">全国の15〜19歳から1人を選び、近くの公立高校へ公共交通で通う場合の1年間の運賃を、時刻表と運賃のデータから推計します。</p>
+    <div id="hardBox" class="hard" hidden>
+      <div id="hardText" class="hard-text"></div>
+    </div>
+    <div class="landing-actions">
+      <button id="start" class="btn main big">はじめる</button>
+      <a class="btn big" href="about.html">説明を読む</a>
+    </div>
+  </div>
+  <div class="traffic" aria-hidden="true"><div class="line"><i></i><i></i><i></i><i></i><i></i><i></i></div><svg class="bus" viewBox="0 0 48 24"><rect x="1" y="2" width="45" height="16" rx="3" fill="#1e5aa8"/><rect x="5" y="5" width="7" height="6" rx="1" fill="#fff"/><rect x="14" y="5" width="7" height="6" rx="1" fill="#fff"/><rect x="23" y="5" width="7" height="6" rx="1" fill="#fff"/><rect x="32" y="5" width="6" height="6" rx="1" fill="#fff"/><rect x="40" y="5" width="4" height="10" rx="1" fill="#cfe0f5"/><circle cx="11" cy="19" r="3.2" fill="#2b2b2b"/><circle cx="36" cy="19" r="3.2" fill="#2b2b2b"/></svg></div>
+</section>
+<header class="top">
+  <p class="brand">まなびの運賃</p>
+  <h1>住む場所で、<br>通学費は<br>こんなに違う。</h1>
+  <p class="lead">全国の15〜19歳のうち、<span id="popWho">公共交通で高校に通う計算になる</span> <b id="popAll">約173万人</b> の中から、住んでいる人数に応じて1人を選びます。
+    その人が近くの公立高校に公共交通で通うと、1年の運賃はいくらになるでしょうか。</p>
+<p class="nav"><a href="map.html">地図で全国を見る</a>・<a href="about.html">このサイトについて</a>・<a href="credits.html">出典とライセンス</a>・<a href="contact.html">問い合わせ</a></p>
+  <div class="traffic" aria-hidden="true"><div class="line"><i></i><i></i><i></i><i></i><i></i><i></i></div><svg class="bus" viewBox="0 0 48 24"><rect x="1" y="2" width="45" height="16" rx="3" fill="#1e5aa8"/><rect x="5" y="5" width="7" height="6" rx="1" fill="#fff"/><rect x="14" y="5" width="7" height="6" rx="1" fill="#fff"/><rect x="23" y="5" width="7" height="6" rx="1" fill="#fff"/><rect x="32" y="5" width="6" height="6" rx="1" fill="#fff"/><rect x="40" y="5" width="4" height="10" rx="1" fill="#cfe0f5"/><circle cx="11" cy="19" r="3.2" fill="#2b2b2b"/><circle cx="36" cy="19" r="3.2" fill="#2b2b2b"/></svg></div>
+</header>
+
+<main>
+  <section id="result" class="result">
+    <div class="card-col">
+      <div id="ticket" class="ticket empty">
+        <p class="empty-msg">日本のどこかに住む15〜19歳を1人選んでいます…</p>
+      </div>
+      <div class="again">
+        <button id="drawAgain" class="btn main">もう1人試す</button>
+        <button id="share" class="btn" disabled>この例のリンクをコピー</button>
+      </div>
+    </div>
+    <div class="side">
+      <div id="miniMap" class="mini-map"></div>
+      <div id="detail" class="detail"></div>
+    </div>
+  </section>
+
+  <details id="more" class="more">
+  <summary>場所や地域を選んで試す</summary>
+  <label class="opt"><input type="checkbox" id="everyone"> 歩いて通える人や、運賃のデータがない人も含めて選ぶ</label>
+  <p class="hint">ふだんは、バスか鉄道で通う計算になり、運賃を出せる人の中から選びます。含めると、通学費を判定できる15〜19歳全体（約450万人）から選びます。</p>
+  <form id="addrForm" class="addr">
+    <label for="placePref">任意の場所で試す</label>
+    <select id="placePref" aria-label="都道府県"><option value="">都道府県</option></select>
+    <select id="placeCity" aria-label="市区町村" disabled><option value="">市区町村</option></select>
+    <input id="town" type="search" list="townList" placeholder="町名（入れると候補が出ます）" autocomplete="off" aria-label="町名" disabled>
+    <datalist id="townList"></datalist>
+    <button type="submit" class="btn" disabled>この場所で試す</button>
+  </form>
+  <p class="hint" id="addrHint">都道府県と市区町村を選び、町名を選ぶと、その場所に住む15〜19歳として計算します。町名を選ばなければ、市区町村の役所のあたりで計算します。町名の一覧は国土交通省の大字・町丁目レベル位置参照情報です。一覧にない町名を入れたときだけ、国土地理院の住所検索に送ります（このサイトには残りません）。</p>
+  <form id="worstForm" class="addr worst">
+    <label for="worstPref">地域でいちばん交通費がかかる可能性のある人</label>
+    <select id="worstPref"><option value="">全国</option></select>
+    <select id="worstCity" disabled><option value="">都道府県全体</option></select>
+    <button type="submit" class="btn">この例を見る</button>
+  </form>
+  <p class="hint" id="worstHint">補助を引いたあとの1年間の負担が、その地域でいちばん重い場所に住む人を表示します。選ぶのは、運賃を会社の公式の通学定期の表から出せて、いちばん近い高校に乗り換えなしのバスか鉄道で通う計算になる人だけです。</p>
+  </details>
+
+  <section id="tally" class="tally" hidden>
+    <h2>これまでに試した人 <span id="tallyN"></span></h2>
+    <p id="tallySum" class="tally-sum"></p>
+    <p id="tallyWorst" class="tally-worst" hidden></p>
+    <div class="tally-grid">
+      <div>
+        <div id="dots" class="dots"></div>
+        <div id="tallyBars"></div>
+      </div>
+      <div id="tallyMap" class="tally-map" aria-label="試した人が住んでいる場所"></div>
+    </div>
+    <p class="hint">色は1年の通学費（補助を引く前）を表しています。点を押すと、その人のカードをもう一度表示します。</p>
+  </section>
+
+  <section class="notes">
+    <h2>この画面について</h2>
+    <ul>
+      <li>このサイトの数字は、公開されている時刻表・運賃・人口などのデータから推計した目安です。データの誤りや古さ、推計の方法のため、実際の運賃や通学の状況と違う、不正確な情報を出すことがあります。通学先や定期券を決めるときは、学校・バス会社・鉄道会社・自治体の案内で確かめてください。このサイトの情報を使ったことで生じた損害について、作成者は責任を負いません。</li>
+      <li>特定の個人のデータを出しているわけではありません。国の推計人口（500m四方ごとの15〜19歳、2025年）をもとに人数に応じて区画を選び、その区画に住む15〜19歳を「近くの公立高校に通う高校生」とみなして推計しています。</li>
+      <li>通う高校は、直線距離で近い公立高校3校と、家の近くの駅から鉄道で行ける高校（近い順に5校まで）の中から、いちばん安く通える学校を選びます。男子校・女子校が候補にある区画は、男子と女子に分けて学校を選択しています。</li>
+      <li>バスは時刻表をもとに、朝に間に合い、放課後に帰れる便を調べています。鉄道は時刻表がないため、運賃表と線路の長さだけで計算しています。</li>
+      <li>バスの時刻表がオープンデータになっていない場所に住む人と、データ上で停留所や便が見つからない人（あわせて<span id="unknownN">約63万人</span>）は、通学費を判定できないため対象から外しています。町民バスやデマンド交通など、データにない交通手段で通っていることもあり、高い通学費が隠れているかもしれません。</li>
+      <li>バスの時刻表の一部は、公共交通オープンデータセンターが提供するデータです。事業者が提供したデータを元にしていますが、正確・完全とは限りません。表示の内容について、バス会社・鉄道会社に直接問い合わせないでください。このWebアプリケーションの問い合わせは<a href="contact.html">問い合わせのフォーム</a>へお願いします。</li>
+      <li>くわしい条件と出典は、<a href="map.html">地図の画面</a>の「推計の条件」と<a href="credits.html">出典とライセンス</a>にあります。住所の町名は、国土地理院の逆ジオコーディングで調べています。</li>
+    </ul>
+  </section>
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="sim.js"></script>
+</body>
+</html>

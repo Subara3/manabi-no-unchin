@@ -1,0 +1,26 @@
+{
+ "operator": "川崎市交通局（川崎市バス）",
+ "feeds": [
+  "odptb__kawasaki-city-bus__1",
+  "odptb__kawasaki-city-bus__2",
+  "odptb__kawasaki-city-bus__3",
+  "odptb__kawasaki-city-bus__4",
+  "odptb__kawasaki-city-bus__5"
+ ],
+ "checked": "2026-12-11",
+ "flat": 220,
+ "sources": [
+  {
+   "url": "https://www.city.kawasaki.jp/170/cmsfiles/contents/0000158/158401/kawasakiseikatuguideR8.1.1Ver.pdf",
+   "title": "かわさき生活ガイド2026（市バス：市内均一料金、大人220円）",
+   "sha256": "a75dc08b569ddb77091d4b77faec1e57d0ff64edfa1d8dbbb5bcb941c4ac86a7",
+   "fetched": "2026-12-11"
+  }
+ ],
+ "unverified": [
+  "川崎病院線は大人100円（均一の例外）だが路線ごとの区別はしていない",
+  "大人240円への改定案がある（2026年9月議会に提出予定とされ、施行は確かめていない）",
+  "市外へ出る区間の運賃は確かめていない"
+ ],
+ "notes": "時刻表（GTFS）に運賃が入っていないので、公式の案内にある大人の均一運賃を全線に当てる"
+}

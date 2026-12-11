@@ -1,0 +1,39 @@
+{
+  "operator": "鹿児島市",
+  "checked": "2026-12-08",
+  "sources": [
+    {
+      "url": "https://www.kotsu-city-kagoshima.jp/wp/wp-content/uploads/2026/04/42bafc52b0266cde390aab50c47fe951.pdf",
+      "title": "鹿児島市交通局定期券料金表（令和8年8月1日～）",
+      "sha256": "957b0e5ee7c32ee1b74cdfce5a913bdc444499919765b6a3e9ac046cadaea5a7",
+      "fetched": "2026-12-08"
+    },
+    {
+      "url": "https://www.kotsu-city-kagoshima.jp/ticket-summary/coupon/",
+      "title": "定期券（通学定期券の対象：小学校・中学校・高等学校・大学等）",
+      "sha256": "19008fad7b21f4b715a25128f017a648e1aa2b6da3bd67f59846ea2c11d512d2",
+      "fetched": "2026-12-08"
+    }
+  ],
+  "basis": "flat",
+  "lines": ["*"],
+  "school_hs": {
+    "bands": [
+      [null, 6000, 17100, null]
+    ],
+    "note": "市電・通学定期券（往復）。全線均一。1か月と3か月のみで6か月定期はない（端数定期あり）。キロ欄の null は全線均一の意味。"
+  },
+  "school_univ": null,
+  "ticket": {
+    "bands": [
+      [null, 200]
+    ],
+    "kind": "きっぷ",
+    "note": "市電の普通旅客運賃（大人・全線均一）200円。定期券料金表の「運賃」欄による。"
+  },
+  "zones": null,
+  "extra": [],
+  "other_tables": [],
+  "unverified": [],
+  "notes": "市電（第一期線・第二期線・谷山線・唐湊線）全線均一。通学定期券は小学校〜大学まで同じ1区分（小学生は小児通学定期 3,000円／8,550円）で、高校生と大学生は同額。6か月定期がないので、年額は3か月×4（68,400円）で推計する。片道定期（1か月3,000円）もある。市バスの通学定期（6,900円／19,670円）は市電の全線でも使える。令和8年8月1日改定後の額（改定前は令和5年10月1日～令和8年7月31日の表）。"
+}

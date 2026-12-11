@@ -1,0 +1,39 @@
+{
+  "operator": "熊本市",
+  "checked": "2026-12-08",
+  "sources": [
+    {
+      "url": "https://www.kotsu-kumamoto.jp/kihon/pub/detail.aspx?c_id=65&id=1421&pg=1",
+      "title": "IC定期券について（市電定期券料金表・通学定期券の対象）",
+      "sha256": "fca626a2c2ab432ed3cbc235c8d10aff9f2e84df1f964a09dc7e5ab3600bf92a",
+      "fetched": "2026-12-08"
+    },
+    {
+      "url": "https://www.kotsu-kumamoto.jp/one_html3/pub/Default.aspx?c_id=63",
+      "title": "乗車運賃（市電 大人200円均一）",
+      "sha256": "7c63a0169a8b921924026f5f951f6d7b2afd1f67e813877a14f7b63170bba910",
+      "fetched": "2026-12-08"
+    }
+  ],
+  "basis": "flat",
+  "lines": ["*"],
+  "school_hs": {
+    "bands": [
+      [null, 6000, 17100, null]
+    ],
+    "note": "市電の大人通学定期券（全線）。全線均一で、1か月と3か月だけ（6か月定期はない。学期ごとの端数通学定期券あり）。キロ欄の null は全線均一の意味。モバイル定期券・でんでんnimoca定期券も同額。"
+  },
+  "school_univ": null,
+  "ticket": {
+    "bands": [
+      [null, 200]
+    ],
+    "kind": "きっぷ",
+    "note": "市電の普通運賃（大人＝中学生以上）200円均一。nimoca等での市電どうしの乗り継ぎは20円引き。"
+  },
+  "zones": null,
+  "extra": [],
+  "other_tables": [],
+  "unverified": [],
+  "notes": "熊本市電（幹線・水前寺線・健軍線・上熊本線・田崎線）全線均一。通学定期券は保育園〜高校・高専・大学・専門学校等が対象の1区分（大人通学定期券。小学生以下は小児通学定期券 3,000円／8,550円）で、高校生と大学生は同額。6か月定期がないので、年額は3か月×4（68,400円）で推計する。令和7年（2025年）6月1日からの運賃（それまでの普通運賃は180円）。"
+}

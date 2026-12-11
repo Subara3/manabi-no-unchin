@@ -1,0 +1,18 @@
+{
+ "operator": "塩尻市（地域振興バス すてっぷくん）",
+ "feeds": [
+  "shiojiricity__suteppukunn"
+ ],
+ "checked": "2026-12-11",
+ "flat": 100,
+ "sources": [
+  {
+   "url": "https://www.city.shiojiri.lg.jp/soshiki/8/61284.html",
+   "title": "広報塩尻 令和8年3月号（すてっぷくん 運賃1回100円）",
+   "sha256": "5d700a9f1e9ea9f2eb12433aada0dd4c0a6f29f43c5b09869ddb4a7f70937c74",
+   "fetched": "2026-12-11"
+  }
+ ],
+ "unverified": [],
+ "notes": "時刻表（GTFS）に運賃が入っていないので、公式の案内にある大人の均一運賃を全線に当てる"
+}

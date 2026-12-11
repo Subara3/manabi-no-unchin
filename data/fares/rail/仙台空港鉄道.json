@@ -1,0 +1,49 @@
+{
+  "operator": "仙台空港鉄道",
+  "checked": "2026-12-08",
+  "sources": [
+    {"url": "https://www.senat.co.jp/fare/", "title": "運賃情報（各駅の運賃、Suicaエリア定期運賃表PDFへのリンク）", "sha256": "40e6139b5707dc75a8e2719add8169061fcb60364c67a415e07e02366e880d97", "fetched": "2026-12-08"},
+    {"url": "https://www.senat.co.jp/fare/natori/", "title": "名取駅運賃（きっぷ・IC、令和8年3月14日改正）", "sha256": "df49f18e76f5edf686325b30079b3e2183393546f8e842b5ee313f552af3eab8", "fetched": "2026-12-08"},
+    {"url": "https://www.senat.co.jp/fare/moriseki/", "title": "杜せきのした駅運賃", "sha256": "56391caa9066c582500550d509547aff31b26b2c82fd18d772d6bfabfb18cf09", "fetched": "2026-12-08"},
+    {"url": "https://www.senat.co.jp/fare/mitazono/", "title": "美田園駅運賃", "sha256": "fbe016c7a02ffcb66240812671153d9eba5a3b93892bf6ec33b6e3f2f8dff2f5", "fetched": "2026-12-08"},
+    {"url": "https://www.senat.co.jp/fare/sendaiair/", "title": "仙台空港駅運賃", "sha256": "4a98b6aaed2259a365de3f2e446118790ddc87ad4f59b415ba397e8c1ecf5e41", "fetched": "2026-12-08"},
+    {"url": "https://www.senat.co.jp/wp-content/themes/mythemes/img/pdf/fare/school-teiki_mitazono.pdf", "title": "美田園駅 Suicaエリア定期運賃表（通学：大学生・高校生、2026年3月14日改定）", "sha256": "a4faf2f4c96b1cfefcfb40669aeb1c66d26bc8424b8ddf394657a7845cad1a2a", "fetched": "2026-12-08"},
+    {"url": "https://www.senat.co.jp/wp-content/themes/mythemes/img/pdf/fare/school-teiki_moriseki.pdf", "title": "杜せきのした駅 Suicaエリア定期運賃表（通学）", "sha256": "a8f544586008a4dfdc384139f5a5b48db9b9bcd0d6c35d57d0672e22157c49e9", "fetched": "2026-12-08"},
+    {"url": "https://www.senat.co.jp/wp-content/themes/mythemes/img/pdf/fare/school-teiki_sendaiair.pdf", "title": "仙台空港駅 Suicaエリア定期運賃表（通学）", "sha256": "1838a4a61c6ec1ad184bf3ebae9d9c183cf4852f8b8475be7d67920905a36fd6", "fetched": "2026-12-08"}
+  ],
+  "basis": "pairs",
+  "lines": ["仙台空港線"],
+  "school_hs": {
+    "bands": null,
+    "by_fare": [
+      [180, 3680, 10490, 19870],
+      [220, 4550, 12970, 24570],
+      [310, 6490, 18500, 35050],
+      [420, 8660, 24680, 46760]
+    ],
+    "note": "自社線内（名取〜仙台空港）の通学定期（高校生）[普通運賃（きっぷ）, 1ヶ月, 3ヶ月, 6ヶ月]。公式の表は駅ごと（美田園・杜せきのした・仙台空港発）で、自社線内の6組を普通運賃と突き合わせ、普通運賃ごとに1通りに決まることを確かめた（名取〜杜せきのした・杜せきのした〜美田園 180円、名取〜美田園・美田園〜仙台空港 220円、杜せきのした〜仙台空港 310円、名取〜仙台空港 420円）。自社線内では大学生と高校生の額が同じ。"
+  },
+  "school_univ": null,
+  "ticket": {
+    "bands": null,
+    "kind": "きっぷ",
+    "stations": ["名取", "杜せきのした", "美田園", "仙台空港"],
+    "pairs": [
+      ["名取", "杜せきのした", 180],
+      ["名取", "美田園", 220],
+      ["名取", "仙台空港", 420],
+      ["杜せきのした", "美田園", 180],
+      ["杜せきのした", "仙台空港", 310],
+      ["美田園", "仙台空港", 220]
+    ],
+    "note": "きっぷの普通運賃（大人、令和8年3月14日改正）。IC運賃は別で、1円単位（名取〜杜せきのした178円、名取〜仙台空港419円、杜せきのした〜仙台空港314円など）。"
+  },
+  "zones": null,
+  "extra": [],
+  "other_tables": [],
+  "unverified": [
+    "自社線内の駅間の営業キロ表・「何kmまで何円」の規則は見ていないので、km 帯にしていない（駅の組は6組だけ）。",
+    "名取駅発の通学定期の表（PDF）は公式サイトになく、名取〜各駅の額は美田園・杜せきのした・仙台空港発の表から取った。"
+  ],
+  "notes": "仙台空港線（名取〜仙台空港）。JR東北本線（仙台〜名取）と直通する。JR線にまたがる通学定期は、大学生と高校生で額が違い、高校生のほうが安い（例：美田園〜仙台 1ヶ月 大学生10,260円・高校生9,680円）。自社線内だけなら同額。JRにまたがる区間は通算の公式の表（各駅の school-teiki PDF）を見ること。"
+}

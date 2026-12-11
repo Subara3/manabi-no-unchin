@@ -1,0 +1,41 @@
+{
+ "operator": "四国ケーブル",
+ "checked": "2026-12-08",
+ "sources": [
+  {
+   "url": "https://www.shikoku-cable.co.jp/yakuri/price/",
+   "title": "八栗ケーブル 料金案内（普通運賃・団体割引運賃）",
+   "sha256": "fe76788ef7e6243bbd90259d69d73d3cb0430b46ab83a1b680decce0815d4921",
+   "fetched": "2026-12-08"
+  }
+ ],
+ "basis": "pairs",
+ "lines": [
+  "八栗ケーブル"
+ ],
+ "school_hs": null,
+ "school_univ": null,
+ "ticket": {
+  "bands": null,
+  "kind": "きっぷ",
+  "stations": [
+   "八栗登山口",
+   "八栗山上"
+  ],
+  "pairs": [
+   [
+    "八栗登山口",
+    "八栗山上",
+    600
+   ]
+  ],
+  "note": "普通運賃（大人＝中学生以上）。上り（八栗登山口→八栗山上）600円、下り500円、往復1,000円。pairs の額は上り。小学生は上り300円・下り250円・往復500円。"
+ },
+ "zones": null,
+ "extra": [],
+ "other_tables": [],
+ "unverified": [
+  "定期券（通学定期を含む）の設定は料金案内ページに記載がなく、確認できなかった（「定期」の語なし）。そのため school_hs は null。"
+ ],
+ "notes": "観光用のケーブルカー（1区間）。上りと下りで運賃が違う。高校生は大人運賃（中学生以上）。通学定期がないので、通学の年額推計には使えない。"
+}
