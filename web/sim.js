@@ -682,7 +682,8 @@ function renderTally() {
 
 // 補助で通学費を軽くしている地域の枠（tools/worst.py の good。運賃と補助を公式の資料で確かめた市区町村だけ）
 function renderGood() {
-  const list = (worst && worst.good || []).map(([code, big, unit, label, say, src, links, cmp]) => ({ city: index.cities.find(c => c.code === code), big, unit, label, say, links, cmp })).filter(g => g.city);
+  const list = (worst && worst.good || []).map(([code, big, unit, label, say, src, links, cmp]) => ({ city: index.cities.find(c => c.code === code), big, unit, label, say, links, cmp })).filter(g => g.city)
+    .sort((x, y) => (y.cmp ? y.cmp[0] : 0) - (x.cmp ? x.cmp[0] : 0));  // 補助がないときの額が大きい順。額の比べのない地域は後ろ
   if (!list.length) return;
   const man = (v) => `${(v / 10000).toFixed(1)}万円`;
   const used = (index.supports || []).length;
@@ -692,7 +693,7 @@ function renderGood() {
     <p class="g-num"><small>${esc(g.label)}</small><b>${esc(g.big)}</b><i>${esc(g.unit)}</i></p>
     <p class="g-say">${esc(g.say)}</p>`
     + (g.cmp ? `<p class="g-cmp"><span><em>補助がないと</em><s style="--w:100%"></s><b>年${man(g.cmp[0])}</b></span><span><em>補助を引くと</em><s class="after" style="--w:${Math.max(2, g.cmp[1] / g.cmp[0] * 100).toFixed(1)}%"></s><b>年${man(g.cmp[1])}</b></span></p>` : '')
-    + `<p class="g-src">${(g.links || []).map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t.split('（')[0])}</a>`).join('、')}<a class="go" href="map.html?city=${g.city.code}">地図で見る →</a></p>
+    + `<p class="g-src">${(g.links || []).map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t.split('（')[0])}</a>`).join('')}<a class="go" href="map.html?city=${g.city.code}">地図で見る →</a></p>
   </article>`).join('');
   $('goodBox').hidden = false;
 }

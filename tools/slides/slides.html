@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>まなびの運賃 紹介資料</title>
+<!-- 審査用の紹介資料（10枚）。tools/slides/make_pdf.py で PDF にする。数字は 2026-12-15 の時刻表と運賃の推計 -->
+<style>
+@page { size: 1920px 1080px; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: 'BIZ UDPGothic', sans-serif; color: #1d2633; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.s { position: relative; width: 1920px; height: 1080px; overflow: hidden; page-break-after: always; padding: 92px 120px 80px;
+  background: #fbfaf6; background-image: radial-gradient(circle, rgba(29,38,51,.06) 1.5px, transparent 1.5px); background-size: 36px 36px; }
+.s:last-child { page-break-after: auto; }
+/* 左上の路線の線（サイトの路線図の線と同じ色） */
+.s::before { content: ''; position: absolute; left: 0; top: 0; width: 100%; height: 14px; background: linear-gradient(90deg, #1e5aa8 0 62%, #2e7d5b 62% 80%, #a12a2a 80% 100%); }
+.no { position: absolute; right: 120px; top: 48px; font-size: 22px; color: #8a93a0; letter-spacing: .1em; }
+.brand { position: absolute; left: 120px; top: 48px; font-size: 22px; font-weight: bold; color: #5b6573; letter-spacing: .12em; }
+h1 { margin: 0 0 40px; font-size: 64px; letter-spacing: .02em; line-height: 1.25; }
+h1 small { display: block; font-size: 26px; color: #1e5aa8; letter-spacing: .14em; margin-bottom: 14px; }
+p, li { font-size: 34px; line-height: 1.65; }
+ul { margin: 0; padding-left: 1.2em; }
+li { margin: 0 0 18px; }
+li::marker { color: #1e5aa8; }
+em { font-style: normal; font-weight: bold; color: #a12a2a; }
+.g { color: #2e7d5b; font-weight: bold; }
+.ref { position: absolute; left: 120px; right: 120px; bottom: 34px; font-size: 17px; line-height: 1.5; color: #6a7380; }
+.shot { border: 1px solid #d5dae1; border-radius: 14px; box-shadow: 0 14px 40px rgba(29,38,51,.14); background: #fff; overflow: hidden; }
+.shot img { display: block; width: 100%; }
+.cols { display: grid; gap: 64px; align-items: start; }
+/* 1 表紙 */
+.cover { display: grid; grid-template-columns: 1fr 780px; gap: 70px; align-items: center; padding-top: 130px; }
+.cover .t { white-space: nowrap; font-size: 116px; font-weight: bold; letter-spacing: .04em; line-height: 1.1; margin: 0; }
+.cover .sub { font-size: 50px; font-weight: bold; margin: 34px 0 54px; line-height: 1.4; }
+.cover .url { font-size: 28px; color: #1e5aa8; }
+.cover .by { font-size: 28px; color: #5b6573; margin-top: 14px; }
+/* 大きな数字 */
+.big { display: flex; gap: 36px; margin: 10px 0 34px; }
+.big div { flex: 1; padding: 30px 34px; background: #fff; border: 1px solid #e1e5ea; border-radius: 16px; }
+.big b { display: block; white-space: nowrap; font-size: 88px; line-height: 1; color: #a12a2a; letter-spacing: -.02em; }
+.big b i { font-style: normal; font-size: 44px; margin-left: 4px; }
+.big span { display: block; font-size: 26px; color: #3a4350; margin-bottom: 14px; line-height: 1.4; }
+.big .ok b { color: #2e7d5b; }
+/* 棒 */
+.bar { display: grid; grid-template-columns: 210px 1fr 200px; gap: 18px; align-items: center; font-size: 28px; margin: 12px 0; }
+.bar s { display: block; height: 26px; border-radius: 13px; background: #a12a2a; text-decoration: none; }
+.bar s.a { background: #2e7d5b; }
+.bar b { text-align: right; }
+.card { padding: 30px 36px; background: #fff; border: 1px solid #d4e6dc; border-left: 10px solid #2e7d5b; border-radius: 14px; margin-bottom: 26px; }
+.card h3 { margin: 0 0 6px; font-size: 38px; }
+.card p { font-size: 28px; margin: 0 0 10px; line-height: 1.55; }
+/* 流れ */
+.flow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 10px; }
+.flow > div { background: #fff; border: 1px solid #e1e5ea; border-radius: 16px; padding: 30px; }
+.flow h3 { margin: 0 0 16px; font-size: 34px; color: #1e5aa8; }
+.flow h3 b { display: inline-block; width: 54px; height: 54px; line-height: 54px; text-align: center; border-radius: 50%; background: #1e5aa8; color: #fff; margin-right: 12px; }
+.flow p { font-size: 27px; margin: 0 0 18px; line-height: 1.6; }
+.flow .shot { margin-top: 6px; }
+table { border-collapse: collapse; width: 100%; font-size: 29px; }
+td { padding: 18px 20px; border-bottom: 1px solid #dfe3e8; vertical-align: top; line-height: 1.5; }
+td:first-child { font-weight: bold; width: 300px; color: #1e5aa8; }
+.end { display: grid; grid-template-columns: 1fr 360px; gap: 80px; align-items: center; margin-top: 70px; }
+.end p { font-size: 54px; font-weight: bold; line-height: 1.5; margin: 0 0 34px; }
+.end img { width: 360px; display: block; }
+.q { font-size: 76px; font-weight: bold; margin: 30px 0 34px; letter-spacing: .02em; }
+</style>
+</head>
+<body>
+
+<!-- 1 表紙 -->
+<section class="s">
+  <div class="cover">
+    <div>
+      <p class="t">まなびの運賃</p>
+      <p class="sub">住む場所で、<br>通学費はこんなに違う。</p>
+      <p class="url">https://manabi-no-unchin.subara3.workers.dev/</p>
+      <p class="by">Subara3　／　公共交通オープンデータチャレンジ 2026</p>
+    </div>
+    <div class="shot"><img src="../../提出物/1_トップ.png" alt=""></div>
+  </div>
+</section>
+
+<!-- 2 はじめに -->
+<section class="s">
+  <span class="brand">まなびの運賃</span><span class="no">2 / 10</span>
+  <h1><small>はじめに</small>教育格差は見えていますか？</h1>
+  <p style="font-size:30px;color:#3a4350;margin:0 0 40px;max-width:1500px">教育格差とは、親の学歴や世帯収入、そして出身地域のように、子ども自身では選べない「生まれ」によって、学力や最終学歴に差が生じることを指します［1］。</p>
+  <div style="padding:40px 50px;background:#fff;border-left:10px solid #1e5aa8;border-radius:14px;max-width:1560px">
+    <p style="margin:0">私は北海道の田舎で育ちました。小学生のころは何も考えずに近くの小学校に通い、中学受験する子は30人のクラスで1〜2人。高校受験のころに将来の進路を考えはじめ、ようやく行きたい学校を選ぶ、ということが大半でした。</p>
+    <p style="margin:24px 0 0">私は、およそ1時間かけて電車で通学していました。通学定期で、<em>1年に約12万円</em>かかりました。場合によっては、<em>バス代だけで年間30万円をこえる</em>家庭もあります［2］。</p>
+  </div>
+  <p class="ref">［1］松岡亮二『教育格差――階層・地域・学歴』ちくま新書、2019年（定義は本の趣旨をまとめたもの）　［2］中津川市「中津川市高等学校等バス通学費補助金制度」https://www.city.nakatsugawa.lg.jp/lifescene/admission/38169.html</p>
+</section>
+
+<!-- 3 解決したい課題 -->
+<section class="s">
+  <span class="brand">まなびの運賃</span><span class="no">3 / 10</span>
+  <h1><small>解決したい課題</small>授業料は支援されても、通学費は家庭の負担のまま</h1>
+  <ul style="max-width:1600px">
+    <li>2026年度から、高校の授業料の支援（就学支援金）は所得制限がなくなりました［3］。一方で、<em>通学費は家庭の負担のまま</em>です。</li>
+    <li>公立高校の通学費は、全国平均で年約5.5万円です［4］。住む場所によっては、その数倍になります。</li>
+    <li>補助があるか、いくらになるかは、住む市町村で大きく違います。</li>
+    <li>「どこで、何人が、いくら払っているか」を全国で示したデータは、見当たりませんでした。</li>
+  </ul>
+  <p class="ref">［3］文部科学省「高等学校等就学支援金制度に関するQ＆A」https://www.mext.go.jp/a_menu/shotou/mushouka/1342600.htm　［4］文部科学省「子供の学習費調査」令和5年度、公立高等学校（全日制）の通学費 54,961円 https://www.mext.go.jp/content/20260116-mxt_chousa01-000046779_01.pdf</p>
+</section>
+
+<!-- 4 できること -->
+<section class="s">
+  <span class="brand">まなびの運賃</span><span class="no">4 / 10</span>
+  <h1><small>まなびの運賃でできること</small>全国を500m四方に区切り、1年の運賃を推計</h1>
+  <div class="cols" style="grid-template-columns: 1fr 860px">
+    <ul>
+      <li>全国の15〜19歳（約513万人）について、近くの公立高校へ公共交通で通う1年の運賃を、500m四方の区画ごとに推計</li>
+      <li>バスは、始業に間に合い放課後に帰れる便を時刻表でたどる</li>
+      <li>鉄道は、JR6社の規則と約150社の通学定期の運賃表から</li>
+      <li>県・市町村の補助<b>334件</b>を公式資料から集め、補助を引いた額も出す</li>
+    </ul>
+    <div class="shot"><img src="../../提出物/2_試してみる.png" alt=""></div>
+  </div>
+</section>
+
+<!-- 5 体験の流れ -->
+<section class="s">
+  <span class="brand">まなびの運賃</span><span class="no">5 / 10</span>
+  <h1><small>体験の流れ</small>1人の通学から、全国の分かれ方へ</h1>
+  <div class="flow">
+    <div><h3><b>1</b>1人が選ばれる</h3><p>公共交通で通う計算になる約173万人から1人。家を出る時刻、乗る路線、1年の運賃と補助を引いた額が出ます。</p><div class="shot"><img src="../../提出物/2_試してみる.png" alt=""></div></div>
+    <div><h3><b>2</b>もう1人試す</h3><p>押すたびに別の地域の例。「これまでに試した人」に点と棒がたまり、分かれ方が見えます。</p><div class="shot"><img src="../../提出物/_試した人の集計.png" alt=""></div></div>
+    <div><h3><b>3</b>地図で全国を見る</h3><p>都道府県 → 市区町村 → 500m四方の区画へ。この例のリンクをコピーすると、SNSにその地域と額が出ます。</p><div class="shot"><img src="../../提出物/3_全国の地図.png" alt=""></div></div>
+  </div>
+</section>
+
+<!-- 6 わかったこと -->
+<section class="s">
+  <span class="brand">まなびの運賃</span><span class="no">6 / 10</span>
+  <h1><small>わかったこと</small>年10万円以上かかる15〜19歳が、全国に約7万人</h1>
+  <div class="cols" style="grid-template-columns: 1fr 640px; gap: 56px">
+    <div>
+      <div class="big">
+        <div><span>公共交通で通うと1年の運賃が<br>10万円以上（推計）</span><b>約7.0<i>万人</i></b></div>
+        <div><span>確かめた県や市町村の補助を<br>引いても10万円以上</span><b>約6.2<i>万人</i></b></div>
+      </div>
+      <p style="font-size:28px;margin:0 0 26px;color:#3a4350">うち20万円以上は約9,800人［6］</p>
+      <div class="card" style="border-left-color:#a12a2a">
+        <h3>群馬県川場村</h3>
+        <p>判定できた15〜19歳のうち<em>少なくとも77%</em>が、補助を引いても1年10万円以上。運賃は会社の公式な定期券の表、補助は村の資料で確かめました［5］。</p>
+      </div>
+    </div>
+    <div class="shot"><img src="../../提出物/4_川場村の区画.png" alt=""></div>
+  </div>
+  <p class="ref">［5］関越交通 川場循環線運賃表・普通定期券運賃表（2026年3月1日改定）、川場村「高校生等通学定期券の購入費補助」　［6］まなびの運賃の推計（2026年12月15日の時刻表と運賃、国土数値情報の人口・学校）</p>
+</section>
+
+<!-- 7 補助で負担を軽くしている地域 -->
+<section class="s">
+  <span class="brand">まなびの運賃</span><span class="no">7 / 10</span>
+  <h1><small>補助で負担を軽くしている地域</small>住む市町村で、家庭の負担は大きく変わる</h1>
+  <div class="cols" style="grid-template-columns: 1fr 820px; gap: 56px">
+    <div>
+      <div class="card">
+        <h3>岐阜県中津川市</h3>
+        <p>市長「補助がなければ年間の定期券代が37万円」［7］。市は家庭の負担を月1万円までにしています。</p>
+        <div class="bar"><span>補助がないと</span><s style="width:100%"></s><b>年32.7万円</b></div>
+        <div class="bar"><span>補助を引くと</span><s class="a" style="width:36.7%"></s><b>年12.0万円</b></div>
+      </div>
+      <div class="card">
+        <h3>香川県土庄町</h3>
+        <p>1か月5,000円を超える分を町が出します。</p>
+        <div class="bar"><span>補助がないと</span><s style="width:100%"></s><b>年12.3万円</b></div>
+        <div class="bar"><span>補助を引くと</span><s class="a" style="width:48.7%"></s><b>年6.0万円</b></div>
+      </div>
+      <p style="font-size:26px;margin:0;color:#3a4350">ほかに熊本県和水町・湯前町・多良木町、高知県芸西村、北海道根室市など。地図では、確かめた補助がある市区町村の丸に<span class="g">緑の縁</span>を付けています。金額は公式の定期券の表から出した推計。</p>
+    </div>
+    <div class="shot"><img src="../../提出物/5_補助のある地域.png" alt=""></div>
+  </div>
+  <p class="ref">［7］中津川市長インタビュー（GIFU42）https://gifu42.net/interview/mayor/nakatukawa/</p>
+</section>
+
+<!-- 8 使ったデータ -->
+<section class="s">
+  <span class="brand">まなびの運賃</span><span class="no">8 / 10</span>
+  <h1><small>使ったデータ</small>時刻表と運賃のオープンデータに、人口と学校を重ねる</h1>
+  <table style="max-width:1680px">
+    <tr><td>バスの時刻表</td><td>GTFSデータリポジトリ、公共交通オープンデータセンター（ODPT）、自治体のオープンデータ</td></tr>
+    <tr><td>鉄道</td><td>国土数値情報の鉄道・駅、JR6社の旅客営業規則、約150社の公式の通学定期の運賃表</td></tr>
+    <tr><td>バスの通学定期</td><td>バス会社と自治体31の公式の通学定期の表（表のない区間は片道運賃から推計）</td></tr>
+    <tr><td>人口</td><td>国土数値情報 500mメッシュ別将来推計人口（2025年、15〜19歳）</td></tr>
+    <tr><td>高校</td><td>国土数値情報「学校」（公立高校の位置、男女別学の扱い）</td></tr>
+    <tr><td>補助</td><td>県・市町村の公式のページと要綱 334件（計算できる251件を推計に使用）</td></tr>
+  </table>
+  <p class="ref">出典の一覧：https://manabi-no-unchin.subara3.workers.dev/credits</p>
+</section>
+
+<!-- 9 数字を確かめるしくみ -->
+<section class="s">
+  <span class="brand">まなびの運賃</span><span class="no">9 / 10</span>
+  <h1><small>数字を確かめるしくみ</small>地域を名指しする数字は、根拠を確かめたものだけ</h1>
+  <ul style="max-width:1600px">
+    <li>地域を名指しする数字は、運賃表・補助の要綱・議会の会議録で根拠を確かめたものだけを出しています。</li>
+    <li>推計と実態が食い違う地域（自転車通学が多い、寮があるなど）も、資料とともにカードに書きます。</li>
+    <li>根拠の資料は、画面から元の資料にリンクしています。</li>
+  </ul>
+</section>
+
+<!-- 10 これから -->
+<section class="s">
+  <span class="brand">まなびの運賃</span><span class="no">10 / 10</span>
+  <h1><small>これから</small>通学費で、進路をあきらめずに済むように</h1>
+  <div class="end">
+    <div>
+      <p>住む場所による通学費の差を見えるようにし、<br>補助を考える材料に。</p>
+      <p>使える補助を知り、<br>通学費で進路をあきらめずに済むように。</p>
+      <p style="font-size:32px;font-weight:normal;color:#1e5aa8;margin:0">https://manabi-no-unchin.subara3.workers.dev/</p>
+    </div>
+    <img src="../video/qr.png" alt="">
+  </div>
+</section>
+
+</body>
+</html>
