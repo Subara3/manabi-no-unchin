@@ -268,3 +268,7 @@ details.report .rp-page input { width: auto; }
 .gap-bars .n { text-align: right; font-variant-numeric: tabular-nums; }
 @keyframes gap-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @media (prefers-reduced-motion: reduce) { .gap-bars .bar i { animation: none; } }
+/* 凡例は畳めるように（12/12） */
+.legend summary { cursor: pointer; list-style-position: inside; }
+.legend details:not([open]) summary { margin: 0; }
+.notice .sub { font-size: 12px; color: #666; }

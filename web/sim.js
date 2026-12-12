@@ -400,7 +400,7 @@ function show(r) {
     if (r.st === 'bus') body += route('家の近くのバス停', (r.bus[5] || []).join('・'), schoolName, `直線${(r.school[1] / 1000).toFixed(1)}km`);
     else body += route(`${r.rail[1]}駅`, opName(r.rail[4]), `${r.rail[2]}駅`, `→ ${schoolName}`);
     if (r.st === 'bus' && r.bus && r.bus[6] !== 'ru') body += `<div class="trip" id="trip"><p class="net">毎朝 <b>${fmt(r.bus[1])}</b> 発のバスで、${fmt(r.bus[2])} に学校の近くに着きます。帰りは ${fmt(r.bus[3])} 発</p></div>`;
-    body += `<p class="amount${r.year >= 100000 ? ' hi' : ''}">${num(r.year)}<small>円／年（推計）</small></p>`;
+    body += `<p class="amount${r.year >= 100000 ? ' hi' : ''}">${num(r.year)}<small>円／年（推計）</small></p><p class="month">月あたり 約${num(Math.round(r.year / 12 / 100) * 100)}円</p>`;
     if (r.net !== null && r.net < r.year) {
       body += `<span class="hard-cmp in-card"><span class="row"><em>補助がないと</em><span class="track"><i class="before" style="--w:100%"></i></span><b>${yen(r.year)}</b></span><span class="row"><em>補助を引くと</em><span class="track"><i class="after" style="--w:${Math.max(2, r.net / r.year * 100).toFixed(1)}%"></i></span><b>${yen(r.net)}</b></span></span>`;
       if (r.netLow !== null && r.netLow < r.net) body += `<p class="net">所得の低い世帯・ひとり親世帯なら ${yen(r.netLow)}</p>`;
@@ -431,10 +431,15 @@ function show(r) {
     body += `<p class="rank">全国の15〜19歳の <b>${Math.round(nodataOf(dist.groups) / dist.total * 100)}%</b> が「判定できない」です</p>`;
   }
 
+  const again = $('againBox');
+  $('ticket').before(again, $('tallyLine'));
   $('ticket').className = `ticket ${cls} fade`;
   $('ticket').innerHTML = `<div class="kind"><span>推計の結果</span><span>${r.label || `${r.no}人目`}</span></div>
     <p class="who">${esc(who)}　<span id="cardTown"></span></p>
     <p class="place">${esc(place)}</p>${body}`;
+  // 「もう1人試す」を、金額（と補助の棒）のすぐ下に置く
+  const anchor = $('ticket').querySelector('.rank, .hist');
+  if (anchor) anchor.before(again, $('tallyLine')); else $('ticket').append(again, $('tallyLine'));
   // 同じ人を続けて出してもフェードがかかるように
   void $('ticket').offsetWidth;
 
@@ -484,7 +489,7 @@ function detailHtml(r) {
   }
   if (r.used.length) rows.push(['計算に入れた補助', r.used.map(s => `<a href="${esc(s.source?.url || '#')}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('、')]);
   const mapNote = r.st === 'bus' ? '地図の線：点線は歩く道（直線）、青い線はバスが通る停留所の順です。' : r.st === 'rail' ? '地図の線：点線は歩く道（直線）、黒い破線は乗る駅から降りる駅までの線路です。' : '';
-  let html = (mapNote ? `<p class="hint">${mapNote}</p>` : '') + (rows.length ? `<table>${rows.map(([a, b]) => `<tr><td>${a}</td><td>${b}</td></tr>`).join('')}</table>` : '');
+  let html = rows.length ? `<table>${rows.map(([a, b]) => `<tr><td>${a}</td><td>${b}</td></tr>`).join('')}</table>` : '';
   const pass = r.st === 'bus' && r.bus?.[7] && index.rules?.busPass?.[r.bus[7][0]];
   if (pass) {
     html += `<p class="hint">1年の運賃は、<a href="${esc(pass.url)}" target="_blank" rel="noopener">${esc(pass.label)}</a>です。</p>`;
@@ -495,6 +500,7 @@ function detailHtml(r) {
   if (r.st === 'rail') html += '<p class="hint">鉄道は時刻表がオープンデータになっていない会社が多いので、時刻を考慮していません。運賃は各社の公式の通学定期の表から出しています。</p>';
   if (r.st === 'rail' && r.rail && (index.rules?.railMonthly || []).includes(r.rail[4])) html += `<p class="hint">${esc(opName(r.rail[4]))}の通学定期は1か月の額しか公開されていないので、1年の運賃は1か月定期を12回買う額です。3か月・6か月の定期はこれより安いことがあります。</p>`;
   if (r.sex) html += `<p class="hint">この区画は近くに男子校・女子校があるため、男子と女子で通える高校が変わります。今回は${r.sex}として試しています。</p>`;
+  html = (mapNote ? `<p class="hint">${mapNote}</p>` : '') + (html ? `<details class="breakdown"><summary>内訳を見る</summary>${html}</details>` : '');
   // この市区町村について確かめた資料（台帳 data/verified_claims.json）。推計と食い違う事情もここで知らせる
   const loc = worst?.local?.[r.city.code];
   if (loc) {
@@ -660,6 +666,8 @@ function renderTally() {
   const over10 = counts[4] + counts[5];
   $('tallySum').innerHTML = draws.length < 2 ? '' :
     `${num(draws.length)}人のうち、${counts[0] ? `歩いて通える人は<b>${counts[0]}人</b>、` : ''}1年の運賃が10万円以上の人は<b>${over10}人</b>でした。`;
+  $('tallyLine').hidden = draws.length < 2;
+  $('tallyLine').innerHTML = draws.length < 2 ? '' : `これまでに試した${num(draws.length)}人のうち、1年10万円以上は <b>${over10}人</b>　<a href="#tally">集計を見る</a>`;
   // 試した人の中で、補助を引いたあとの負担がいちばん重い人
   const paid = draws.filter(r => r.kind === 'paid' && sure(r));
   const w = paid.length > 1 && paid.reduce((a, b) => (b.net ?? b.year) > (a.net ?? a.year) ? b : a);

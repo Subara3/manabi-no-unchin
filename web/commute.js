@@ -68,22 +68,48 @@ function drawOverview() {
       : `補助を引いても1年10万円以上：${num(g10)}人<br>（バス・鉄道で通う計算になる${num(paid)}人のうち ${(s * 100).toFixed(1)}%）`), { direction: 'top' });
     m.on('click', () => { $('pref').value = c.pref; fillCities(code); });
   }
-  requestAnimationFrame(() => { pane.style.opacity = 1; });
-  // 市区町村まで寄ったら全国の丸は消し、引いたらまた出す
-  const toggle = () => { const on = map.getZoom() < 10; pane.style.opacity = on ? 1 : 0; pane.style.pointerEvents = on ? '' : 'none'; $('overLegend')?.classList.toggle('off', !on); map.getContainer().classList.toggle('far', on); if (!on) g.eachLayer(l => l.closeTooltip()); };
-  map.on('zoomend', toggle);
+  // 引いたときは、市区町村の丸が重なって見えないので、都道府県ごとの丸にまとめる
+  const pp = map.createPane('overPref');
+  pp.style.zIndex = 451; pp.style.transition = 'opacity .4s ease-out';
+  const prefs = new Map();
+  for (const [code, lat, lon, y15, paid, g10] of over.cities) {
+    const c = byCode.get(code); if (!c || !y15) continue;
+    const a = prefs.get(c.pref) || { pref: c.pref, y: 0, la: 0, lo: 0, paid: 0, g10: 0, pts: [] };
+    a.y += y15; a.la += lat * y15; a.lo += lon * y15; a.paid += paid; a.g10 += g10; a.pts.push([lat, lon]);
+    prefs.set(c.pref, a);
+  }
+  const gp = L.layerGroup().addTo(map);
+  const maxP = Math.max(...[...prefs.values()].map(a => a.y));
+  for (const a of prefs.values()) {
+    const s = a.paid ? a.g10 / a.paid : 0;
+    const m = L.circleMarker([a.la / a.y, a.lo / a.y], { pane: 'overPref', radius: 7 + 20 * Math.sqrt(a.y / maxP), color: '#fff', weight: 1.2, fillColor: overColor(s), fillOpacity: 0.92 }).addTo(gp);
+    m.bindTooltip(`<b>${esc(a.pref)}</b><br>補助を引いても1年10万円以上：${num(a.g10)}人<br>（バス・鉄道で通う計算になる${num(a.paid)}人のうち ${(s * 100).toFixed(1)}%）<br><span class="hint">押すと市区町村ごとに見られます</span>`, { direction: 'top' });
+    m.on('click', () => { $('pref').value = a.pref; fillCities(); const b = L.latLngBounds(a.pts).pad(0.15); still() ? map.fitBounds(b) : map.flyToBounds(b, { duration: 0.8 }); });
+  }
+  // 引いたときは都道府県、少し寄ると市区町村、市区町村まで寄ったら全国の丸を消す
+  const toggle = () => {
+    const z = map.getZoom(), on = z < 10, far = z < 7;
+    pp.style.opacity = far ? 1 : 0; pp.style.pointerEvents = far ? '' : 'none';
+    pane.style.opacity = on && !far ? 1 : 0; pane.style.pointerEvents = on && !far ? '' : 'none';
+    $('overLegend')?.classList.toggle('off', !on); map.getContainer().classList.toggle('far', on);
+    $('overLegendTitle') && ($('overLegendTitle').textContent = far ? '都道府県の丸' : '市区町村の丸');
+    if (!on || far) g.eachLayer(l => l.closeTooltip()); if (!far) gp.eachLayer(l => l.closeTooltip());
+  };
+  // 拡大・縮小の途中は丸が引き伸ばされて大きな塊に見えるので、いったん消して、終わったら出し直す
+  map.on('zoomstart', () => { for (const el of [pp, pane]) { el.style.transition = 'none'; el.style.opacity = 0; } });
+  map.on('zoomend', () => { for (const el of [pp, pane]) el.style.transition = 'opacity .4s ease-out'; toggle(); });
   const lg = L.control({ position: 'bottomleft' });
   lg.onAdd = () => {
     const d = L.DomUtil.create('div', 'legend over-legend'); d.id = 'overLegend';
-    d.innerHTML = '<b>市区町村の丸</b><br><span class="hint">バス・鉄道で通う計算になる人のうち、補助を引いても1年10万円以上の人の割合（丸の大きさは15〜19歳の人数）</span><br>'
+    d.innerHTML = `<details${innerWidth > 800 ? ' open' : ''}><summary><b id="overLegendTitle">市区町村の丸</b></summary><span class="hint">バス・鉄道で通う計算になる人のうち、補助を引いても1年10万円以上の人の割合（丸の大きさは15〜19歳の人数）</span><br>`
       + OVER_STEPS.map(([, col, t]) => `<i style="background:${col}"></i>${t}`).join(' ')
-      + '<br><i class="hollow"></i>判定できない人が多い<br><button type="button" class="linkbtn" id="toJapan">全国を見る</button>';
+      + '<br><i class="hollow"></i>判定できない人が多い</details><button type="button" class="linkbtn" id="toJapan">全国を見る</button>';
     L.DomEvent.disableClickPropagation(d);
     return d;
   };
   lg.addTo(map);
   $('toJapan').onclick = () => (still() ? map.fitBounds(JAPAN_BOUNDS) : map.flyToBounds(JAPAN_BOUNDS, { duration: 1 }));
-  toggle();
+  requestAnimationFrame(toggle);
 }
 
 init();
@@ -140,7 +166,7 @@ function fillCities(code, load = true) {
   else $('city').insertAdjacentHTML('afterbegin', '<option value="" selected>市区町村を選ぶ</option>');
 }
 
-// 全国の答え：順位は出さず、「少なくとも」の下限と、判定できない人の多さを同じ重さで出す
+// 全国の答え：順位は出さず、推計の人数と、判定できない人の多さを同じ重さで出す
 function showNation() {
   const t = { y15: 0, over10: 0, over20: 0, g10: 0, g20: 0, h10: 0, h20: 0 }, g = {};
   for (const c of index.cities) {
@@ -154,11 +180,11 @@ function showNation() {
   $('nation').innerHTML = `
     <p class="big">全国の15〜19歳 ${num(t.y15)}人のうち、歩いて通えない人は${num(away)}人。</p>
     <ul>
-      <li>公共交通で通うと1年の運賃が<b>10万円以上</b>になる人は、<b>少なくとも${num(t.over10)}人</b>（うち<b>20万円以上</b>が${num(t.over20)}人）</li>
-      <li>県や市町村の補助を引いても、10万円以上の人は<b>${num(t.g10)}人</b>（20万円以上 ${num(t.g20)}人）。所得の低い世帯・ひとり親の世帯の補助まで受けても${num(t.h10)}人（同 ${num(t.h20)}人）が残ります</li>
+      <li>公共交通で通うと1年の運賃が<b>10万円以上</b>になる人は、推計で<b>${num(t.over10)}人</b>（うち<b>20万円以上</b>が${num(t.over20)}人）</li>
+      <li>確かめた県や市町村の補助を引いても、10万円以上の人は<b>${num(t.g10)}人</b>（20万円以上 ${num(t.g20)}人）。所得の低い世帯・ひとり親の世帯の補助まで受けても${num(t.h10)}人（同 ${num(t.h20)}人）が残ります</li>
       <li>歩いて通えない人のうち<b>${pct(gap, away)}%（${num(gap)}人）</b>は、時刻表か運賃のデータが公開されていない、またはデータでは停留所や便が見つからないため、費用を出せませんでした</li>
     </ul>
-    <p class="hint">補助は、全国の${num(index.supports?.length || 0)}件の制度を自治体のホームページから集めたものです。まだ調べ切れていない市町村があり、補助の額はこれより大きい地域もありえます。データのない地域の人は数に入っていないので、本当の人数はこれより多いはずです。データのある地域ほど高い通学費が見えるので、都道府県の順位は出していません。</p>`;
+    <p class="hint">補助は、全国の${num(index.supports?.length || 0)}件の制度を自治体のホームページから集めたものです。まだ調べ切れていない市町村があり、補助の額はこれより大きい地域もありえます。バスの1年の運賃は、会社の定期の表がないときは片道運賃の280倍で推計しています（倍率を200〜360倍にすると、10万円以上の人は約5.9万〜8.4万人）。データのない地域の人は数に入っていません。データのある地域ほど高い通学費が見えるので、都道府県の順位は出していません。</p>`;
 }
 
 async function showCity(code) {
@@ -402,10 +428,11 @@ function legend() {
   const c = L.control({ position: 'bottomright' });
   c.onAdd = () => {
     const div = L.DomUtil.create('div', 'legend');
-    div.innerHTML = '<div><b>1年の運賃（公共交通で通える人）</b></div>'
+    div.innerHTML = `<details${innerWidth > 800 ? ' open' : ''}><summary><b>1年の運賃（公共交通で通える人）</b></summary>`
       + COST.map(b => `<div><i class="sw" style="background:${b.color}"></i>${b.label}</div>`).join('')
       + GROUP_ORDER.filter(k => k !== 'cost').map(k => `<div><i class="sw" style="background:${STATUS[k].color}"></i>${STATUS[k].label}</div>`).join('')
-      + '<div class="hint">点が大きいほど15〜19歳が多い</div>';
+      + '<div class="hint">点が大きいほど15〜19歳が多い</div></details>';
+    L.DomEvent.disableClickPropagation(div);
     return div;
   };
   c.addTo(map);

@@ -10,7 +10,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # 公開しないもの（内部の文書・控え・調べものの途中）
 EXCLUDE = [
     r'^開発メモ\.md$', r'^応募', r'^提出物', r'^ヒアリング', r'^過去受賞作', r'^要項メモ', r'^検証メモ', r'^解説メモ',
-    r'^紹介動画', r'^控え/', r'^資料/', r'\.pyc$',
+    r'^紹介動画', r'^控え/', r'^資料/', r'\.pyc$', r'^tools/video/',
     # 非公開にした別のサイトだけで使うもの
     r'^web/(app\.js|check\.html|credits\.html|gaps\.html|index\.html|karte\.html|karte\.js|report\.js|tour\.js)$',
     r'^web/data/(national|shops|support)\.json$', r'^web/data/LICENSE\.txt$', r'^worker/', r'^wrangler\.jsonc$',

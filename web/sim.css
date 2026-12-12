@@ -68,7 +68,7 @@ h2 { font-size: 15px; margin: 0 0 8px; color: #333; }
 .ticket .route .end small { display: block; font-weight: normal; font-size: 12px; color: #777; }
 .ticket .route .end:last-child { margin-left: auto; text-align: right; }
 .ticket .route .arrow { color: #999; }
-.ticket .amount { font-size: 30px; font-weight: bold; line-height: 1.2; margin: 4px 0 0; font-variant-numeric: tabular-nums; }
+.ticket .amount { font-size: 46px; letter-spacing: -.01em; font-weight: bold; line-height: 1.2; margin: 4px 0 0; font-variant-numeric: tabular-nums; }
 .ticket .amount small { font-size: 14px; font-weight: normal; color: #555; margin-left: 4px; }
 .ticket .net { margin: 4px 0 0; font-size: 14px; color: #444; }
 .ticket .big-word { font-size: 20px; font-weight: bold; margin: 4px 0; }
@@ -251,3 +251,25 @@ body::before { content: ''; position: fixed; inset: -240px; z-index: -1; pointer
   animation: bg-drift 180s linear infinite; }
 @keyframes bg-drift { from { transform: translate(0, 0); } to { transform: translate(240px, 240px); } }
 @media (prefers-reduced-motion: reduce) { body::before { animation: none; } }
+
+/* 金額まわり（12/12）：月あたり、ボタン、集計の1行、内訳を畳む */
+.ticket .month { margin: 0 0 6px; font-size: 15px; color: #555; }
+.ticket .again { margin: 12px 0 4px; }
+.tally-line { margin: 0; font-size: 14px; color: #444; }
+.tally-line b { color: #a12a2a; }
+.breakdown { margin-top: 8px; }
+.breakdown > summary { cursor: pointer; color: #1e5aa8; font-weight: bold; font-size: 14px; padding: 4px 0; }
+.breakdown[open] > summary { margin-bottom: 4px; }
+@media (max-width: 820px) {
+  .ticket .again { position: sticky; bottom: 8px; z-index: 5; background: rgba(251,251,248,.96); padding: 8px; margin: 12px -8px 4px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+}
+/* 導入の画面：どの地域が出ても「はじめる」が画面に入るように */
+.landing-actions { position: sticky; bottom: 0; background: rgba(255,255,255,.96); padding: 12px 0 14px; margin: 0 -4px; }
+/* スマホ：見出しまわりを詰めて、1年の運賃が最初の画面に入るように */
+@media (max-width: 520px) {
+  .top { padding-top: 14px; padding-bottom: 10px; }
+  .top h1 { font-size: 19px; } .top h1 br { display: none; }
+  .top .lead { font-size: 13px; line-height: 1.6; margin: 4px 0 6px; }
+  .top .traffic { display: none; }
+  .tally-line { margin-top: 6px; }
+}

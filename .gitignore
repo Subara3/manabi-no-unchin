@@ -25,3 +25,13 @@ discord_webhook.txt
 # Python のキャッシュ
 __pycache__/
 *.pyc
+
+# 動画の書き出し（大きいので履歴に入れない）
+動画/
+tools/video/bgm_path.txt
+tools/video/se_dir.txt
+tools/video/rec/
+tools/video/vv/
+tools/video/out/
+tools/video/timing.json
+tools/video/old/
