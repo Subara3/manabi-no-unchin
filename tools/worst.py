@@ -51,8 +51,10 @@ def main():
             acc += m[3]
             if acc >= tot / 2:
                 return [round(m[6]), round(m[12]), round(tot)]
+    # 台帳に公式な例（cmp）があればそちらを使う：[補助の前, 補助の後, null, 何の例か]
+    by = {x['code']: x for x in ledger if x.get('kind') == 'support' and x['status'] == 'confirmed'}
     for g in good:
-        g.append(compare(g[0]))
+        g.append(by[g[0]].get('cmp') or compare(g[0]))
 
     def add_cannot(bucket, key, n, code, m):
         cur = bucket.setdefault(key, [0, None, 0])

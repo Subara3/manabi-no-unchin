@@ -1,0 +1,671 @@
+{
+ "stations": [
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "石勝線",
+   "station": "滝ノ上",
+   "closed": "2024-03-16",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20231215_KO_kaisei.pdf",
+   "note": "2024年3月16日ダイヤ改正で廃止（JR北海道 2023-12-15 発表資料で確認）"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "宗谷線",
+   "station": "初野",
+   "closed": "2024-03-16",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20231215_KO_kaisei.pdf",
+   "note": "2024年3月16日ダイヤ改正で廃止（JR北海道 2023-12-15 発表資料で確認）"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "宗谷線",
+   "station": "恩根内",
+   "closed": "2024-03-16",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20231215_KO_kaisei.pdf",
+   "note": "2024年3月16日ダイヤ改正で廃止（JR北海道 2023-12-15 発表資料で確認）"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "石北線",
+   "station": "愛山",
+   "closed": "2024-03-16",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20231215_KO_kaisei.pdf",
+   "note": "2024年3月16日ダイヤ改正で廃止（JR北海道 2023-12-15 発表資料で確認）"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "函館線",
+   "station": "中ノ沢",
+   "closed": "2024-03-16",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20231215_KO_kaisei.pdf",
+   "note": "2024年3月16日ダイヤ改正で廃止（JR北海道 2023-12-15 発表資料で確認）"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "根室線",
+   "station": "東滝川",
+   "closed": "2025-03-15",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20241213_KO_kaisei.pdf",
+   "note": "2025年3月15日ダイヤ改正で廃止（JR北海道 2024-12-13 発表資料で確認）"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "根室線",
+   "station": "東根室",
+   "closed": "2025-03-15",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20241213_KO_kaisei.pdf",
+   "note": "2025年3月15日ダイヤ改正で廃止（JR北海道 2024-12-13 発表資料で確認）。資料では「花咲線」と表記"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "宗谷線",
+   "station": "雄信内",
+   "closed": "2025-03-15",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20241213_KO_kaisei.pdf",
+   "note": "2025年3月15日ダイヤ改正で廃止（JR北海道 2024-12-13 発表資料で確認）"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "宗谷線",
+   "station": "南幌延",
+   "closed": "2025-03-15",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20241213_KO_kaisei.pdf",
+   "note": "2025年3月15日ダイヤ改正で廃止（JR北海道 2024-12-13 発表資料で確認）"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "宗谷線",
+   "station": "抜海",
+   "closed": "2025-03-15",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20241213_KO_kaisei.pdf",
+   "note": "2025年3月15日ダイヤ改正で廃止（JR北海道 2024-12-13 発表資料で確認）"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "函館線",
+   "station": "仁山",
+   "closed": "2026-03-14",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20251212_KO_kaisei.pdf",
+   "note": "2026年3月14日ダイヤ改正で廃止（JR北海道 2025-12-12 発表資料で確認）"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "函館線",
+   "station": "二股",
+   "closed": "2026-03-14",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20251212_KO_kaisei.pdf",
+   "note": "2026年3月14日ダイヤ改正で廃止（JR北海道 2025-12-12 発表資料で確認）"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "根室線",
+   "station": "布部",
+   "closed": "2024-04-01",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20231215_KO_kaisei.pdf",
+   "note": "根室線 富良野〜新得 の廃止に伴う（区間の表にも記載）"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "根室線",
+   "station": "山部",
+   "closed": "2024-04-01",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20231215_KO_kaisei.pdf",
+   "note": "根室線 富良野〜新得 の廃止に伴う（区間の表にも記載）"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "根室線",
+   "station": "下金山",
+   "closed": "2024-04-01",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20231215_KO_kaisei.pdf",
+   "note": "根室線 富良野〜新得 の廃止に伴う（区間の表にも記載）"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "根室線",
+   "station": "金山",
+   "closed": "2024-04-01",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20231215_KO_kaisei.pdf",
+   "note": "根室線 富良野〜新得 の廃止に伴う（区間の表にも記載）"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "根室線",
+   "station": "東鹿越",
+   "closed": "2024-04-01",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20231215_KO_kaisei.pdf",
+   "note": "根室線 富良野〜新得 の廃止に伴う（区間の表にも記載）"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "根室線",
+   "station": "幾寅",
+   "closed": "2024-04-01",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20231215_KO_kaisei.pdf",
+   "note": "根室線 富良野〜新得 の廃止に伴う（区間の表にも記載）"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "根室線",
+   "station": "落合",
+   "closed": "2024-04-01",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20231215_KO_kaisei.pdf",
+   "note": "根室線 富良野〜新得 の廃止に伴う（区間の表にも記載）"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "留萌線",
+   "station": "北一已",
+   "closed": "2026-04-01",
+   "url": "https://wwwtb.mlit.go.jp/hokkaido/content/000347369.pdf",
+   "note": "留萌線 深川〜石狩沼田 の廃止に伴う（区間の表にも記載）。駅名の列挙は一次資料では未確認（区間内の駅として記載）"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "留萌線",
+   "station": "秩父別",
+   "closed": "2026-04-01",
+   "url": "https://wwwtb.mlit.go.jp/hokkaido/content/000347369.pdf",
+   "note": "留萌線 深川〜石狩沼田 の廃止に伴う（区間の表にも記載）。駅名の列挙は一次資料では未確認（区間内の駅として記載）"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "留萌線",
+   "station": "北秩父別",
+   "closed": "2026-04-01",
+   "url": "https://wwwtb.mlit.go.jp/hokkaido/content/000347369.pdf",
+   "note": "留萌線 深川〜石狩沼田 の廃止に伴う（区間の表にも記載）。駅名の列挙は一次資料では未確認（区間内の駅として記載）"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "留萌線",
+   "station": "石狩沼田",
+   "closed": "2026-04-01",
+   "url": "https://wwwtb.mlit.go.jp/hokkaido/content/000347369.pdf",
+   "note": "留萌線 深川〜石狩沼田 の廃止に伴う（区間の表にも記載）。駅名の列挙は一次資料では未確認（区間内の駅として記載）"
+  },
+  {
+   "operator": "広島電鉄",
+   "line": "本線",
+   "station": "猿猴橋町",
+   "closed": "2025-08-03",
+   "url": "https://www.hiroden.co.jp/topics/2025/pdf/0803-tramdia/release.pdf",
+   "note": "2025-08-02をもって廃止（広島電鉄 2025-07-08 発表）"
+  },
+  {
+   "operator": "広島電鉄",
+   "line": "本線",
+   "station": "広島駅",
+   "closed": "2025-08-03",
+   "url": "https://www.hiroden.co.jp/topics/2025/pdf/0803-tramdia/release.pdf",
+   "note": "地上の旧停留場を廃止し、同日に駅ビル2階へ移設。駅名は残るが位置が変わる"
+  },
+  {
+   "operator": "筑豊電気鉄道",
+   "line": "筑豊電気鉄道線",
+   "station": "西黒崎",
+   "closed": "2026-07-31",
+   "url": "https://www.chikutetsu.co.jp/data/topics/408_20260528nishikurosakihaishi.pdf",
+   "note": "2021-10-01から休止。会社発表の「廃止日：2026年7月31日」をそのまま記載"
+  },
+  {
+   "operator": "くま川鉄道",
+   "line": "湯前線",
+   "station": "川村",
+   "closed": "2026-09-20",
+   "url": "一次資料なし",
+   "note": "廃止ではなく移転・改称（新駅名 相良十島）。全線再開日に合わせた移転と報道（熊本日日新聞 https://kumanichi.com/articles/2013812）。旧位置の座標は使えない"
+  },
+  {
+   "operator": "スカイレールサービス",
+   "line": "広島短距離交通瀬野線",
+   "station": "みどり口",
+   "closed": "2024-05-01",
+   "url": "一次資料なし",
+   "note": "路線廃止に伴う。中国運輸局が2024-02-29に廃止を許可と報道（https://trafficnews.jp/post/131350）"
+  },
+  {
+   "operator": "スカイレールサービス",
+   "line": "広島短距離交通瀬野線",
+   "station": "みどり中街",
+   "closed": "2024-05-01",
+   "url": "一次資料なし",
+   "note": "同上"
+  },
+  {
+   "operator": "スカイレールサービス",
+   "line": "広島短距離交通瀬野線",
+   "station": "みどり中央",
+   "closed": "2024-05-01",
+   "url": "一次資料なし",
+   "note": "同上"
+  },
+  {
+   "operator": "東京都",
+   "line": "上野懸垂線",
+   "station": "上野動物園東園",
+   "closed": "2023-12-27",
+   "url": "https://wwwtb.mlit.go.jp/kanto/content/000306127.pdf",
+   "note": "2019年から運休していた。繰上げ後の廃止日"
+  },
+  {
+   "operator": "東京都",
+   "line": "上野懸垂線",
+   "station": "上野動物園西園",
+   "closed": "2023-12-27",
+   "url": "https://wwwtb.mlit.go.jp/kanto/content/000306127.pdf",
+   "note": "同上"
+  },
+  {
+   "operator": "能勢電鉄",
+   "line": "鋼索線",
+   "station": "黒川",
+   "closed": "2023-12-04",
+   "url": "https://noseden.hankyu.co.jp/upload_file/noseden/information/newsrelease20230922.pdf",
+   "note": "妙見の森ケーブル。最終営業日2023-12-03。駅名は一次資料で未確認"
+  },
+  {
+   "operator": "能勢電鉄",
+   "line": "鋼索線",
+   "station": "ケーブル山上",
+   "closed": "2023-12-04",
+   "url": "https://noseden.hankyu.co.jp/upload_file/noseden/information/newsrelease20230922.pdf",
+   "note": "同上"
+  },
+  {
+   "operator": "立山黒部貫光",
+   "line": "無軌条電車線",
+   "station": "室堂",
+   "closed": "2024-12-01",
+   "url": "https://www.alpen-route.com/trolleybus/",
+   "note": "トロリーバス（法律上は鉄道）。2024-11-30で営業運行終了（公式サイト）。廃止日12-01は報道による。後継は電気バス"
+  },
+  {
+   "operator": "立山黒部貫光",
+   "line": "無軌条電車線",
+   "station": "大観峰",
+   "closed": "2024-12-01",
+   "url": "https://www.alpen-route.com/trolleybus/",
+   "note": "同上"
+  }
+ ],
+ "sections": [
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "根室線",
+   "from": "富良野",
+   "to": "新得",
+   "closed": "2024-04-01",
+   "stations": [
+    "布部",
+    "山部",
+    "下金山",
+    "金山",
+    "東鹿越",
+    "幾寅",
+    "落合"
+   ],
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20231215_KO_kaisei.pdf",
+   "note": "81.7km。富良野・新得は存続。東鹿越〜新得は2016年から運休していた"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "留萌線",
+   "from": "深川",
+   "to": "石狩沼田",
+   "closed": "2026-04-01",
+   "stations": [
+    "北一已",
+    "秩父別",
+    "北秩父別",
+    "石狩沼田"
+   ],
+   "url": "https://wwwtb.mlit.go.jp/hokkaido/content/000347369.pdf",
+   "note": "14.4km。2025-03-28届出、廃止予定日2026-04-01（北海道運輸局）。JR北海道2025-12-12資料も4月1日廃止と記載。これで留萌線は全線廃止。深川は存続（函館線）"
+  },
+  {
+   "operator": "広島電鉄",
+   "line": "本線",
+   "from": "広島駅（旧停留場）",
+   "to": "的場町",
+   "closed": "2025-08-03",
+   "stations": [
+    "猿猴橋町",
+    "広島駅（旧停留場・移設）"
+   ],
+   "url": "https://wwwtb.mlit.go.jp/chugoku/content/000355066.pdf",
+   "note": "0.4km（中国運輸局）。同日に駅前大橋ルートが開業。的場町〜稲荷町、皆実線 的場町〜段原一丁目〜比治山町交差点は同日から休止し、2026-03-28に循環線として再開（再開日はWikipedia記載、一次資料未確認）"
+  },
+  {
+   "operator": "スカイレールサービス",
+   "line": "広島短距離交通瀬野線",
+   "from": "みどり口",
+   "to": "みどり中央",
+   "closed": "2024-05-01",
+   "stations": [
+    "みどり口",
+    "みどり中街",
+    "みどり中央"
+   ],
+   "url": "一次資料なし",
+   "note": "1.3km。中国運輸局が2024-02-29に廃止を許可と報道（https://trafficnews.jp/post/131350）"
+  },
+  {
+   "operator": "東京都",
+   "line": "上野懸垂線",
+   "from": "上野動物園東園",
+   "to": "上野動物園西園",
+   "closed": "2023-12-27",
+   "stations": [
+    "上野動物園東園",
+    "上野動物園西園"
+   ],
+   "url": "https://wwwtb.mlit.go.jp/kanto/content/000306127.pdf",
+   "note": "0.3km。全線"
+  },
+  {
+   "operator": "能勢電鉄",
+   "line": "鋼索線",
+   "from": "黒川",
+   "to": "ケーブル山上",
+   "closed": "2023-12-04",
+   "stations": [
+    "黒川",
+    "ケーブル山上"
+   ],
+   "url": "https://noseden.hankyu.co.jp/upload_file/noseden/information/newsrelease20230922.pdf",
+   "note": "妙見の森ケーブル（全線）。駅名は一次資料で未確認"
+  },
+  {
+   "operator": "立山黒部貫光",
+   "line": "無軌条電車線",
+   "from": "室堂",
+   "to": "大観峰",
+   "closed": "2024-12-01",
+   "stations": [
+    "室堂",
+    "大観峰"
+   ],
+   "url": "https://www.alpen-route.com/trolleybus/",
+   "note": "3.7km。トロリーバス。通学の推計には無関係"
+  }
+ ],
+ "other": {
+  "transferred": [
+   {
+    "operator_before": "西日本旅客鉄道",
+    "line": "北陸線",
+    "from": "金沢",
+    "to": "敦賀",
+    "date": "2024-03-16",
+    "operator_after": "IRいしかわ鉄道（金沢〜大聖寺）、ハピラインふくい（大聖寺〜敦賀）",
+    "url": "https://www.mlit.go.jp/report/press/content/001589378.pdf",
+    "note": "JRとしては廃止だが鉄道は存続（経営分離）。駅は残る。URLは検索結果で見つけた国交省資料で本文未読"
+   },
+   {
+    "operator_before": "新京成電鉄",
+    "line": "新京成線",
+    "date": "2025-04-01",
+    "operator_after": "京成電鉄（京成松戸線）",
+    "url": "https://www.mlit.go.jp/report/press/tetsudo04_hh_000128.html",
+    "note": "合併。路線と駅は存続。本文未読"
+   },
+   {
+    "operator_before": "泉北高速鉄道",
+    "line": "泉北高速鉄道線",
+    "date": "2025-04-01",
+    "operator_after": "南海電気鉄道（泉北線）",
+    "url": "一次資料なし",
+    "note": "合併。路線と駅は存続。さらに2026-04-01に南海の鉄道事業は分社化（報道による）"
+   }
+  ],
+  "freight_only": [
+   {
+    "operator": "日本貨物鉄道",
+    "line": "東海道線（名古屋港線）",
+    "from": "山王信号場",
+    "to": "名古屋港",
+    "closed": "2024-04-01",
+    "url": "一次資料なし",
+    "note": "貨物線。旅客の推計には無関係"
+   },
+   {
+    "operator": "日本貨物鉄道",
+    "line": "奥羽線（秋田港線）",
+    "from": "土崎",
+    "to": "秋田港",
+    "closed": "2026-07-01",
+    "url": "一次資料なし",
+    "note": "貨物線"
+   }
+  ],
+  "planned_after_window": [
+   {
+    "operator": "北海道旅客鉄道",
+    "line": "函館線",
+    "station": "赤井川・山崎・比羅夫",
+    "planned": "2027-03-13",
+    "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20261211_KO_kaisei.pdf"
+   },
+   {
+    "operator": "北海道旅客鉄道",
+    "line": "室蘭線",
+    "station": "栗丘",
+    "planned": "2027-03-13",
+    "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20261211_KO_kaisei.pdf"
+   },
+   {
+    "operator": "北海道旅客鉄道",
+    "line": "宗谷線",
+    "station": "瑞穂",
+    "planned": "2027-03-13",
+    "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20261211_KO_kaisei.pdf"
+   }
+  ],
+  "stations_no_service": [
+   {
+    "operator": "東日本旅客鉄道",
+    "line": "陸羽西線",
+    "station": "羽前前波",
+    "since": "2026-01-16",
+    "status": "全列車通過（廃止・休止の一次資料なし）",
+    "url": "一次資料なし",
+    "note": "報道 https://tetsudo-ch.com/13012371.html"
+   },
+   {
+    "operator": "東日本旅客鉄道",
+    "line": "陸羽西線",
+    "station": "高屋",
+    "since": "2026-01-16",
+    "status": "同上",
+    "url": "一次資料なし",
+    "note": "同上"
+   },
+   {
+    "operator": "黒部峡谷鉄道",
+    "line": "本線",
+    "station": "猫又",
+    "since": "2026-10-01",
+    "status": "再開後も乗降不可（公式）",
+    "url": "https://www.kurotetu.co.jp/news-detail/?post=616",
+    "note": "観光路線"
+   }
+  ],
+  "resumed": [
+   {
+    "line": "内房線 姉ケ崎〜長浦",
+    "resumed": "2026-11-09"
+   },
+   {
+    "line": "黒部峡谷鉄道 猫又〜欅平",
+    "resumed": "2026-10-01"
+   },
+   {
+    "line": "紀州鉄道 紀伊御坊〜西御坊",
+    "resumed": "2026-02-04"
+   },
+   {
+    "line": "高山線 杉原〜猪谷",
+    "resumed": "2026-05-30"
+   },
+   {
+    "line": "肥薩線 吉松〜隼人",
+    "resumed": "2026-07-12"
+   },
+   {
+    "line": "くま川鉄道 人吉温泉〜肥後西村",
+    "resumed": "2026-09-20"
+   },
+   {
+    "line": "函館線 長万部〜蘭越",
+    "resumed": "2026-04-13（予定として確認）"
+   },
+   {
+    "line": "室蘭線",
+    "resumed": "2026-09-10"
+   },
+   {
+    "line": "宗谷線 音威子府〜稚内",
+    "resumed": "2026-11-04（報道）"
+   },
+   {
+    "line": "鹿児島線 宇土〜八代",
+    "resumed": "2026-10-10"
+   },
+   {
+    "line": "肥薩おれんじ鉄道 八代〜肥後田浦",
+    "resumed": "2026-10-13"
+   },
+   {
+    "line": "陸羽西線 新庄〜余目",
+    "resumed": "2026-01-16"
+   }
+  ],
+  "not_abolished_checked": [
+   "富山地方鉄道 本線 滑川〜新魚津・立山線 岩峅寺〜立山：2026年11月末廃止案は見送り、存続方向（報道）",
+   "弘南鉄道 大鰐線：2028-03-31限りで運行休止の発表（期間外）"
+  ]
+ },
+ "suspended": [
+  {
+   "operator": "東日本旅客鉄道",
+   "line": "津軽線",
+   "from": "蟹田",
+   "to": "三厩",
+   "since": "2022-08",
+   "status": "運休中・代替交通。廃止届出済み（新中小国信号場〜三厩 22.2km、予定2027-04-01。蟹田〜新中小国信号場は定期旅客列車をやめる区間）",
+   "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/tetsudo/kouji_260324-1.html",
+   "note": "届出2026-03-24。運休開始日は一次資料で未確認"
+  },
+  {
+   "operator": "東日本旅客鉄道",
+   "line": "久留里線",
+   "from": "久留里",
+   "to": "上総亀山",
+   "since": "2026-09-21",
+   "status": "運休中・バス／タクシー代行（2027-03-31まで）。鉄道での復旧は断念。廃止届出済み 予定2027-04-01",
+   "url": "https://wwwtb.mlit.go.jp/kanto/content/000369462.pdf",
+   "note": "届出2026-03-09、9.6km。最終営業2026-09-20は報道。JR東日本資料 https://www.jreast.co.jp/aas/20260926_c03.pdf は本文未取得"
+  },
+  {
+   "operator": "東日本旅客鉄道",
+   "line": "陸羽東線",
+   "from": "鳴子温泉",
+   "to": "新庄",
+   "since": "2024-07",
+   "status": "運休中・バス代行、再開時期未定",
+   "url": "https://www.jreast.co.jp/press/2026/yamagata_j/20260708_y02.pdf",
+   "note": "JR資料は本文未取得。現状は山形県観光サイトの代行バス時刻表（2027-03まで）で確認"
+  },
+  {
+   "operator": "東日本旅客鉄道",
+   "line": "米坂線",
+   "from": "今泉",
+   "to": "坂町",
+   "since": "2022-08-04",
+   "status": "運休中・バス代行、復旧方法を協議中",
+   "url": "一次資料なし",
+   "note": "Wikipedia・鉄道協議会ネットによる"
+  },
+  {
+   "operator": "東日本旅客鉄道",
+   "line": "北上線",
+   "from": "ほっとゆだ",
+   "to": "横手",
+   "since": "2026-08-02",
+   "status": "運休中・代行バス、再開は2027年夏ごろ見込み",
+   "url": "https://www.jreast.co.jp/aas/261120%E5%8C%97%E4%B8%8A%E7%B7%9A%20%E5%A4%A7%E9%9B%A8%E3%81%AB%E3%82%88%E3%82%8B%E7%B7%9A%E8%B7%AF%E3%81%AE%E7%9B%9B%E5%9C%9F%E6%B5%81%E5%87%BA%E7%AD%89%E3%81%AB%E4%BC%B4%E3%81%86%E5%BE%A9%E6%97%A7%E7%8A%B6%E6%B3%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf",
+   "note": "URLはブログの引用で本文未取得。JR東日本東北エリア公式Xでも確認"
+  },
+  {
+   "operator": "東日本旅客鉄道",
+   "line": "釜石線",
+   "from": "花巻",
+   "to": "遠野",
+   "since": "2026-12-07",
+   "status": "運転見合わせ中・再開見込みなし（岩根橋〜宮守の国道法面崩落）",
+   "url": "一次資料なし",
+   "note": "JR東日本東北エリア公式Xの投稿で確認。発生から5日で長期化するかは未確定"
+  },
+  {
+   "operator": "小湊鐵道",
+   "line": "小湊鉄道線",
+   "from": "高滝",
+   "to": "上総中野",
+   "since": "2026-09-22",
+   "status": "運休中。高滝〜養老渓谷は代行バス、養老渓谷〜上総中野は路線バス振替。全線開通まで半年〜1年以上",
+   "url": "https://www.kominato.co.jp/wp-content/uploads/2026/10/3e2d0cebe290fe70f933aeca86aeb572.pdf",
+   "note": "台風25号。11-21に高滝まで再開（公式トップ）。養老渓谷〜上総中野の振替は2026-03-21から（理由未確認）"
+  },
+  {
+   "operator": "いすみ鉄道",
+   "line": "いすみ線",
+   "from": "大原",
+   "to": "上総中野",
+   "since": "2024-10-04",
+   "status": "全線運休・代行バス。大原〜大多喜は2027年秋ごろ再開目標、大多喜〜上総中野は未定",
+   "url": "https://isumirail.co.jp/blog/archives/10420",
+   "note": "脱線事故。事故は https://isumirail.co.jp/blog/archives/9701"
+  },
+  {
+   "operator": "大井川鐵道",
+   "line": "大井川本線",
+   "from": "川根温泉笹間渡",
+   "to": "千頭",
+   "since": "2022-09",
+   "status": "運休中、2029年春の再開見込み",
+   "url": "一次資料なし",
+   "note": "公式サイト取得不可。静岡新聞による"
+  },
+  {
+   "operator": "西日本旅客鉄道",
+   "line": "美祢線",
+   "from": "厚狭",
+   "to": "長門市",
+   "since": "2023-07-01",
+   "status": "運休中・代行バス。BRT転換で合意（2025年）。廃止届出の有無は未確認",
+   "url": "https://trafficinfo.westjr.co.jp/dat/images/hiro/mine120230703001.pdf",
+   "note": "URLは2023年の代行開始資料（本文未確認）"
+  },
+  {
+   "operator": "九州旅客鉄道",
+   "line": "肥薩線",
+   "from": "八代",
+   "to": "吉松",
+   "since": "2020-07",
+   "status": "不通・代行。八代〜人吉は鉄道で復旧方針、人吉〜吉松は未定",
+   "url": "https://www.jrkyushu.co.jp/news/__icsFiles/afieldfile/2026/06/29/260629_hisatsu-line_2.pdf",
+   "note": "JR九州2026-06-29資料に「引き続き不通」"
+  },
+  {
+   "operator": "阿佐海岸鉄道",
+   "line": "阿佐東線",
+   "from": "阿波海南",
+   "to": "甲浦",
+   "since": "2026-10-16",
+   "status": "DMV全便運休（車両不具合）・再開見込みなし",
+   "url": "https://asatetu.com/archives/3157/",
+   "note": "公式お知らせは題名のみ確認。内容は報道による"
+  }
+ ]
+}

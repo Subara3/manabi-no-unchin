@@ -136,10 +136,10 @@ function rotateHard() {
     : (h.src ? `根拠：${esc(h.src)}` : '');
   // 補助の前と後の1年の額を、2本の棒で比べる（棒は左から伸びる）
   const man = (v) => `${(v / 10000).toFixed(1)}万円`;
-  const cmpHtml = ([before, after, n]) => `<span class="hard-cmp">`
+  const cmpHtml = ([before, after, n, note]) => `<span class="hard-cmp">`
     + `<span class="row"><em>補助がないと</em><span class="track"><i class="before" style="--w:100%"></i></span><b>年${man(before)}</b></span>`
     + `<span class="row"><em>補助を引くと</em><span class="track"><i class="after" style="--w:${Math.max(2, after / before * 100).toFixed(1)}%"></i></span><b>年${man(after)}</b></span>`
-    + `<small>この市町村で補助の対象になる人（約${num(n)}人）の真ん中の例。運賃は会社の公式な定期券の表から出した推計です</small></span>`;
+    + `<small>${esc(cmpNote([before, after, n, note]))}</small></span>`;
   // 駅名標のように、地名と大きな数字を左右に並べる
   const text = (h) => `<span class="hard-cap">${cap[h.type]}</span>`
     + `<span class="hard-place"><span class="pref">${esc(h.city.pref)}</span><span class="city">${esc(h.city.name)}</span></span>`
@@ -488,7 +488,7 @@ function detailHtml(r) {
     rows.push(['鉄道', `${esc(op)}　${esc(from)} → ${esc(to)}（約${km.toFixed(1)}km）`]);
     rows.push(['家→駅・駅→学校', `直線${num(hm)}m・${num(sm)}m`]);
   }
-  if (r.used.length) rows.push(['計算に入れた補助', r.used.map(s => `<a href="${esc(s.source?.url || '#')}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('、')]);
+  if (r.used.length) rows.push(['計算に入れた補助', r.used.map(s => `<a href="${esc(s.source?.url || '#')}" target="_blank" rel="noopener">${esc(s.name)}</a>${s.fiscal_year ? `<small class="hint">（資料：${esc(s.fiscal_year)}）</small>` : ''}`).join('、')]);
   const mapNote = r.st === 'bus' ? '地図の線：点線は歩く道（直線）、青い線はバスが通る停留所の順です。' : r.st === 'rail' ? '地図の線：点線は歩く道（直線）、黒い破線は乗る駅から降りる駅までの線路です。' : '';
   let html = rows.length ? `<table>${rows.map(([a, b]) => `<tr><td>${a}</td><td>${b}</td></tr>`).join('')}</table>` : '';
   const pass = r.st === 'bus' && r.bus?.[7] && index.rules?.busPass?.[r.bus[7][0]];
@@ -693,7 +693,13 @@ function renderGood() {
     <p class="g-num"><small>${esc(g.label)}</small><b>${esc(g.big)}</b><i>${esc(g.unit)}</i></p>
     <p class="g-say">${esc(g.say)}</p>`
     + (g.cmp ? `<p class="g-cmp"><span><em>補助がないと</em><s style="--w:100%"></s><b>年${man(g.cmp[0])}</b></span><span><em>補助を引くと</em><s class="after" style="--w:${Math.max(2, g.cmp[1] / g.cmp[0] * 100).toFixed(1)}%"></s><b>年${man(g.cmp[1])}</b></span></p>` : '')
+    + (g.cmp ? `<p class="g-note">${esc(cmpNote(g.cmp))}</p>` : '')
     + `<p class="g-src">${(g.links || []).map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t.split('（')[0])}</a>`).join('')}<a class="go" href="map.html?city=${g.city.code}">地図で見る →</a></p>
   </article>`).join('');
   $('goodBox').hidden = false;
+}
+
+// 補助の前と後の棒の注記：台帳の公式な例ならその説明、なければ推計の真ん中の例
+function cmpNote([before, after, n, note]) {
+  return note || `この市町村で補助の対象になる人（約${num(n)}人）の真ん中の例。運賃は会社の公式な定期券の表から出した推計です`;
 }

@@ -41,6 +41,7 @@ export const RULES = {
   maleShare: 0.512,
 };
 const DETOUR = 1.3;
+const EXCLUDED = fs.existsSync(path.join(ROOT, 'data', 'excluded_routes.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'excluded_routes.json'), 'utf8')) : {};
 
 // バス会社ごとの通学定期の決まり（data/bus_pass_rules.json）。行きと帰りのバスがすべて同じ1社のときだけ、
 // 片道×280倍の代わりに使う。sanko：早見表の3か月定期×4／tiers12：片道運賃の段階ごとの1か月定期×12／cap：片道×280を年の上限で頭打ち
@@ -267,6 +268,45 @@ function buildRail() {
       }
     }
   }
+  // 国土数値情報（2024年版）のあとに廃止された駅と区間を外す（data/rail_closed.json。一次資料のURLつき）
+  const closedPath = path.join(ROOT, 'data', 'rail_closed.json');
+  if (fs.existsSync(closedPath)) {
+    const closed = JSON.parse(fs.readFileSync(closedPath, 'utf8'));
+    const sameLine = (st, line) => !line || st.line.includes(line) || line.includes(st.line);
+    const find = (op, line, name) => stations.filter(st => st.op === op && st.name === name && sameLine(st, line));
+    // 区間：両端の駅のあいだの線路を、その会社の線路網の最短の道でたどって切る
+    for (const c of closed.sections || []) {
+      const g = adj.get(c.operator); if (!g) continue;
+      const [a0] = find(c.operator, c.line, c.from), [b0] = find(c.operator, c.line, c.to);
+      if (!a0 || !b0) { console.error('廃止区間の端の駅が見つからない', c.operator, c.line, c.from, c.to); continue; }
+      const src = a0.ends[0], dst = new Set(b0.ends);
+      const dist = new Map([[src, 0]]), prev = new Map(), done = new Set(), q = [[0, src]];
+      let hit = null;
+      while (q.length) {
+        q.sort((x, y) => x[0] - y[0]); const [d, n] = q.shift();
+        if (done.has(n)) continue; done.add(n);
+        if (dst.has(n)) { hit = n; break; }
+        for (const [m, w] of g.get(n) || []) if (!done.has(m) && (!dist.has(m) || d + w < dist.get(m))) { dist.set(m, d + w); prev.set(m, n); q.push([d + w, m]); }
+      }
+      if (!hit) { console.error('廃止区間の線路がつながっていない', c.operator, c.line, c.from, c.to); continue; }
+      let cut = 0;
+      for (let n = hit; prev.has(n); n = prev.get(n)) {
+        const m = prev.get(n);
+        g.set(n, g.get(n).filter(([x]) => x !== m)); g.set(m, g.get(m).filter(([x]) => x !== n)); cut++;
+      }
+      console.error(`廃止区間を切った：${c.operator} ${c.line} ${c.from}～${c.to}（${cut}本の線分）`);
+    }
+    // 駅：廃止された駅（区間の廃止で廃止された駅を含む）を候補から外す
+    const gone = new Set();
+    for (const c of [...(closed.stations || []), ...(closed.sections || []).flatMap(x => (x.stations || []).map(station => ({ operator: x.operator, line: x.line, station })))]) {
+      const hits = find(c.operator, c.line, c.station);
+      if (!hits.length) console.error('廃止駅が国土数値情報にない', c.operator, c.line, c.station);
+      hits.forEach(h => gone.add(h));
+    }
+    const before = stations.length;
+    for (let i = stations.length - 1; i >= 0; i--) if (gone.has(stations[i])) stations.splice(i, 1);
+    console.error(`廃止駅を外した：${before - stations.length}駅`);
+  }
   return { adj, stations };
 }
 
@@ -405,6 +445,12 @@ async function worker() {
       if (cache.size > 40) cache.delete(cache.keys().next().value);
       const raw = JSON.parse(fs.readFileSync(path.join(WEB, 'data', 'feeds', `${id}.json`), 'utf8'));
       if (raw.faresFile) raw.fares = JSON.parse(fs.readFileSync(path.join(WEB, 'data', 'feeds', raw.faresFile), 'utf8'));
+      // 生徒専用のスクールバスなど、一般の人が運賃を払って乗れない路線を外す（data/excluded_routes.json。根拠のURLつき）
+      const ex = (EXCLUDED[id] || []).map(x => x.route);
+      if (ex.length) {
+        const bad = new Set(raw.trips.map((t, i) => ex.includes(raw.routes[t.route]) ? i : -1).filter(i => i >= 0));
+        raw.conns = raw.conns.filter(c => !bad.has(c[4]));
+      }
       cache.set(id, raw);
     }
     return { id, raw: cache.get(id) };

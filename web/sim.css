@@ -300,3 +300,4 @@ body::before { content: ''; position: fixed; inset: -240px; z-index: -1; pointer
 .g-src a:not(.go) { flex-basis: 100%; }
 .g-src a.go { color: #1e5aa8; font-weight: bold; text-decoration: none; margin-left: auto; }
 @media (max-width: 520px) { .good-box { padding: 16px 14px; } .good-list { grid-template-columns: 1fr; } }
+.g-note { margin-top: 4px !important; font-size: 11px; color: #6a7380; line-height: 1.5; }

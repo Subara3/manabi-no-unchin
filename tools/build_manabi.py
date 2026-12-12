@@ -25,6 +25,7 @@ FILES = {  # 元 → 公開先
     'apple-touch-icon.png': 'apple-touch-icon.png',
     'data/gaps.json': 'data/gaps.json',
     'data/worst.json': 'data/worst.json',
+    'data/municipal_evidence.csv': 'data/municipal_evidence.csv',  # 市区町村ごとの根拠の表（tools/evidence_table.py）
     'data/index.json': 'data/index.json',   # 時刻表データの出典・ライセンスの表示に使う
     'licenses/GTFS-RUL(ODPT).pdf': 'licenses/GTFS-RUL(ODPT).pdf',
     'media/manabi-no-unchin.mp4': 'media/manabi-no-unchin.mp4',  # 応募用の紹介動画（25MB未満に縮めたもの。git には入れない）

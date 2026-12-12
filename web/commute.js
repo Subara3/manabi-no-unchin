@@ -199,7 +199,7 @@ async function showCity(code) {
   // 使った時刻表データの出典とライセンス（各データの利用条件により表示する）
   const meta = d.feeds.map(id => feedMeta.get(id)).filter(Boolean);
   $('cityHint').innerHTML = meta.length
-    ? '使っているバスの時刻表：' + meta.map(f => `<a href="${esc(f.page)}" target="_blank" rel="noopener">${esc(f.credit || f.org)}「${esc(f.name)}」</a>（<a href="${esc(f.licenseUrl)}" target="_blank" rel="noopener">${esc(f.license)}</a>）`).join('、')
+    ? '使っているバスの時刻表：' + meta.map(f => `<a href="${esc(f.page)}" target="_blank" rel="noopener">${esc(f.credit || f.org)}「${esc(f.name)}」</a>（<a href="${esc(f.licenseUrl)}" target="_blank" rel="noopener">${esc(f.license)}</a>${f.fetched ? `、${esc(f.fetched)} 取得` : ''}）`).join('、')
       + '　出典：' + esc([...new Set(meta.map(f => f.source || 'GTFSデータリポジトリ'))].join('、'))
     : 'この市区町村のバスの時刻表データは、このサイトで読み込めるものにありません';
   $('meshInfo').innerHTML = '<p class="hint">地図の点をクリックすると、通う高校と行き方、1年の運賃が出ます</p>';
@@ -305,7 +305,7 @@ const INCOME = { none: 'だれでも', most: '年収約910万円未満の世帯'
 function supportHtml(c) {
   const list = (index.supports || []).filter(s => (c.supports || []).includes(s.id));
   if (!list.length) return '<p class="hint">この市区町村に住む高校生の通学費の補助は、県・市区町村とも見つかりませんでした（調べ切れていない場合があります）。</p>';
-  const li = list.map(s => `<li><a href="${esc(s.source?.url || '#')}" target="_blank">${esc(s.name)}</a>（${s.level === 'pref' ? '県' : '市区町村'}・${esc(INCOME[s.income] || s.income_limit || '条件は出典で')}）${s.calc ? '' : `<span class="hint">：推計には使っていません（${esc(s.why || '')}）</span>`}</li>`).join('');
+  const li = list.map(s => `<li><a href="${esc(s.source?.url || '#')}" target="_blank">${esc(s.name)}</a>（${s.fiscal_year ? `資料：${esc(s.fiscal_year)}・` : ''}${s.level === 'pref' ? '県' : '市区町村'}・${esc(INCOME[s.income] || s.income_limit || '条件は出典で')}）${s.calc ? '' : `<span class="hint">：推計には使っていません（${esc(s.why || '')}）</span>`}</li>`).join('');
   const n = c.over10_net;
   const after = n && c.over10 ? `<p>補助を引くと、1年10万円以上の人は${num(c.over10)}人 → ${num(n.general)}人（所得の低い世帯・ひとり親の世帯なら${num(n.hikazei)}人）。</p>` : '';
   return `<details open><summary>この市区町村で使える通学費の補助（${list.length}件）</summary><ul>${li}</ul></details>${after}`;

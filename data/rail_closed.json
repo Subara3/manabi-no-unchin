@@ -1,0 +1,85 @@
+{
+ "説明": "国土数値情報「鉄道（令和6年）」に載っていて、そのあとに廃止された駅と区間。計算（tools/commute.mjs）はここに書いた駅を候補から外し、区間の線路を切る。調べた記録の全体は data/evidence/closed_stations_checked.json。2024年3月までに廃止された駅（滝ノ上・初野・恩根内・愛山・中ノ沢）、根室線 富良野～新得、スカイレール、上野懸垂線、妙見の森ケーブル、立山トンネルトロリーバスは、令和6年のデータにすでに載っていないので書かない。広島電鉄の広島駅は地上から駅ビル2階に移った（廃止ではない）ので残し、新しい経路（駅前大橋線）は令和6年のデータにないため、もとの線路の長さで距離を出す。くま川鉄道の川村駅は移転と改称（相良十島）で駅は残るので書かない。",
+ "作成": "2026-12-12",
+ "stations": [
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "根室線",
+   "station": "東滝川",
+   "closed": "2025-03-15",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20241213_KO_kaisei.pdf"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "根室線",
+   "station": "東根室",
+   "closed": "2025-03-15",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20241213_KO_kaisei.pdf"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "宗谷線",
+   "station": "雄信内",
+   "closed": "2025-03-15",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20241213_KO_kaisei.pdf"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "宗谷線",
+   "station": "南幌延",
+   "closed": "2025-03-15",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20241213_KO_kaisei.pdf"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "宗谷線",
+   "station": "抜海",
+   "closed": "2025-03-15",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20241213_KO_kaisei.pdf"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "函館線",
+   "station": "仁山",
+   "closed": "2026-03-14",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20251212_KO_kaisei.pdf"
+  },
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "函館線",
+   "station": "二股",
+   "closed": "2026-03-14",
+   "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20251212_KO_kaisei.pdf"
+  },
+  {
+   "operator": "広島電鉄",
+   "line": "本線",
+   "station": "猿猴橋町",
+   "closed": "2025-08-03",
+   "url": "https://www.hiroden.co.jp/topics/2025/pdf/0803-tramdia/release.pdf"
+  },
+  {
+   "operator": "筑豊電気鉄道",
+   "line": "筑豊電気鉄道線",
+   "station": "西黒崎",
+   "closed": "2026-07-31",
+   "url": "https://www.chikutetsu.co.jp/data/topics/408_20260528nishikurosakihaishi.pdf"
+  }
+ ],
+ "sections": [
+  {
+   "operator": "北海道旅客鉄道",
+   "line": "留萌線",
+   "from": "深川",
+   "to": "石狩沼田",
+   "closed": "2026-04-01",
+   "stations": [
+    "北一已",
+    "秩父別",
+    "北秩父別",
+    "石狩沼田"
+   ],
+   "url": "https://wwwtb.mlit.go.jp/hokkaido/content/000347369.pdf"
+  }
+ ]
+}
