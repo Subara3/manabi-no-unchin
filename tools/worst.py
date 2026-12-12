@@ -12,6 +12,8 @@ import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WEB = os.path.join(ROOT, 'web', 'data')
+# 額が高めに出る決まり（通学専用の定期の額が公開されていない会社）は、根拠のある額として扱わない
+CAUTION = {k for k, r in json.load(open(os.path.join(ROOT, 'data', 'bus_pass_rules.json'), encoding='utf-8')).items() if isinstance(r, dict) and r.get('caution')}
 
 
 def burden(m):
@@ -42,7 +44,7 @@ def main():
     def compare(code):
         d = json.load(open(os.path.join(WEB, 'commute', f'{code}.json'), encoding='utf-8'))
         rows = [m for m in d['meshes'] if m[4] in ('bus', 'rail') and len(m) > 14 and m[14] and m[12] is not None and m[12] < m[6]
-                and (m[4] == 'rail' or (m[7] and len(m[7]) > 7 and m[7][7]))]
+                and (m[4] == 'rail' or (m[7] and len(m[7]) > 7 and m[7][7] and m[7][7][0] not in CAUTION))]
         if not rows:
             return None
         rows.sort(key=lambda m: m[6])
@@ -75,7 +77,7 @@ def main():
             # 「いちばん厳しい人」に出すのは、運賃が公式の定期代から出ていて（鉄道、または bus_pass_rules のバス会社）、
             # いちばん近い高校に通う計算の人だけ。片道×280の推計や、遠い高校へ回された人は出さない
             # （2026-12-11 高い推計の裏付けを調べたら、×280 と遠回りの経路で過大になっていた。根拠のある数字だけを問題として見せる）
-            official = m[4] == 'rail' or (m[7] and len(m[7]) > 7 and m[7][7] and len(m[7][5] or []) == 1)  # バスは乗り換えなしの1路線だけ（2026-12-11 上天草市の2本乗り継ぎの例）
+            official = m[4] == 'rail' or (m[7] and len(m[7]) > 7 and m[7][7] and m[7][7][0] not in CAUTION and len(m[7][5] or []) == 1)  # バスは乗り換えなしの1路線だけ（2026-12-11 上天草市の2本乗り継ぎの例）
             nearest = len(m) > 11 and m[11] and m[5] and m[11][0] == m[5][0]
             if not (official and nearest):
                 continue
@@ -96,7 +98,7 @@ def main():
                 if m[4] not in ('bus', 'rail') or not m[6]:
                     continue
                 net = m[12] if len(m) > 12 and m[12] is not None else m[6]
-                official = m[4] == 'rail' or (m[7] and len(m[7]) > 7 and m[7][7] and len(m[7][5] or []) == 1)  # バスは乗り換えなしの1路線だけ（2026-12-11 上天草市の2本乗り継ぎの例）
+                official = m[4] == 'rail' or (m[7] and len(m[7]) > 7 and m[7][7] and m[7][7][0] not in CAUTION and len(m[7][5] or []) == 1)  # バスは乗り換えなしの1路線だけ（2026-12-11 上天草市の2本乗り継ぎの例）
                 nearest = len(m) > 11 and m[11] and m[5] and m[11][0] == m[5][0]
                 if net >= 100000 and official and nearest:
                     sure += m[3]

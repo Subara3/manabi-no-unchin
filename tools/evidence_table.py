@@ -49,6 +49,8 @@ def basis(m):
     if m[4] == 'rail':
         return 'rail'
     r = m[7][7] if len(m[7]) > 7 else None
+    if r and bus_rules.get(r[0], {}).get('caution'):
+        return 'bus_high'   # 誰でも買える定期で計算（通学専用の定期の額が非公開。高めに出る）
     return 'bus_table' if r else 'bus_est'
 
 
@@ -68,7 +70,7 @@ for c in idx['cities']:
                 net10[b] += p
             elif len(m) <= 12:
                 net10[b] += p
-        if b == 'bus_table':
+        if b in ('bus_table', 'bus_high'):
             bus_used[m[7][7][0]] += p
         if b == 'rail':
             rail_used[m[8][4]] += p
@@ -80,7 +82,7 @@ for c in idx['cities']:
     if tot10 >= 5 and est10 / tot10 > 0.5:
         flags.append('10万円以上の人の半分超が片道×280の推計')
     if bus_used.get('nouhi'):
-        flags.append('濃飛バスはエコパスの額（通学専用の定期より高い）')
+        flags.append('濃飛バスは通学定期の額が公開されていないので、誰でも買えるエコパスの額で計算（高めに出る。中津川市の算定例では通学定期はエコパスの約6割）')
     listed = c.get('supports') or []
     old = [sid for sid in listed if sid in schemes and old_year(schemes[sid])]
     if old:
@@ -96,9 +98,11 @@ for c in idx['cities']:
         'うち鉄道（JRの規則・各社の公式の表）': round(n['rail']),
         'うちバス（会社の公式の定期の表）': round(n['bus_table']),
         'うちバス（片道×280の推計）': round(n['bus_est']),
+        'うちバス（通学定期の額が非公開のため誰でも買える定期で計算。高めに出る）': round(n['bus_high']),
         '1年10万円以上': round(tot10),
         '10万円以上のうち公式の表から': round(n10['rail'] + n10['bus_table']),
         '10万円以上のうち片道×280の推計': round(est10),
+        '10万円以上のうち誰でも買える定期で計算（高めに出る）': round(n10['bus_high']),
         '補助を引いても10万円以上（一般の世帯）': round(c['over10_net']['general']) if c.get('over10_net') else round(totnet),
         '使った時刻表（提供元・ライセンス）': ' ／ '.join(f"{feeds_meta[f].get('org') or feeds_meta[f].get('credit')}「{feeds_meta[f].get('name')}」（{feeds_meta[f].get('license')}、{feeds_meta[f].get('source')}）" for f in d.get('feeds') or [] if f in feeds_meta),
         '使ったバスの定期の表': lst(bus_used, lambda k, v: f"{bus_rules[k]['name']}（{round(v)}人） {bus_rules[k]['source']['url']}"),
@@ -110,7 +114,8 @@ for c in idx['cities']:
     }
     rows.append(row)
     for k in ('バス・鉄道で費用がわかる人', 'うち鉄道（JRの規則・各社の公式の表）', 'うちバス（会社の公式の定期の表）', 'うちバス（片道×280の推計）',
-              '1年10万円以上', '10万円以上のうち公式の表から', '10万円以上のうち片道×280の推計'):
+              'うちバス（通学定期の額が非公開のため誰でも買える定期で計算。高めに出る）',
+              '1年10万円以上', '10万円以上のうち公式の表から', '10万円以上のうち片道×280の推計', '10万円以上のうち誰でも買える定期で計算（高めに出る）'):
         nat[k] += row[k]
 
 os.makedirs(OUT, exist_ok=True)

@@ -368,7 +368,9 @@ async function drawMany(n) {
 
 // 運賃が公式の定期代から出ていて（鉄道、またはバス会社の通学定期の表）、いちばん近い高校に通う計算か。
 // 「いちばん厳しい人」は、この根拠のある人の中からだけ選ぶ（片道×280の推計や遠い高校へ回された人は選ばない）
-const sure = (r) => (r.st === 'rail' || !!(r.bus && r.bus[7] && (r.bus[5] || []).length === 1)) && !!(r.near && r.school && r.near[0] === r.school[0]);
+// 額が高めに出る決まり（通学専用の定期の額が公開されていない会社。caution 付き）は、根拠のある額に数えない
+const cautionOf = (r) => (r.st === 'bus' && r.bus && r.bus[7] && index.rules?.busPass?.[r.bus[7][0]]?.caution) || '';
+const sure = (r) => (r.st === 'rail' || !!(r.bus && r.bus[7] && !cautionOf(r) && (r.bus[5] || []).length === 1)) && !!(r.near && r.school && r.near[0] === r.school[0]);
 
 // 行を、画面で使う形にする
 function describe(city, m) {
@@ -402,6 +404,7 @@ function show(r) {
     else body += route(`${r.rail[1]}駅`, opName(r.rail[4]), `${r.rail[2]}駅`, `→ ${schoolName}`);
     if (r.st === 'bus' && r.bus && r.bus[6] !== 'ru') body += `<div class="trip" id="trip"><p class="net">毎朝 <b>${fmt(r.bus[1])}</b> 発のバスで、${fmt(r.bus[2])} に学校の近くに着きます。帰りは ${fmt(r.bus[3])} 発</p></div>`;
     body += `<p class="amount${r.year >= 100000 ? ' hi' : ''}">${num(r.year)}<small>円／年（推計）</small></p><p class="month">月あたり 約${num(Math.round(r.year / 12 / 100) * 100)}円</p>`;
+    if (cautionOf(r)) body += `<p class="net caution">高めに出る推計です。${esc(cautionOf(r))}</p>`;
     if (r.net !== null && r.net < r.year) {
       body += `<span class="hard-cmp in-card"><span class="row"><em>補助がないと</em><span class="track"><i class="before" style="--w:100%"></i></span><b>${yen(r.year)}</b></span><span class="row"><em>補助を引くと</em><span class="track"><i class="after" style="--w:${Math.max(2, r.net / r.year * 100).toFixed(1)}%"></i></span><b>${yen(r.net)}</b></span></span>`;
       if (r.netLow !== null && r.netLow < r.net) body += `<p class="net">所得の低い世帯・ひとり親世帯なら ${yen(r.netLow)}</p>`;

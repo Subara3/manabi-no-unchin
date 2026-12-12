@@ -48,7 +48,7 @@ const EXCLUDED = fs.existsSync(path.join(ROOT, 'data', 'excluded_routes.json')) 
 const BUS_PASS = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'bus_pass_rules.json'), 'utf8'));
 delete BUS_PASS._説明;
 // 画面で出典と決め方を出すため、index.json の rules にも入れる
-RULES.busPass = Object.fromEntries(Object.entries(BUS_PASS).map(([k, r]) => [k, { name: r.name, label: r.label, url: r.source.url }]));
+RULES.busPass = Object.fromEntries(Object.entries(BUS_PASS).map(([k, r]) => [k, { name: r.name, label: r.label, url: r.source.url, ...(r.caution ? { caution: r.caution } : {}) }]));
 // 通学定期が1か月の額しか公開されていない鉄道会社（school_hs.monthly_only）。1年は1か月×12なので、画面でそう書き添える
 RULES.railMonthly = fs.readdirSync(path.join(ROOT, 'data', 'fares', 'rail')).filter(f => f.endsWith('.json'))
   .map(f => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'fares', 'rail', f), 'utf8')))

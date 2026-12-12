@@ -301,3 +301,6 @@ body::before { content: ''; position: fixed; inset: -240px; z-index: -1; pointer
 .g-src a.go { color: #1e5aa8; font-weight: bold; text-decoration: none; margin-left: auto; }
 @media (max-width: 520px) { .good-box { padding: 16px 14px; } .good-list { grid-template-columns: 1fr; } }
 .g-note { margin-top: 4px !important; font-size: 11px; color: #6a7380; line-height: 1.5; }
+
+/* 額が高めに出る推計の注意 */
+.ticket .net.caution { color: #8a4b00; background: #fff6e5; border-left: 4px solid #e0a040; padding: 6px 10px; border-radius: 6px; font-size: .9em; }
