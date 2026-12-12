@@ -20,6 +20,7 @@ FILES = {  # 元 → 公開先
     'about_manabi.html': 'about.html',
     'style.css': 'style.css',
     'textsize.js': 'textsize.js',
+    'count.js': 'count.js',          # 使った人の数（1つのブラウザで1人）
     'favicon.ico': 'favicon.ico',          # ファビコン（tools/make_favicon.py で作る）
     'favicon.svg': 'favicon.svg',
     'apple-touch-icon.png': 'apple-touch-icon.png',

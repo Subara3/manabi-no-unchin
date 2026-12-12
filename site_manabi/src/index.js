@@ -1,6 +1,35 @@
 // 「まなびの運賃」：静的アセットを返し、/api/contact だけ問い合わせを Discord の Webhook へ送る。
+// /api/visit・/api/count：使った人の数（1つのブラウザで1人。ブラウザが作るランダムな番号だけを保存し、個人の情報は持たない）
 // Webhook の URL は秘密の値（npx wrangler secret put DISCORD_WEBHOOK）。コードにもリポジトリにも置かない。
+import { DurableObject } from 'cloudflare:workers';
+
 const MAX = { kind: 40, message: 2000, reply: 200, page: 300 };
+
+// 使った人の数。番号の一覧は1つの Durable Object（SQLite）に置くので、同時に来ても数え漏れや二重に数えることがない。
+// 保存するのは、ブラウザが作ったランダムな番号と、初めて来た日（日付だけ）。
+export class Counter extends DurableObject {
+  constructor(ctx, env) {
+    super(ctx, env);
+    ctx.storage.sql.exec('CREATE TABLE IF NOT EXISTS seen (id TEXT PRIMARY KEY, day INTEGER)');
+  }
+  visit(id) {
+    this.ctx.storage.sql.exec('INSERT OR IGNORE INTO seen (id, day) VALUES (?, ?)', id, Math.floor(Date.now() / 86400000));
+    return this.count();
+  }
+  count() {
+    return this.ctx.storage.sql.exec('SELECT COUNT(*) AS n FROM seen').one().n;
+  }
+}
+
+const counter = (env) => env.COUNTER.get(env.COUNTER.idFromName('users'));
+
+async function visit(request, env) {
+  let f;
+  try { f = await request.json(); } catch { return json(400, { ok: false }); }
+  const id = String(f.id || '');
+  if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(id)) return json(400, { ok: false });
+  return json(200, { ok: true, count: await counter(env).visit(id) });
+}
 
 function json(status, body) {
   return new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8' } });
@@ -74,6 +103,11 @@ async function shared(request, env, p) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname === '/api/visit') {
+      if (request.method !== 'POST') return json(405, { ok: false, error: 'method' });
+      return visit(request, env);
+    }
+    if (url.pathname === '/api/count') return json(200, { ok: true, count: await counter(env).count() });
     if (url.pathname === '/api/contact') {
       if (request.method !== 'POST') return json(405, { ok: false, error: 'method' });
       return contact(request, env);

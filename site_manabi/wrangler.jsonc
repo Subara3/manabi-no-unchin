@@ -1,11 +1,14 @@
 {
   // 「まなびの運賃」：public/ は tools/build_manabi.py が web/ から作る。
-  // src/index.js は /api/contact（問い合わせを Discord へ送る）だけを受け持ち、ほかは静的アセットを返す
+  // src/index.js は /api/contact（問い合わせを Discord へ送る）と /api/visit・/api/count（使った人の数）を受け持ち、ほかは静的アセットを返す
   "name": "manabi-no-unchin",
   "main": "src/index.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
   "preview_urls": false,
+  // 使った人の数（src/index.js の Counter）
+  "durable_objects": { "bindings": [{ "name": "COUNTER", "class_name": "Counter" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Counter"] }],
   "assets": {
     "directory": "public",
     "binding": "ASSETS",

@@ -30,6 +30,7 @@
       <button id="start" class="btn main big">はじめる</button>
       <a class="btn big" href="about.html">説明を読む</a>
     </div>
+    <p class="users-count" hidden>これまでに使った人　<b data-users></b>人</p>
   </div>
   <div class="traffic" aria-hidden="true"><div class="line"><i></i><i></i><i></i><i></i><i></i><i></i></div><svg class="bus" viewBox="0 0 48 24"><rect x="1" y="2" width="45" height="16" rx="3" fill="#1e5aa8"/><rect x="5" y="5" width="7" height="6" rx="1" fill="#fff"/><rect x="14" y="5" width="7" height="6" rx="1" fill="#fff"/><rect x="23" y="5" width="7" height="6" rx="1" fill="#fff"/><rect x="32" y="5" width="6" height="6" rx="1" fill="#fff"/><rect x="40" y="5" width="4" height="10" rx="1" fill="#cfe0f5"/><circle cx="11" cy="19" r="3.2" fill="#2b2b2b"/><circle cx="36" cy="19" r="3.2" fill="#2b2b2b"/></svg></div>
 </section>
@@ -38,6 +39,7 @@
   <h1>住む場所で、<br>通学費は<br>こんなに違う。</h1>
   <p class="lead">全国の15〜19歳のうち、<span id="popWho">公共交通で高校に通う計算になる</span> <b id="popAll">約173万人</b> の中から、住んでいる人数に応じて1人を選びます。
     その人が近くの公立高校に公共交通で通うと、1年の運賃はいくらになるでしょうか。</p>
+  <p class="users-count" hidden>これまでに使った人　<b data-users></b>人</p>
 <p class="nav"><a href="map.html">地図で全国を見る</a>・<a href="about.html">このサイトについて</a>・<a href="credits.html">出典とライセンス</a>・<a href="contact.html">問い合わせ</a></p>
   <div class="traffic" aria-hidden="true"><div class="line"><i></i><i></i><i></i><i></i><i></i><i></i></div><svg class="bus" viewBox="0 0 48 24"><rect x="1" y="2" width="45" height="16" rx="3" fill="#1e5aa8"/><rect x="5" y="5" width="7" height="6" rx="1" fill="#fff"/><rect x="14" y="5" width="7" height="6" rx="1" fill="#fff"/><rect x="23" y="5" width="7" height="6" rx="1" fill="#fff"/><rect x="32" y="5" width="6" height="6" rx="1" fill="#fff"/><rect x="40" y="5" width="4" height="10" rx="1" fill="#cfe0f5"/><circle cx="11" cy="19" r="3.2" fill="#2b2b2b"/><circle cx="36" cy="19" r="3.2" fill="#2b2b2b"/></svg></div>
 </header>
@@ -111,6 +113,7 @@
       <li>バスは時刻表をもとに、朝に間に合い、放課後に帰れる便を調べています。鉄道は時刻表がないため、運賃表と線路の長さだけで計算しています。</li>
       <li>バスの時刻表がオープンデータになっていない場所に住む人と、データ上で停留所や便が見つからない人（あわせて<span id="unknownN">約63万人</span>）は、通学費を判定できないため対象から外しています。町民バスやデマンド交通など、データにない交通手段で通っていることもあり、高い通学費が隠れているかもしれません。</li>
       <li>バスの時刻表の一部は、公共交通オープンデータセンターが提供するデータです。事業者が提供したデータを元にしていますが、正確・完全とは限りません。表示の内容について、バス会社・鉄道会社に直接問い合わせないでください。このWebアプリケーションの問い合わせは<a href="contact.html">問い合わせのフォーム</a>へお願いします。</li>
+      <li>使った人の数を数えるため、初めて開いたときにランダムな番号を1つブラウザに保存し、サーバーへ送ります（1つのブラウザで1人と数えます）。名前や IP アドレスなど、個人がわかる情報は保存しません。</li>
       <li>くわしい条件と出典は、<a href="map.html">地図の画面</a>の「推計の条件」と<a href="credits.html">出典とライセンス</a>にあります。住所の町名は、国土地理院の逆ジオコーディングで調べています。</li>
     </ul>
   </section>
@@ -118,5 +121,6 @@
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="sim.js"></script>
+<script src="count.js" defer></script>
 </body>
 </html>
