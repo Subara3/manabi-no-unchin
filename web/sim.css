@@ -273,3 +273,29 @@ body::before { content: ''; position: fixed; inset: -240px; z-index: -1; pointer
   .top .traffic { display: none; }
   .tally-line { margin-top: 6px; }
 }
+
+/* 補助で通学費を軽くしている地域の枠 */
+.good-box { margin: 8px 0 28px; padding: 20px 22px 22px; border: 2px solid #2e7d5b; border-radius: 12px; background: #f6fbf8; }
+.good-box h2 { margin: 0 0 4px; font-size: 20px; color: #1f5c40; }
+.good-lead { margin: 0 0 14px; font-size: 14px; color: #3a4350; }
+.good-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px; }
+.good-card { display: flex; flex-direction: column; padding: 14px 16px; background: #fff; border: 1px solid #d4e6dc; border-radius: 10px; transition: transform .3s ease-out, box-shadow .3s ease-out; }
+.good-card:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(31,92,64,.12); }
+.good-card p { margin: 0; }
+.g-place { font-size: 22px; font-weight: bold; letter-spacing: .04em; }
+.g-place small { display: block; font-size: 12px; color: #5b6573; letter-spacing: .08em; }
+.g-num { margin-top: 4px !important; color: #2e7d5b; line-height: 1.1; }
+.g-num small { display: block; font-size: 12px; font-weight: bold; color: #5b6573; }
+.g-num b { font-size: 40px; font-weight: 800; }
+.g-num i { font-style: normal; font-size: 18px; font-weight: bold; margin-left: 2px; }
+.g-say { margin-top: 6px !important; font-size: 13px; color: #3a4350; flex: 1; }
+.g-cmp { margin-top: 8px !important; font-size: 12px; }
+.g-cmp span { display: grid; grid-template-columns: 6.2em 1fr 5.4em; align-items: center; gap: 6px; margin: 3px 0; }
+.g-cmp em { font-style: normal; color: #5b6573; }
+.g-cmp s { display: block; height: 9px; width: var(--w); border-radius: 5px; background: #a12a2a; text-decoration: none; }
+.g-cmp s.after { background: #2e7d5b; }
+.g-cmp b { text-align: right; }
+.g-src { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 10px; margin-top: 10px !important; font-size: 12px; color: #6a7380; }
+.g-src a { color: inherit; text-underline-offset: 2px; }
+.g-src a.go { color: #1e5aa8; font-weight: bold; text-decoration: none; margin-left: auto; }
+@media (max-width: 520px) { .good-box { padding: 16px 14px; } .good-list { grid-template-columns: 1fr; } }

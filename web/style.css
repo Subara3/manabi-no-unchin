@@ -272,3 +272,7 @@ details.report .rp-page input { width: auto; }
 .legend summary { cursor: pointer; list-style-position: inside; }
 .legend details:not([open]) summary { margin: 0; }
 .notice .sub { font-size: 12px; color: #666; }
+
+/* 地図：確かめた補助がある市区町村の緑の縁 */
+.over-legend i.ring { background: #fff; border: 2.5px solid #2e7d4f; box-sizing: border-box; }
+.sup-tip { color: #2e7d4f; font-weight: bold; }

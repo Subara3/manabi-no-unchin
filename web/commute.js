@@ -56,16 +56,18 @@ function drawOverview() {
   const byCode = new Map(index.cities.map(c => [c.code, c]));
   const maxY = Math.max(...over.cities.map(x => x[3]));
   const g = L.layerGroup().addTo(map);
-  for (const [code, lat, lon, y15, paid, g10, nod] of over.cities) {
+  for (const [code, lat, lon, y15, paid, g10, nod, sup] of over.cities) {
     const c = byCode.get(code); if (!c || !y15) continue;
     const s = paid ? g10 / paid : 0, unknownMost = nod / y15 >= 0.5;
+    // 緑の縁：公式の資料で確かめた補助を、推計に使った市区町村
     const m = L.circleMarker([lat, lon], {
       pane: 'over', radius: 2.5 + 11 * Math.sqrt(y15 / maxY),
-      color: unknownMost ? '#8a93a0' : '#fff', weight: unknownMost ? 1.5 : 0.6, dashArray: unknownMost ? '2 2' : null,
+      color: unknownMost ? '#8a93a0' : sup ? '#2e7d4f' : '#fff', weight: unknownMost ? 1.5 : sup ? 2.4 : 0.6, dashArray: unknownMost ? '2 2' : null,
       fillColor: unknownMost ? '#fff' : overColor(s), fillOpacity: unknownMost ? 0.6 : 0.92,
     }).addTo(g);
     m.bindTooltip(`<b>${esc(c.pref + c.name)}</b><br>` + (unknownMost ? '時刻表のデータがなく、判定できない人が多い市区町村です'
-      : `補助を引いても1年10万円以上：${num(g10)}人<br>（バス・鉄道で通う計算になる${num(paid)}人のうち ${(s * 100).toFixed(1)}%）`), { direction: 'top' });
+      : `補助を引いても1年10万円以上：${num(g10)}人<br>（バス・鉄道で通う計算になる${num(paid)}人のうち ${(s * 100).toFixed(1)}%）`)
+      + (sup ? '<br><span class="sup-tip">● 確かめた通学費の補助があります</span>' : ''), { direction: 'top' });
     m.on('click', () => { $('pref').value = c.pref; fillCities(code); });
   }
   // 引いたときは、市区町村の丸が重なって見えないので、都道府県ごとの丸にまとめる
@@ -103,7 +105,7 @@ function drawOverview() {
     const d = L.DomUtil.create('div', 'legend over-legend'); d.id = 'overLegend';
     d.innerHTML = `<details${innerWidth > 800 ? ' open' : ''}><summary><b id="overLegendTitle">市区町村の丸</b></summary><span class="hint">バス・鉄道で通う計算になる人のうち、補助を引いても1年10万円以上の人の割合（丸の大きさは15〜19歳の人数）</span><br>`
       + OVER_STEPS.map(([, col, t]) => `<i style="background:${col}"></i>${t}`).join(' ')
-      + '<br><i class="hollow"></i>判定できない人が多い</details><button type="button" class="linkbtn" id="toJapan">全国を見る</button>';
+      + '<br><i class="hollow"></i>判定できない人が多い<br><i class="ring"></i>緑の縁：確かめた通学費の補助がある</details><button type="button" class="linkbtn" id="toJapan">全国を見る</button>';
     L.DomEvent.disableClickPropagation(d);
     return d;
   };

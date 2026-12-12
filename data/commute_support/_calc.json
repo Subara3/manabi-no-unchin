@@ -2775,5 +2775,82 @@
  "numata-city-hs-bus-teiki": {
   "calc": false,
   "why": "補助額が公開資料で確かめられない"
+ },
+ "kyoto-pref-public-tsugaku-most": {
+  "calc": true,
+  "income": "most",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "note": "別表1の所得基準額（3人以下で所得6,849千円）を、年収約910万円未満の目安（most）に当てた"
+ },
+ "kyoto-pref-public-tsugaku-low": {
+  "calc": true,
+  "income": "low",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "kyoto-pref-public-tsugaku-hikazei": {
+  "calc": true,
+  "income": "hikazei",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "gujo-city-hs-tsugaku-shien-2026": {
+  "calc": true,
+  "income": "none",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "sakai-fukui-hitorioya-hs-tsugaku-2026": {
+  "calc": true,
+  "income": "hitorioya",
+  "school": "any",
+  "modes": [
+   "bus",
+   "rail"
+  ]
+ },
+ "yufu-city-yufu-hs-tsugaku-hojo": {
+  "calc": true,
+  "income": "none",
+  "school": [
+   "大分県立由布高等学校"
+  ],
+  "modes": [
+   "rail"
+  ],
+  "note": "推計では鉄道の定期だけに当てる（スクールバスは時刻表データにない）"
+ },
+ "naraha-town-hs-tsugaku-2026": {
+  "calc": false,
+  "why": "国の人口メッシュで双葉郡の町村が分かれていない区域（07999）なので、推計には使わず一覧に出すだけ"
+ },
+ "tomioka-town-hs-tsugaku-2026": {
+  "calc": false,
+  "why": "国の人口メッシュで双葉郡の町村が分かれていない区域（07999）なので、推計には使わず一覧に出すだけ"
+ },
+ "okuma-town-hs-tsugaku": {
+  "calc": false,
+  "why": "国の人口メッシュで双葉郡の町村が分かれていない区域（07999）なので、推計には使わず一覧に出すだけ"
+ },
+ "kawauchi-village-hs-enkyori-tsugaku": {
+  "calc": false,
+  "why": "国の人口メッシュで双葉郡の町村が分かれていない区域（07999）なので、推計には使わず一覧に出すだけ"
+ },
+ "namie-town-hs-enkyori-tsugaku-2026": {
+  "calc": false,
+  "why": "国の人口メッシュで双葉郡の町村が分かれていない区域（07999）なので、推計には使わず一覧に出すだけ"
  }
 }

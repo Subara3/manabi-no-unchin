@@ -1171,5 +1171,116 @@
    "所得の条件の有無",
    "要綱は例規集で見つからなかった"
   ]
+ },
+ {
+  "id": "kyoto-pref-public-tsugaku-most",
+  "level": "pref",
+  "pref": "京都府",
+  "city": null,
+  "codes": [
+   "26"
+  ],
+  "name": "京都府公立高等学校生徒通学費補助金（所得基準額以下の世帯）",
+  "fiscal_year": "年度の記載なし（ページの最終更新2024年1月24日）",
+  "targets": "府内の公立高等学校に在学する生徒の保護者で、申請時点で京都府内に住所を有する者",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "income_limit": "世帯の前年所得が別表1の所得基準額以下（3人以下6,849千円など）",
+  "rule": {
+   "type": "over_cap",
+   "cap_month": 22100,
+   "rate": 0.5,
+   "max_year": null,
+   "detail": "（定期乗車券等年間購入額－控除額22,100円×購入月数）×1/2"
+  },
+  "conditions": "府内の公立高校在学、府内在住、所得要件、1か月の通学費が控除額超。",
+  "source": {
+   "url": "https://navi.pref.kyoto.lg.jp/service/010-00007-6.html",
+   "title": "京都府公立高等学校生徒通学費補助金 - 京都府 府民サービス・ナビ",
+   "fetched": "2026-12-12"
+  },
+  "unverified": [
+   "令和8年度の実施と金額（ページに年度の記載なし）",
+   "対象交通機関の明記なし（「定期乗車券等」とのみ記載）",
+   "定時制・通信制・特別支援学校高等部が対象か",
+   "府教委の案内PDF（https://www.kyoto-be.ne.jp/koukyou/cms/wp-content/uploads/2023/10/03-2-〈A〉高等学校生徒通学費補助金案内.pdf）は文字を取り出せず読めなかった",
+   "cap_month は3段階の控除額のうち最も高い22,100円を代表値として入れた"
+  ]
+ },
+ {
+  "id": "kyoto-pref-public-tsugaku-low",
+  "level": "pref",
+  "pref": "京都府",
+  "city": null,
+  "codes": [
+   "26"
+  ],
+  "name": "京都府公立高等学校生徒通学費補助金（別表2の基準以下の世帯）",
+  "fiscal_year": "年度の記載なし（ページの最終更新2024年1月24日）",
+  "targets": "府内の公立高等学校に在学する生徒の保護者で、申請時点で京都府内に住所を有する者",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "income_limit": "世帯の前年所得が別表2の基準以下（4人3,230千円など）",
+  "rule": {
+   "type": "over_cap",
+   "cap_month": 17000,
+   "rate": 0.5,
+   "max_year": null,
+   "detail": "（定期乗車券等年間購入額－控除額17,000円×購入月数）×1/2"
+  },
+  "conditions": "府内の公立高校在学、府内在住、所得要件、1か月の通学費が控除額超。",
+  "source": {
+   "url": "https://navi.pref.kyoto.lg.jp/service/010-00007-6.html",
+   "title": "京都府公立高等学校生徒通学費補助金 - 京都府 府民サービス・ナビ",
+   "fetched": "2026-12-12"
+  },
+  "unverified": [
+   "令和8年度の実施と金額（ページに年度の記載なし）",
+   "対象交通機関の明記なし（「定期乗車券等」とのみ記載）",
+   "定時制・通信制・特別支援学校高等部が対象か",
+   "府教委の案内PDF（https://www.kyoto-be.ne.jp/koukyou/cms/wp-content/uploads/2023/10/03-2-〈A〉高等学校生徒通学費補助金案内.pdf）は文字を取り出せず読めなかった",
+   "cap_month は3段階の控除額のうち最も高い22,100円を代表値として入れた"
+  ]
+ },
+ {
+  "id": "kyoto-pref-public-tsugaku-hikazei",
+  "level": "pref",
+  "pref": "京都府",
+  "city": null,
+  "codes": [
+   "26"
+  ],
+  "name": "京都府公立高等学校生徒通学費補助金（住民税非課税の世帯）",
+  "fiscal_year": "年度の記載なし（ページの最終更新2024年1月24日）",
+  "targets": "府内の公立高等学校に在学する生徒の保護者で、申請時点で京都府内に住所を有する者",
+  "modes": [
+   "bus",
+   "rail"
+  ],
+  "income_limit": "世帯全体の住民税所得割が非課税",
+  "rule": {
+   "type": "over_cap",
+   "cap_month": 10000,
+   "rate": 0.5,
+   "max_year": null,
+   "detail": "（定期乗車券等年間購入額－控除額10,000円×購入月数）×1/2"
+  },
+  "conditions": "府内の公立高校在学、府内在住、所得要件、1か月の通学費が控除額超。",
+  "source": {
+   "url": "https://navi.pref.kyoto.lg.jp/service/010-00007-6.html",
+   "title": "京都府公立高等学校生徒通学費補助金 - 京都府 府民サービス・ナビ",
+   "fetched": "2026-12-12"
+  },
+  "unverified": [
+   "令和8年度の実施と金額（ページに年度の記載なし）",
+   "対象交通機関の明記なし（「定期乗車券等」とのみ記載）",
+   "定時制・通信制・特別支援学校高等部が対象か",
+   "府教委の案内PDF（https://www.kyoto-be.ne.jp/koukyou/cms/wp-content/uploads/2023/10/03-2-〈A〉高等学校生徒通学費補助金案内.pdf）は文字を取り出せず読めなかった",
+   "cap_month は3段階の控除額のうち最も高い22,100円を代表値として入れた"
+  ]
  }
 ]

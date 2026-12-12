@@ -27,6 +27,7 @@ FILES = {  # 元 → 公開先
     'data/worst.json': 'data/worst.json',
     'data/index.json': 'data/index.json',   # 時刻表データの出典・ライセンスの表示に使う
     'licenses/GTFS-RUL(ODPT).pdf': 'licenses/GTFS-RUL(ODPT).pdf',
+    'media/manabi-no-unchin.mp4': 'media/manabi-no-unchin.mp4',  # 応募用の紹介動画（25MB未満に縮めたもの。git には入れない）
     'contact_manabi.html': 'contact.html',  # 問い合わせ（ODPT基本ライセンス第10条3項の問い合わせ先）  # GTFS-RUライセンスは再配布時にコピーを添える
 }
 LICENSE = """まなびの運賃 ― 高校に通うのに、1年でいくらかかる？

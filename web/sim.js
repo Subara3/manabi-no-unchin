@@ -83,6 +83,7 @@ async function init() {
   worst = await fetch('data/worst.json').then(r => r.json()).catch(() => null);
   setupWorst();
   supports = new Map((index.supports || []).map(s => [s.id, s]));
+  renderGood();
   // 市区町村を、判定できる人の数に応じて選ぶための累積
   const known = (c) => Math.max(0, (c.y15 || 0) - nodataOf(c.sum));
   let acc = 0;
@@ -677,4 +678,21 @@ function renderTally() {
     $('tallyWorst').querySelector('button').onclick = () => { show(w); $('result').scrollIntoView({ behavior: 'smooth', block: 'start' }); };
   }
   $('tallyBars').innerHTML = `<div class="bars">${BANDS.map((b, i) => (!counts[i] && !b.key.startsWith('c')) ? '' : `<span>${b.label}</span><span class="bar"><i style="width:${counts[i] / max * 100}%;background:${b.color}"></i></span><span class="n">${counts[i]}人</span>`).join('')}</div>`;
+}
+
+// 補助で通学費を軽くしている地域の枠（tools/worst.py の good。運賃と補助を公式の資料で確かめた市区町村だけ）
+function renderGood() {
+  const list = (worst && worst.good || []).map(([code, big, unit, label, say, src, links, cmp]) => ({ city: index.cities.find(c => c.code === code), big, unit, label, say, links, cmp })).filter(g => g.city);
+  if (!list.length) return;
+  const man = (v) => `${(v / 10000).toFixed(1)}万円`;
+  const used = (index.supports || []).length;
+  $('goodLead').textContent = `県や市町村の通学費の補助を、公式の資料から${num(used)}件集め、額を計算できるものを推計に使っています。下は、そのうち運賃と補助の額を公式の資料で確かめた${list.length}の市町村です。`;
+  $('goodList').innerHTML = list.map(g => `<article class="good-card">
+    <p class="g-place"><small>${esc(g.city.pref)}</small>${esc(g.city.name)}</p>
+    <p class="g-num"><small>${esc(g.label)}</small><b>${esc(g.big)}</b><i>${esc(g.unit)}</i></p>
+    <p class="g-say">${esc(g.say)}</p>`
+    + (g.cmp ? `<p class="g-cmp"><span><em>補助がないと</em><s style="--w:100%"></s><b>年${man(g.cmp[0])}</b></span><span><em>補助を引くと</em><s class="after" style="--w:${Math.max(2, g.cmp[1] / g.cmp[0] * 100).toFixed(1)}%"></s><b>年${man(g.cmp[1])}</b></span></p>` : '')
+    + `<p class="g-src">${(g.links || []).map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t.split('（')[0])}</a>`).join('、')}<a class="go" href="map.html?city=${g.city.code}">地図で見る →</a></p>
+  </article>`).join('');
+  $('goodBox').hidden = false;
 }
